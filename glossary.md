@@ -98,8 +98,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | イフレー村 | Ifuree Village / Ifuree | | world map: Ifuree | Ifley, Ifrey |
 | イフレー | Ifuree | | | |
-| 迷いの洞窟 | Cave of Delusion | | world map | |
-| ケイレーズの森 / ケイレースの森 | Forest of Carase | | world map | |
+| 迷いの洞窟 | Cave of Delusion / Delusion Cave | | world map; the short form only in the CG gallery's 15-byte list | |
+| ケイレーズの森 / ケイレースの森 | Forest of Carase / Carase Forest | | world map; the short form only in the CG gallery's 15-byte list | |
 | ケイレーズ | Carase | | | |
 | カンウーの峠 / カンウー峠 | Pass of Kanwoo | | world map | |
 | タータの街 / タータ | Tarta | | world map | |
@@ -110,7 +110,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ブレーマ山 | Mt. Blama | | world map | |
 | ブレーマ | Blama | | | |
 | カンウー | Kanwoo | | | |
-| 断崖絶壁 | Overhanging Cliff | | world map; in dialogue 断崖 alone is just "the cliff" | |
+| 断崖絶壁 | Overhanging Cliff / Sheer Cliff | | world map; the short form only in the CG gallery's 15-byte list; in dialogue 断崖 alone is just "the cliff" | |
 | 伯爵別邸 | Count's Villa | | world map | |
 | 伯爵邸 | Count's Mansion | | world map | |
 | ヴィクトール邸 | Viktor's Mansion | | | |

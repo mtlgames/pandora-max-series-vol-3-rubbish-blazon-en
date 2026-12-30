@@ -3,7 +3,7 @@ CATCH_Y_CATCH_Y_06668	dialogue	[c6]Ayuri	{color:06}あゆり{color:7F}	CATCH_Y.G
 CATCH_Y_CATCH_Y_06678	dialogue	Congratulations on passing!	{leading:01}合格おめでと{wrap:01}う！{nl}	CATCH_Y.GRP/CATCH_Y.DAT	6678	24	abs:396
 CATCH_Y_CATCH_Y_06694	dialogue	So from April on, we'll be going to the same school again.	これ{wrap:01}で、４月から{wrap:01}も、同じ学校に通うことに{wrap:01}なった{wrap:01}ね。	CATCH_Y.GRP/CATCH_Y.DAT	6694	62	abs:3A1
 CATCH_Y_CATCH_Y_066D6	dialogue	[c6]Seigo	{color:06}聖悟{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	66D6	10	abs:619
-CATCH_Y_CATCH_Y_066E4	dialogue	Male students! There is but one thing I ask of you. Devote yourselves to women, and lay down your lives for them!	{leading:01}男子生徒諸{wrap:01}君！{nl}君達に望むこと{wrap:01}は、ただひとつ{wrap:01}だ。{nl}女性のために尽く{wrap:01}し、命を懸けたま{wrap:01}え！{nl}	CATCH_Y.GRP/CATCH_Y.DAT	66E4	106	abs:641
+CATCH_Y_CATCH_Y_066E4	dialogue	Gentlemen! There is but one thing I ask of you. Devote yourselves to women, and lay down your lives for them!	{leading:01}男子生徒諸{wrap:01}君！{nl}君達に望むこと{wrap:01}は、ただひとつ{wrap:01}だ。{nl}女性のために尽く{wrap:01}し、命を懸けたま{wrap:01}え！{nl}	CATCH_Y.GRP/CATCH_Y.DAT	66E4	106	abs:641
 CATCH_Y_CATCH_Y_06752	dialogue	[c6]Chizuru	{color:06}ちづる{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	6752	12	abs:920
 CATCH_Y_CATCH_Y_06762	dialogue	For the sake of Seigo-sama's ideals, I	{leading:01}聖悟様の理想のために{wrap:01}も、わたく{wrap:01}し、{nl}	CATCH_Y.GRP/CATCH_Y.DAT	6762	45	abs:948
 CATCH_Y_CATCH_Y_06793	dialogue	cannot possibly lose to the likes of you...	あなたごときに負けるわけには{wrap:01}…。{nl}	CATCH_Y.GRP/CATCH_Y.DAT	6793	37	abs:953

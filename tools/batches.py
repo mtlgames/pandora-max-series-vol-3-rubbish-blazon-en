@@ -102,6 +102,7 @@ def shape(loaded):
     # title list first: it owns the save titles that the scripts repeat as lookup keys; then the story scripts
     order = {"lists": 0, "sysd": 1, "worldd": 2}
     numbered = {e["id"]: e for _, _, entries in loaded for e in entries if e["_row"]["box"] in ("comment", "question")}
+    ids = {e["id"] for _, _, entries in loaded for e in entries}
     for path, _, entries in sorted(loaded, key=lambda x: order.get(x[0].stem, 3)):
         prev = None  # the row before, when its sentence or box goes on in this one
         for e in entries:
@@ -111,8 +112,9 @@ def shape(loaded):
             flow = e["box"] in tlform.FLOW
             e["speaker"], e["jp"] = tlform.view(row, e["box"])
             if row["box"] == "fixed":  # the unused parallel arrays repeat the numbered files, cut to their slot
-                e["same"] = twin(e, numbered)
                 prev = None
+                if (t := twin(e, numbered)) in ids:  # a few records have no numbered file: text of their own
+                    e["same"] = t
                 continue
             if prev and prev["_row"]["source"] == row["source"] and flow and not e["speaker"]:
                 e["dup"] = prev.get("dup") or prev["id"]

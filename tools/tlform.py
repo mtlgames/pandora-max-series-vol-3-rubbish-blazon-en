@@ -222,7 +222,14 @@ def compose(row, en, group, box):
     if speaker:
         out += name_mark(speaker)+name_tail.replace("：", ":")
     quote = opened.replace("「", '"')
+
+    def inner(text):
+        """An [@X] speaker line inside the text."""
+        jp = next((k for k, v in NAMES.items() if v[1:-1] == text), text)
+        return name_mark(jp)+(":" if re.search(re.escape(jp)+"：", row["jp"]) else "")+"{nl}"
+
     if group not in FLOW:
+        body = re.sub(r"\[@([^\]]*)\]", lambda m: inner(m[1]), body)
         out += quote
         used, limit = 1, px
         if not re.search(r"\{xy", row["jp"]):
@@ -254,9 +261,7 @@ def compose(row, en, group, box):
         elif piece == "{nl}":
             out += piece
         elif piece.startswith("[@"):
-            jp = next((k for k, v in NAMES.items() if v[1:-1] == piece[2:-1]), piece[2:-1])
-            colon = ":" if re.search(re.escape(jp)+"：", row["jp"]) else ""
-            out += name_mark(jp)+colon+"{nl}"
+            out += inner(piece[2:-1])
             used += 1
         elif piece.strip():
             joined = piece if out.endswith("{wait}") else piece.lstrip()

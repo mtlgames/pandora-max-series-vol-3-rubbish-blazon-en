@@ -41,8 +41,9 @@ def unpack():
 
 
 def patched_files():
-    """{disc file path, e.g. "RUBBISH/FONT.GRP": new bytes}. Empty until the insertion phase."""
-    return {}
+    """{disc file path, e.g. "RUBBISH/FONT.GRP": new bytes}."""
+    import patches  # imports this module through latin.py
+    return patches.files()
 
 
 def pack(files, out_bin):

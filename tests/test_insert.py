@@ -1,0 +1,69 @@
+"""The insertion compiler on made-up files: what it may write over, and that pointers follow their strings."""
+import struct
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"tools"))
+import insert  # noqa: E402
+import pandora_lz  # noqa: E402
+
+
+class Row:
+    def __init__(self, id, off, size, new, refs=()):
+        self.id, self.off, self.size, self.new, self.refs = id, off, size, new, list(refs)
+
+    def value(self):
+        return self.new
+
+
+class Place(unittest.TestCase):
+    def test_zeros_past_the_padding_are_left_alone(self):
+        # string of 6 at 0, its end and padding to 8, a zero word at 8 that the game uses, then a string of 6 at 12
+        data = bytearray(b"AAAAAA\0\0"+bytes(4)+b"BBBBBB\0\0")
+        at = {}
+        rows = [Row("a", 0, 6, b"1234567", "p"), Row("b", 12, 6, b"abcdefg", "p")]
+        left = insert.place(data, rows, lambda r: 1, lambda r, a: at.__setitem__(r.id, a))
+        self.assertEqual(left, [])
+        self.assertEqual(data[8:12], bytes(4))
+        for r in rows:
+            self.assertEqual(data[at[r.id]:at[r.id]+8], r.new+b"\0")
+
+    def test_too_long_is_reported(self):
+        data = bytearray(b"AAAAAA\0\0"+bytes(20))
+        left = insert.place(data, [Row("a", 0, 6, b"123456789", "p")], lambda r: 1, lambda r, a: None)
+        self.assertEqual([rs[0].id for rs, _ in left], ["a"])
+
+    def test_bad_packing_is_retried(self):
+        # best fit, longest first, puts 5+4 into the room of 10 and leaves no room for one 5; 5+5 and 4+4 fit
+        data = bytearray(bytes(18))
+        rows = [Row("x", 0, 9, b"aaaa", "p"), Row("y", 10, 7, b"bbbb", "p"), Row("z", 0, 9, b"ccc", "p"),
+                Row("w", 10, 7, b"ddd", "p")]
+        self.assertEqual(insert.place(data, rows, lambda r: 1, lambda r, a: None), [])
+
+    def test_array_records(self):
+        rows = [Row("a", 0, 4, b"", ["p"]), Row("b", 16, 4, b""), Row("c", 32, 4, b""), Row("d", 100, 4, b"", ["p"]),
+                Row("e", 300, 4, b"")]
+        self.assertEqual(insert.steps(rows), {"a": 16, "b": 16, "c": 16})
+
+    def test_script_overflow_goes_before_the_label_table(self):
+        # word 0 = label table, a pointer at 4, the string at 8
+        original = struct.pack("<II", 16, 8)+b"ABCD"+bytes(4)+b"LABL"
+        row = Row("a", 8, 4, b"twelve bytes", [("abs", "4")])
+        row.kind = "dialogue"
+        out = insert.vm(original, [row])
+        table, text = struct.unpack_from("<II", out)
+        self.assertEqual(out[table:], b"LABL")
+        self.assertEqual(out[text:text+16], b"twelve bytes"+bytes(4))
+
+
+class Cheapest(unittest.TestCase):
+    def test_roundtrip_and_never_larger(self):
+        data = b"The hero, the hero's friend and the hero's friend's dragon. "*40+bytes(range(256))+bytes(3000)
+        small = pandora_lz.compress(data, pandora_lz.cheapest(data))
+        self.assertEqual(pandora_lz.decompress(small)[0], data)
+        self.assertLessEqual(len(small), len(pandora_lz.compress(data)))
+
+
+if __name__ == "__main__":
+    unittest.main()

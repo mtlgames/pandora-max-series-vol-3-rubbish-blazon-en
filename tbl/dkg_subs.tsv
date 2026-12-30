@@ -1,0 +1,49 @@
+first	last	y	jp	en	source
+13	40	72	竜を駆り、	Astride a dragon,	new
+41	72	72	竜を駆り、|男は初めて	Astride a dragon,|a man at last	new; second line fades in
+73	169	72	竜を駆り、|男は初めて|己の中に漢を宿す	Astride a dragon,|a man at last|finds the real man within.	new; third line fades in
+240	298	104	ゲーム業界屈指のシナリオライター飯島健男が	From Takeo Iijima, one of the game|industry's top scenario writers,	new; name as in DKGT_O.BIN_001098
+299	352	104	『ブライ』『藤丸地獄変』に続き3年の歳月を費やし	after "Burai" and "Fujimaru|Jigokuhen," 3 years in the making,	new
+353	397	104	書き上げた最高傑作、ここに完成！	his greatest masterpiece|is finally complete!	new
+408	468	104	60万文字を超える膨大なシナリオ・データでおくる	With a colossal script of more|than 600,000 characters,	new
+469	499	104	空前のファンタジーロマン。	a fantasy saga|like no other.	new
+500	528	112	その名は－	Its name:	new
+592	635	56	大国カグランテスの最強部隊|『ドラゴンナイツ』	The Dragon Knights: the strongest|force in mighty Kaglantes.	new; fades in over the English logo
+636	695	143	平和を守り、弱きを助け強きを挫く彼らは、|住民の憧れのまとであり、|希望そのものであった。	Champions of peace and the weak,|they were the people's idols,|their living hope.	new
+743	833	96	父さん。僕はドラゴンナイツになりたい。|そして本物の男になるんだ！	Father, I want to be a Dragon|Knight. And I'm going to become|a real man!	new
+843	905	96	ドラゴンナイツを目指し、|首都ハルキリアスに|集まってくる少年たち。	Hoping to be Dragon Knights,|boys gather in the capital,|Harkilias.	new
+930	978	158	チコ「おう、ドラゴンナイツってなぁ|誰でも受けられるんと違うんかい！	Chico: "Hey! Ain't the Dragon|Knights open to anybody!?	new
+979	1032	158	金さえ払えば、試験は受けられんだろうがよっ！」	Long as I pay up, ya gotta|let me take the exam!"	new
+1071	1136	30	監獄行きを逃れる理由に、|ドラゴンナイツに|潜り込もうとする|スラムの暴れん坊|チコ・ナバント	Chico Navant, a slum brawler|worming into the Dragon Knights|to stay out of prison	new; name is at the bottom of the picture
+1164	1221	158	パット「カグランテスの住人でないとドラゴンナイツになれない…|そんな規則はないはずだ。	Pat: "Only Kaglantes folk can be|Dragon Knights...?|There can't be such a rule.	new
+1222	1259	158	ドラゴンナイツの知識は誰にも負けない。	I know the Dragon Knights|better than anyone.	new
+1260	1290	158	何なら、試してみるかい？」	Care to test me?"	new
+1329	1394	20	すべてが謎に|包まれた美少年|パット・デュケン	Pat Duquesne,|a beautiful boy|wrapped in mystery	new; name is at the bottom of the picture
+1422	1452	158	ボーボ「どうせ、私はオジンだ。	Bobo: "Fine, so I'm an old man.	new
+1453	1524	158	しかし、オジンのパワーだって若者に|負けないということを見せて|やりたいのに…」	But I'd love to show them that an|old man's every bit as strong|as the young folk..."	new
+1563	1627	44	長年の夢を捨て切れず|漁師を止めて|ドラゴンナイツの|難関に挑む|海の男・36歳|ボーボ・ゲンタツ	Bobo Gentatsu, 36. Quit fishing|for his lifelong dream:|the tough Dragon Knights exam	new; name is at the bottom of the picture
+1655	1680	158	リリス「どうしてよ！	Lilith: "Why not!?	new
+1681	1725	158	どうして、女の子はドラゴンナイツを|受けることができないのよ。	Why can't girls try out for the|Dragon Knights!?	new
+1726	1785	158	そんなの差別よ。|リリスちゃんは世界最強なんだから。	That's discrimination! Lilith is|the strongest in the whole world!	new; 差別 as in 03_01.DAT_01CFF5
+1786	1827	158	私、入るからね。じゃ、そゆことで」	I'm joining, so there.|Okay, that's that!"	new; sign-off as in Vol. 1
+1868	1925	50	武闘大会|最年少優勝の|肩書きを引っさげ|ドラゴンナイツの|規律に挑戦する|世界最強少女|リリス・ランバルディ	Lilith Lambardi, strongest girl|alive, youngest tourney champ,|defies Dragon Knight rules	new; name is at the bottom of the picture
+1954	1994	158	ビリー「はっはっは、僕はあの|名門シュワンツ家のビリーだよ。	Billy: "Ha ha ha! I'm Billy, of|the great house of Schwantz!	new; shortened from 03_00.DAT_011E1A
+1995	2029	158	父さんも兄さんもみんな|ドラゴンナイツだ。	Father, brother, everyone's a|Dragon Knight.	new
+2030	2070	158	僕が落ちるわけないじゃないか。|あーっはっはっはっはっは」	There's no way I could fail!|Aaah-ha-ha-ha-ha!"	new
+2109	2175	42	空竜隊のエース|マイケルを兄に持つ|名門|シュワンツ家出身の|サラブレッド|ビリー・シュワンツ	Billy Schwantz, thoroughbred of a|great house, brother of Michael,|the Sky Dragon Corps ace	new; name is at the bottom of the picture
+2202	2252	158	ダイク「僕は…僕は何の取り柄も|ないし、家柄があるわけでもない。	Daik: "I... I've got no talents,|and no great family name.	new
+2253	2319	158	でも、ドラゴンナイツに|なりたいという気持ちは|誰にも負けない！」	But nobody wants to be a Dragon|Knight more than I do!"	new
+2358	2422	34	辺境の村ボーヘイムから、|夢を抱いて|旅立つ少年|ダイク・トンプソン	Daik Thompson, a boy leaving|the remote village of Boheim|with a dream in his heart	new; name is at the bottom of the picture
+2431	2600	96	今、少年たちが|合格率0.3パーセントの|狭き門、|ドラゴンナイツに挑む!!	Now these young hopefuls take on|the Dragon Knights, where just|0.3 percent make the cut!!	new; scrolls from bottom to top
+2653	2771	98	私は、プリル。会えるよ。|あんたが本物の男なら…|絶対に会えるから	I'm Prill. You'll meet me, all|right. If you're a real man...|you'll meet me for sure.	new
+2827	2862	158	ダイク「僕が…僕がドラゴンと|話ができる？	Daik: "Me...?|I can talk with dragons?	new; "talk with dragons" as in 04_02.DAT_0140CB
+2863	2901	158	そんな、まさか…|ははは、冗談だろ？」	No, that can't be...|Ha ha, you're joking, right?"	new
+2940	2994	104	夢を抱いた少年たちが、未来を変えていく。	Boys with a dream|will change the future.	new; scrolls from bottom to top
+3010	3071	104	そしてドラゴンナイツ誕生の秘密を知ったとき	And when the secret of the Dragon|Knights' birth comes to light...	new; scrolls from top to bottom
+3082	3136	112	少年は本当の自分に気づく。	one boy will find his true self.	new; scrolls from bottom to top
+3284	3410	112	少年よ、勇気をもって旅にでよ	Take courage, boy, and set forth	new
+3411	3452	104	パンドラボックスが|総力を結集して描いたファンタジーロマン	The fantasy saga Pandora Box|poured everything into	new
+3454	3495	104	自社発売第一弾|堂々登場	Our first self-published game|makes its grand debut	new
+3497	3538	112	好評発売中!!	On sale now to great acclaim!!	new
+3539	3581	112	1,980円	1,980 yen	new
+3582	3655	96	好評発売中|価格 1,980円|制作・著作|（株）パンドラボックス	On sale now to great acclaim|Price: 1,980 yen|Production/copyright: Pandora Box	new

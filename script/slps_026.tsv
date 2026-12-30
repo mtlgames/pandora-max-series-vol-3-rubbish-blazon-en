@@ -34,7 +34,7 @@ EXE_13977	catalog	Scythe/Axe Rank 1: A curved farming tool.[n]Arts: Attack, Stor
 EXE_139D3	catalog	Great Scythe	大鎌	SLPS_026.37	139D3	4	rel:1306C
 EXE_139DB	catalog	Scythe/Axe Rank 5: A large, two-handed scythe.[n]Arts: Air Strike, Stormy Departure	鎌／斧{wrap:01}ランク５：両手持ちの大きな{wrap:01}鎌。{nl}技：エアストライク・時化の出港{nl}	SLPS_026.37	139DB	76	rel:13070
 EXE_13A2B	catalog	Wraith Scythe	死霊の鎌	SLPS_026.37	13A2B	8	rel:13074
-EXE_13A37	catalog	Scythe/Axe Rank 15: Two-hand life-eater.[n]Arts: Ghost Ship, Second Star, Counter, Gas	鎌／斧{wrap:01}ランク１５：命を吸う両手{wrap:01}鎌。{nl}技：幽霊船・セ{wrap:01}カンドス{wrap:01}ター{nl}カ{wrap:01}ウン{wrap:01}ター・ガス	SLPS_026.37	13A37	98	rel:13078
+EXE_13A37	catalog	Scythe/Axe Rank 15: Two-hand, drains HP.[n]Arts: Ghost Ship, Second Star, Counter, Gas	鎌／斧{wrap:01}ランク１５：命を吸う両手{wrap:01}鎌。{nl}技：幽霊船・セ{wrap:01}カンドス{wrap:01}ター{nl}カ{wrap:01}ウン{wrap:01}ター・ガス	SLPS_026.37	13A37	98	rel:13078
 EXE_13A9D	catalog	Shamshir	{wrap:01}シャム{wrap:01}シール	SLPS_026.37	13A9D	18	rel:1307C
 EXE_13AB3	catalog	Curved Sword Rank 4: Ideal for duels.[n]Arts: Attack, Stormy Departure, Strait Crossing	曲刀{wrap:01}ランク４：斬り合いに最適の{wrap:01}剣。{nl}技：ア{wrap:01}タック・時化の出港{nl}海峡横断	SLPS_026.37	13AB3	79	rel:13080
 EXE_13B06	catalog	Jambiya	{wrap:02}ジャン{wrap:01}ビーヤ	SLPS_026.37	13B06	18	rel:13084
@@ -232,7 +232,7 @@ EXE_1658A	catalog	Other Rank 14: A magic drum that takes both hands.[n]Arts: Fan
 EXE_165E5	catalog	Top Chef's Knife	名{wrap:01}シェフの包丁	SLPS_026.37	165E5	17	rel:15E54
 EXE_165FA	catalog	Dagger Rank 18: A kitchen knife with an incredible edge.[n]Arts: Attack, Ghost Ship, Sea Dragon	短剣{wrap:01}ランク１８：凄い切れ味の包{wrap:01}丁。{nl}技：ア{wrap:01}タック・幽霊船{nl}海竜	SLPS_026.37	165FA	71	rel:15E58
 EXE_16645	catalog	War God's Spear	闘神の槍	SLPS_026.37	16645	8	rel:15E5C
-EXE_16651	catalog	Spear Rank 18: Pierces all. Two-handed.[n]Arts: Fang, Triple Stab, Guard Break, Meditation	槍{wrap:01}ランク１８：敵全てを貫く両手{wrap:01}槍。{nl}技：{wrap:02}ファング・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ガードブレイク・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	16651	125	rel:15E60
+EXE_16651	catalog	Spear Rank 18: Two-handed. Hits all.[n]Arts: Fang, Triple Stab, Guard Break, Meditation	槍{wrap:01}ランク１８：敵全てを貫く両手{wrap:01}槍。{nl}技：{wrap:02}ファング・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ガードブレイク・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	16651	125	rel:15E60
 EXE_166D2	catalog	Big Axe	{wrap:01}ビック{wrap:01}アックス	SLPS_026.37	166D2	20	rel:15E64
 EXE_166EA	catalog	Scythe/Axe Rank 17: A two-handed war axe built for destruction.[n]Arts: Attack, Counter, Ghost Ship	鎌／斧{wrap:01}ランク１７：両手用の破壊戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}幽霊船	SLPS_026.37	166EA	85	rel:15E68
 EXE_16743	catalog	Cannon	大砲	SLPS_026.37	16743	4	rel:15E6C
@@ -346,7 +346,7 @@ EXE_17EAD	catalog	Armor forged from a mysterious mineral that fell from the sky.
 EXE_17F0A	catalog	Flame Mail	フレイムメイル	SLPS_026.37	17F0A	14	rel:176E4
 EXE_17F1C	catalog	Magic armor, home to the god of fire. Immune to fire attacks.	火の神が宿る魔法の{wrap:01}鎧。火属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F1C	56	rel:176E8
 EXE_17F58	catalog	Ice Mail	アイスメイル	SLPS_026.37	17F58	12	rel:176EC
-EXE_17F68	catalog	Armor of ice magic, home to the god of water. Immune to water attacks.	水の神が宿る氷魔法の{wrap:01}鎧。水属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F68	58	rel:176F0
+EXE_17F68	catalog	Armor imbued with ice magic, home to the god of water. Immune to water attacks.	水の神が宿る氷魔法の{wrap:01}鎧。水属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F68	58	rel:176F0
 EXE_17FA6	catalog	Wind Armor	{wrap:02}ウィンド{wrap:01}アー{wrap:01}マー	SLPS_026.37	17FA6	25	rel:176F4
 EXE_17FC3	catalog	Magic armor always wrapped in swirling wind. Immune to wind attacks.	鎧の周りを常に風が取り巻く魔法の{wrap:01}鎧。風属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17FC3	70	rel:176F8
 EXE_1800D	catalog	Cuirassier	{wrap:01}キュイ{wrap:01}ラッ{wrap:01}サー	SLPS_026.37	1800D	23	rel:176FC
@@ -356,7 +356,7 @@ EXE_18072	catalog	Armor made from animal shells. Resists water, but weak to fire
 EXE_180AE	catalog	Silver Mail	シル{wrap:01}バーメイル	SLPS_026.37	180AE	17	rel:1770C
 EXE_180C3	catalog	Armor made of silver. It is remarkably strong.	銀を素材に{wrap:01}作った{wrap:01}鎧。強度はかなりのも{wrap:01}の。	SLPS_026.37	180C3	49	rel:17710
 EXE_180F8	catalog	Hero's Cloak	英雄の{wrap:01}マント	SLPS_026.37	180F8	15	rel:17714
-EXE_1810B	catalog	The cloak of a legendary hero. Sometimes sees right through an enemy's attack.	伝説の英雄が使用した{wrap:01}マン{wrap:01}ト。たまに相手の攻撃を見切{wrap:01}る。	SLPS_026.37	1810B	63	rel:17718
+EXE_1810B	catalog	The cloak of a legendary hero. Sometimes lets you anticipate an enemy's attack.	伝説の英雄が使用した{wrap:01}マン{wrap:01}ト。たまに相手の攻撃を見切{wrap:01}る。	SLPS_026.37	1810B	63	rel:17718
 EXE_1814E	catalog	Ancient Armor	太古の鎧	SLPS_026.37	1814E	8	rel:1771C
 EXE_1815A	catalog	Armor unearthed from some ruins. Its ancient power restores HP.	遺跡から出土した{wrap:01}鎧。太古の力でＨＰが回復す{wrap:01}る。	SLPS_026.37	1815A	52	rel:17720
 EXE_18192	catalog	Knight Armor	ナイト{wrap:01}アー{wrap:01}マー	SLPS_026.37	18192	20	rel:17724
@@ -406,11 +406,11 @@ EXE_1881D	catalog	Fully restores both HP and EP. Too bad it's far too bitter to 
 EXE_1886D	catalog	Dragon's Teardrop	ドラ{wrap:01}ゴンの滴	SLPS_026.37	1886D	15	rel:18680
 EXE_18880	catalog	Holy water said to be the tears of a dragon.[n]Returns an ally to battle with 1 HP.	ドラ{wrap:01}ゴンが流した涙といわれる聖{wrap:01}水。ＨＰを１にし{wrap:01}て、戦闘復{wrap:01}帰。	SLPS_026.37	18880	72	rel:18684
 EXE_188CC	catalog	Millennium Herb	千年草の秘薬	SLPS_026.37	188CC	12	rel:18688
-EXE_188DC	catalog	A secret medicine that cures any illness. Heals every ailment (paralysis, sleep, poison, confusion, silence).	どのような病気も治す秘{wrap:01}薬。すべての状態異常{pair}（マ{wrap:01}ヒ、眠{wrap:01}り、{wrap:01}毒、混{wrap:01}乱、沈{wrap:01}黙）を回{wrap:01}復。	SLPS_026.37	188DC	103	rel:1868C
+EXE_188DC	catalog	A secret potion that cures any illness. Cures all status ailments (paralysis, sleep, poison, confusion, silence).	どのような病気も治す秘{wrap:01}薬。すべての状態異常{pair}（マ{wrap:01}ヒ、眠{wrap:01}り、{wrap:01}毒、混{wrap:01}乱、沈{wrap:01}黙）を回{wrap:01}復。	SLPS_026.37	188DC	103	rel:1868C
 EXE_18947	catalog	Healing Orb	癒しの宝珠	SLPS_026.37	18947	10	rel:18690
 EXE_18955	catalog	The holy light of this orb fully restores HP and EP to all allies.	宝珠の聖なる光りにより味方全員のＨＰ・ＥＰを完全回復させ{wrap:01}る。	SLPS_026.37	18955	63	rel:18694
 EXE_18998	catalog	Homemade Lunch	手作りのお弁当	SLPS_026.37	18998	14	rel:18698
-EXE_189AA	catalog	A cute boxed lunch that shows the heart of the woman who made it. Eat it to restore 60 HP.	{wrap:01}作った女性の心が伺えるかわいいお弁{wrap:01}当。食べるとＨＰが６０回{wrap:01}復。	SLPS_026.37	189AA	71	rel:1869C
+EXE_189AA	catalog	A cute boxed lunch made with love. Eat it to restore 60 HP.	{wrap:01}作った女性の心が伺えるかわいいお弁{wrap:01}当。食べるとＨＰが６０回{wrap:01}復。	SLPS_026.37	189AA	71	rel:1869C
 EXE_189F5	catalog	Strawberry Candy	イチゴ{wrap:02}キャン{wrap:01}ディ	SLPS_026.37	189F5	22	rel:186A0
 EXE_18A0F	catalog	A strawberry candy in a cute wrapper. Eat it to restore 50 HP.	包み紙がかわいいイチゴ味の{wrap:02}キャン{wrap:02}ディ。食べるとＨＰが５０回{wrap:01}復。	SLPS_026.37	18A0F	71	rel:186A4
 EXE_18A5A	catalog	Dragon Crystal	竜結晶	SLPS_026.37	18A5A	6	rel:186A8
@@ -430,7 +430,7 @@ EXE_18D3B	catalog	Can call forth "Sunhiton". A pillar of fire strikes one row of
 EXE_18D8D	catalog	Wind Flute	風の笛	SLPS_026.37	18D8D	6	rel:18AF4
 EXE_18D97	catalog	Calls forth "Wistord". A mass of electrically charged air strikes one row of enemies.	{pair}『{indent}{wrap:02}ウィース{wrap:01}トー{wrap:01}ド』{outdent}を呼び出{wrap:01}す。電気を帯びた空気の固まりが敵横１列を襲{wrap:01}う。	SLPS_026.37	18D97	93	rel:18AF8
 EXE_18DF8	catalog	Meteorite	メテオライト	SLPS_026.37	18DF8	12	rel:18AFC
-EXE_18E08	catalog	Calls forth "Arquess". A giant rock crushes all enemies.	{pair}『{indent}{wrap:01}アーク{wrap:01}ウェ{wrap:01}ス』{outdent}を呼び出{wrap:01}す。巨大な岩が敵全体をつぶ{wrap:01}す。	SLPS_026.37	18E08	75	rel:18B00
+EXE_18E08	catalog	Calls forth "Arquess". Giant rocks crush all enemies.	{pair}『{indent}{wrap:01}アーク{wrap:01}ウェ{wrap:01}ス』{outdent}を呼び出{wrap:01}す。巨大な岩が敵全体をつぶ{wrap:01}す。	SLPS_026.37	18E08	75	rel:18B00
 EXE_18E57	catalog	Water God's Wrath	水神の怒り	SLPS_026.37	18E57	10	rel:18B04
 EXE_18E65	catalog	Calls forth "Wardisaster". A raging blizzard attacks all enemies.	{pair}『{indent}{wrap:02}ウォー{wrap:01}ディザス{wrap:02}ター』{outdent}を呼び出{wrap:01}す。猛吹雪が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	18E65	81	rel:18B08
 EXE_18EBA	catalog	Flame Bellows	炎のふいご	SLPS_026.37	18EBA	10	rel:18B0C
@@ -480,7 +480,7 @@ EXE_19751	catalog	A gem said to be a crystallized soul. Grip it tightly to raise
 EXE_19791	catalog	Ancestors' Wisdom	先人の教え	SLPS_026.37	19791	10	rel:194E8
 EXE_1979F	catalog	A book filled with precious words of wisdom. Raises Wisdom.	ありがたいお言葉が書いてある{wrap:01}本。知力が上{wrap:01}昇。	SLPS_026.37	1979F	50	rel:194EC
 EXE_197D5	catalog	Cacus Beak	カカスのくちばし	SLPS_026.37	197D5	16	rel:194F0
-EXE_197E9	catalog	A nut shaped like the beak of an animal called the cacus. Rub on its juice to raise Speed.	カカスという動物のくちばしに似た{wrap:01}実。汁を塗ると素早さが上{wrap:01}昇。	SLPS_026.37	197E9	66	rel:194F4
+EXE_197E9	catalog	A fruit shaped like the beak of an animal called the cacus. Rub on its juice to raise Speed.	カカスという動物のくちばしに似た{wrap:01}実。汁を塗ると素早さが上{wrap:01}昇。	SLPS_026.37	197E9	66	rel:194F4
 EXE_1982F	catalog	Growth Fruit	成長の実	SLPS_026.37	1982F	8	rel:194F8
 EXE_1983B	catalog	Eating this fruit makes you grow rapidly[n]and raises your level.	この実を食べると急激に成長{wrap:01}し、レベルが上が{wrap:01}る。	SLPS_026.37	1983B	52	rel:194FC
 EXE_19873	catalog	Mars Fruit	マルスの実	SLPS_026.37	19873	10	rel:19500
@@ -490,7 +490,7 @@ EXE_198CD	catalog	A welcome health food for anyone worried about recent weight g
 EXE_1991B	catalog	Return Hoop	リ{wrap:02}ターン{wrap:01}フープ	SLPS_026.37	1991B	20	rel:19510
 EXE_19933	catalog	A mysterious item. Step through the hoop and you come out at the exit.	{wrap:01}輪っかをくぐると出口に繋がる不思議なアイテ{wrap:01}ム。	SLPS_026.37	19933	52	rel:19514
 EXE_1996B	catalog	Warding Incense	魔除けのお香	SLPS_026.37	1996B	12	rel:19518
-EXE_1997B	catalog	Incense with a scent that monsters hate. No enemies appear for a certain time.	{wrap:01}モンス{wrap:01}ターの嫌がる匂いを漂わせるお{wrap:01}香。一定時{wrap:01}間、敵が出現しな{wrap:01}い。	SLPS_026.37	1997B	79	rel:1951C
+EXE_1997B	catalog	Incense with a scent that monsters hate. Keeps enemies away for a while.	{wrap:01}モンス{wrap:01}ターの嫌がる匂いを漂わせるお{wrap:01}香。一定時{wrap:01}間、敵が出現しな{wrap:01}い。	SLPS_026.37	1997B	79	rel:1951C
 EXE_199CE	catalog	Green Fruit	緑の果実	SLPS_026.37	199CE	8	rel:19520
 EXE_199DA	catalog	A mysterious fruit. Raises every stat.	不思議な果{wrap:01}実。全てのパラ{wrap:01}メー{wrap:01}ターが上昇す{wrap:01}る。	SLPS_026.37	199DA	56	rel:19524
 EXE_19B4E	catalog	Withered Rose	しおれたバラ	SLPS_026.37	19B4E	12	rel:19660
@@ -514,7 +514,7 @@ EXE_19FD3	catalog	A cross pendant worn by the nuns of Setima Abbey.	セ{wrap:01}
 EXE_1A01D	catalog	Unused	欠番	SLPS_026.37	1A01D	4	rel:19BE8
 EXE_1A025	catalog	Phew... Good grief.	{wrap:01}ふぅ～やれやれだ{wrap:01}よ。	SLPS_026.37	1A025	26	rel:19BEC
 EXE_1A043	catalog	Two Dresses	服２着	SLPS_026.37	1A043	6	rel:19BF0
-EXE_1A04D	catalog	Everyday clothes for women. Stolen from a house at the risk of life and limb, for dressing in drag.	女性用の普段{wrap:01}着。女装するために民家から命がけで{wrap:01}盗んだも{wrap:01}の。	SLPS_026.37	1A04D	67	rel:19BF4
+EXE_1A04D	catalog	Everyday women's clothes. We risked life and limb stealing these from someone's house just to dress in drag.	女性用の普段{wrap:01}着。女装するために民家から命がけで{wrap:01}盗んだも{wrap:01}の。	SLPS_026.37	1A04D	67	rel:19BF4
 EXE_1A094	catalog	Leopard Key	豹の鍵	SLPS_026.37	1A094	6	rel:19BF8
 EXE_1A09E	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a leopard.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。豹の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A09E	68	rel:19BFC
 EXE_1A0E6	catalog	Snake Key	蛇の鍵	SLPS_026.37	1A0E6	6	rel:19C00
@@ -608,7 +608,7 @@ EXE_1AD69	catalog	A timeworn key made of cherry wood. What could it be for?	桜�
 EXE_1AD9D	catalog	Mysterious Note	謎の紙切れ	SLPS_026.37	1AD9D	10	rel:19D60
 EXE_1ADAB	catalog	"Note the horse's position. Find the room with a knight facing away in that spot and pull the lever. Fail and guards come."	{pair}「{indent}馬の位置を覚え{wrap:01}て、同じ位置に背向きの騎士がいる部屋を探しレ{wrap:01}バー操{wrap:01}作。失敗すると警備{wrap:01}兵」{outdent}とあ{wrap:01}る。	SLPS_026.37	1ADAB	117	rel:19D64
 EXE_1AF4C	catalog	Edge Stab	{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	1AF4C	20	rel:1AE60
-EXE_1AF64	catalog	A stab at the enemy from a dash. High accuracy.	{wrap:01}ダッ{wrap:01}シュから敵を突き刺す{wrap:01}技。命中率が高{wrap:01}い。	SLPS_026.37	1AF64	54	rel:1AE64
+EXE_1AF64	catalog	Dashes forward and stabs the enemy. High accuracy.	{wrap:01}ダッ{wrap:01}シュから敵を突き刺す{wrap:01}技。命中率が高{wrap:01}い。	SLPS_026.37	1AF64	54	rel:1AE64
 EXE_1AF9E	catalog	Air Strike	エアストライク	SLPS_026.37	1AF9E	14	rel:1AE68
 EXE_1AFB0	catalog	Attacks the enemy with a vacuum blade. Wind element.	真空の刃で敵を攻撃する{wrap:01}技。風属{wrap:01}性。	SLPS_026.37	1AFB0	40	rel:1AE6C
 EXE_1AFDC	catalog	Death Flicker	デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1AFDC	20	rel:1AE70
@@ -632,7 +632,7 @@ EXE_1B21D	catalog	Restores HP to one ally. Sometimes fails.	味方１人のＨ�
 EXE_1B24D	catalog	Ghost Ship	幽霊船	SLPS_026.37	1B24D	6	rel:1AEB8
 EXE_1B257	catalog	Freezes the enemy in place, then brings down a thunderbolt. Water element.	凍ら{wrap:01}せ、敵の動きを封{wrap:01}じ、雷を落と{wrap:01}す。水属{wrap:01}性。	SLPS_026.37	1B257	56	rel:1AEBC
 EXE_1B293	catalog	Sea Dragon	海竜	SLPS_026.37	1B293	4	rel:1AEC0
-EXE_1B29B	catalog	Slams the wrath of the Sea Dragon into the enemy. Water element.	海竜の怒り{wrap:01}を、敵に叩き付け{wrap:01}る。水属{wrap:01}性。	SLPS_026.37	1B29B	47	rel:1AEC4
+EXE_1B29B	catalog	Unleashes the Sea Dragon's wrath on the enemy. Water element.	海竜の怒り{wrap:01}を、敵に叩き付け{wrap:01}る。水属{wrap:01}性。	SLPS_026.37	1B29B	47	rel:1AEC4
 EXE_1B2CE	catalog	Second Star	セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	1B2CE	20	rel:1AEC8
 EXE_1B2E6	catalog	Slashes the enemy twice in a row. Absorbs HP.	敵を２回連続で斬りつけ{wrap:01}る。ＨＰ吸{wrap:01}収。	SLPS_026.37	1B2E6	42	rel:1AECC
 EXE_1B314	catalog	Misty Moon	ミス{wrap:01}ティ{wrap:02}ムーン	SLPS_026.37	1B314	20	rel:1AED0
@@ -742,7 +742,7 @@ EXE_1C190	catalog	A goddess's blessing heals one ally's ailments (paralysis, sle
 EXE_1C1F5	catalog	Again	アゲ{wrap:01}イン	SLPS_026.37	1C1F5	11	rel:1C0D4
 EXE_1C204	catalog	A small divine blessing revives an ally with 1 HP.	神の小さな祝福によ{wrap:01}り、ＨＰ１で仲間を復活させ{wrap:01}る。	SLPS_026.37	1C204	54	rel:1C0D8
 EXE_1C23E	catalog	Effection	イ{wrap:01}フェク{wrap:02}ション	SLPS_026.37	1C23E	20	rel:1C0DC
-EXE_1C256	catalog	Grants a divine prayer to an ally, reviving them with full HP.	神の祈りを仲間に与{wrap:01}え、ＨＰを最大の状態で復活させ{wrap:01}る。	SLPS_026.37	1C256	58	rel:1C0E0
+EXE_1C256	catalog	A divine prayer revives an ally with full HP.	神の祈りを仲間に与{wrap:01}え、ＨＰを最大の状態で復活させ{wrap:01}る。	SLPS_026.37	1C256	58	rel:1C0E0
 EXE_1C2CC	catalog	Fall Asleep	{wrap:02}フォールアス{wrap:01}リープ	SLPS_026.37	1C2CC	24	rel:1C298
 EXE_1C2E8	catalog	Warm air drifts in, and a very deep sleep falls on all enemies.	暖かな空気が流{wrap:01}れ、敵全体をとても深い眠りが襲{wrap:01}う。	SLPS_026.37	1C2E8	54	rel:1C29C
 EXE_1C322	catalog	Layfia	レイ{wrap:01}フィア	SLPS_026.37	1C322	13	rel:1C2A0
@@ -774,21 +774,21 @@ EXE_1C6DB	catalog	Heightens one ally's natural healing ability, restoring HP.	�
 EXE_1C715	catalog	Absolute	アブソ{wrap:01}ルート	SLPS_026.37	1C715	15	rel:1C4C8
 EXE_1C728	catalog	A mysterious light brings out the target's full potential.	不思議な光{wrap:01}が、対象者の限界を引き出してくれ{wrap:01}る。	SLPS_026.37	1C728	52	rel:1C4CC
 EXE_1C7D8	catalog	Run Away and Win	逃げるが勝ち	SLPS_026.37	1C7D8	12	rel:1C76C
-EXE_1C7E8	catalog	You may gain experience and money even if you run away. The parting shot:[n]"Hmph! Count yourself lucky!"	逃走しても経験値と金が入ることがあ{wrap:01}る。{nl}捨てゼリフは{pair}『{indent}{wrap:02}フッ！　命拾いした{wrap:02}な！』{outdent}	SLPS_026.37	1C7E8	93	rel:1C770
+EXE_1C7E8	catalog	You may gain experience and money even if you run away. The parting shot:[n]"Heh! I'll let you live!"	逃走しても経験値と金が入ることがあ{wrap:01}る。{nl}捨てゼリフは{pair}『{indent}{wrap:02}フッ！　命拾いした{wrap:02}な！』{outdent}	SLPS_026.37	1C7E8	93	rel:1C770
 EXE_1C849	catalog	Made You Look	アホが見る	SLPS_026.37	1C849	10	rel:1C774
 EXE_1C857	catalog	Shouts, "Hey! What's that!?"[n]Now and then, someone falls for it and eats a first strike.	{pair}『{indent}{wrap:01}あ！あれは何{wrap:02}だ？』{outdent}と叫{wrap:01}ぶ。{nl}たまに{wrap:01}ひっか{wrap:01}かって先制攻撃されるヤツがい{wrap:01}る。	SLPS_026.37	1C857	98	rel:1C778
 EXE_1C8BD	catalog	First Strike Wins	先手必勝	SLPS_026.37	1C8BD	8	rel:1C77C
-EXE_1C8C9	catalog	When in perfect health, lands one guaranteed critical hit per battle.[n]"Here I go, on top form!!"	体調が万全だ{wrap:01}と、１戦闘に１回だけ確実にクリ{wrap:01}ティカルを出せ{wrap:01}る。{nl}{pair}『{indent}いく{wrap:01}ぜ、絶好調～{wrap:03}～ッ！』{outdent}	SLPS_026.37	1C8C9	109	rel:1C780
+EXE_1C8C9	catalog	When in perfect health, lands one guaranteed critical hit per battle.[n]"Here I go! I'm on fiiire!!"	体調が万全だ{wrap:01}と、１戦闘に１回だけ確実にクリ{wrap:01}ティカルを出せ{wrap:01}る。{nl}{pair}『{indent}いく{wrap:01}ぜ、絶好調～{wrap:03}～ッ！』{outdent}	SLPS_026.37	1C8C9	109	rel:1C780
 EXE_1C93A	catalog	Natural Airhead	天然ボケ	SLPS_026.37	1C93A	8	rel:1C784
 EXE_1C946	catalog	Resists status attacks.[n]Apparently doesn't even notice being hit.	状態変化攻撃がききにく{wrap:01}い。{nl}食{wrap:01}らったことに気づかないらし{wrap:01}い。	SLPS_026.37	1C946	69	rel:1C788
 EXE_1C98F	catalog	Love Love My Hero	好き好き勇者様	SLPS_026.37	1C98F	14	rel:1C78C
 EXE_1C9A1	catalog	The more danger her beloved [Alfred] is in, the sharper her magic gets.	愛しの{name:00}が{wrap:01}ピンチになるほ{wrap:01}ど、魔法が冴え{wrap:01}る。	SLPS_026.37	1C9A1	52	rel:1C790
 EXE_1C9D9	catalog	Zillion Megatons	１億メガ{wrap:01}トン	SLPS_026.37	1C9D9	15	rel:1C794
-EXE_1C9EC	catalog	Can unleash mighty magic when [Alfred] is knocked out. But...[n]"How dare you hurt [Al]!!"	{name:00}が戦闘不能になる{wrap:01}と、強力魔法が発動可能{wrap:01}に。でも{wrap:01}…。{nl}{pair}『{indent}よくも{dynamic:0022}{wrap:07}をーーーー！！』{outdent}	SLPS_026.37	1C9EC	101	rel:1C798
+EXE_1C9EC	catalog	Can unleash mighty magic when [Alfred] is knocked out. But...[n]"How daaare you hurt [Al]!!"	{name:00}が戦闘不能になる{wrap:01}と、強力魔法が発動可能{wrap:01}に。でも{wrap:01}…。{nl}{pair}『{indent}よくも{dynamic:0022}{wrap:07}をーーーー！！』{outdent}	SLPS_026.37	1C9EC	101	rel:1C798
 EXE_1CA55	catalog	Brave Face	やせ我慢	SLPS_026.37	1CA55	8	rel:1C79C
-EXE_1CA61	catalog	Once per battle, can recover from being knocked out at the end of the turn.[n]"Th-this is nothing!"	１戦闘に１回だ{wrap:01}け、{wrap:02}ターン終了時に戦闘不能から復活でき{wrap:01}る。{nl}{pair}『{indent}な{wrap:01}…、{wrap:01}なんのこれし{wrap:02}き！』{outdent}	SLPS_026.37	1CA61	108	rel:1C7A0
+EXE_1CA61	catalog	Once per battle, if knocked out, the user can revive at the end of the turn.[n]"Th-this is nothing!"	１戦闘に１回だ{wrap:01}け、{wrap:02}ターン終了時に戦闘不能から復活でき{wrap:01}る。{nl}{pair}『{indent}な{wrap:01}…、{wrap:01}なんのこれし{wrap:02}き！』{outdent}	SLPS_026.37	1CA61	108	rel:1C7A0
 EXE_1CAD1	catalog	Meat Carpet	肉{wrap:01}じゅう{wrap:01}たん	SLPS_026.37	1CAD1	18	rel:1C7A4
-EXE_1CAE7	catalog	Makes fire and water attacks less effective.	炎と水属性の攻撃がききにくくな{wrap:01}る。	SLPS_026.37	1CAE7	37	rel:1C7A8
+EXE_1CAE7	catalog	Makes the user more resistant to fire and water attacks.	炎と水属性の攻撃がききにくくな{wrap:01}る。	SLPS_026.37	1CAE7	37	rel:1C7A8
 EXE_1CB10	catalog	About Luv	あいについて	SLPS_026.37	1CB10	12	rel:1C7AC
 EXE_1CB20	catalog	When Irisha's HP falls to 1/4 or less, Attack goes up![n]"Irisha! Watch me!"	イ{wrap:01}リー{wrap:01}シャのＨＰが１／４以下になる{wrap:01}と、攻撃力{wrap:01}アッ{wrap:01}プ！{nl}{pair}『{indent}イ{wrap:01}リー{wrap:02}シャ！　見ていてく{wrap:02}れ！』{outdent}	SLPS_026.37	1CB20	116	rel:1C7B0
 EXE_1CB98	catalog	Pupil's Care	弟子の気配り	SLPS_026.37	1CB98	12	rel:1C7B4
@@ -1003,7 +1003,7 @@ EXE_129E8	convert		ＣＯＮＶＥＲＴ	SLPS_026.37	129E8	14	hi:12090+12094
 EXE_129F7	convert	Yes[n]No	はい{nl}いいえ	SLPS_026.37	129F7	12	hi:12698+1269C
 EXE_12A04	convert	Read[n]Don't	読む{nl}読まない	SLPS_026.37	12A04	14	hi:126A8+126AC
 EXE_12A13	convert	Slot 1	スロット１	SLPS_026.37	12A13	10	hi:123C0+123C4
-EXE_12A1E	convert	This will convert data from the[n]Pandora Max Series.[n]Please press the [c4]○[c7] button.	パンドラＭＡＸシリーズの{nl}データコンバートを行います{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12A1E	84	-
+EXE_12A1E	convert	This converts data from the[n]Pandora Max Series.[n]Please press the [c4]○[c7] button.	パンドラＭＡＸシリーズの{nl}データコンバートを行います{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12A1E	84	-
 EXE_12A73	convert	Please insert a memory card containing[n]Max Series data into the slot and[n]press the [c4]○[c7] button.[n](Press the [c1]×[c7] button to cancel.)	ＭＡＸシリーズのデータが入った{nl}メモリーカードをスロットに挿入して{nl}{color:04}○{color:07}ボタンを押してください。{nl}（{color:01}×{color:07}ボタンでキャンセルします）	SLPS_026.37	12A73	138	hi:11DDC+11DE0
 EXE_12AFE	convert	Finish converting data[n]and start the game?	データコンバートを終了して{nl}ゲームを始めますか？	SLPS_026.37	12AFE	48	hi:11E08+11E0C
 EXE_12B2F	convert	Checking the memory card in slot 1.	スロット１のメモリーカードを検索中です	SLPS_026.37	12B2F	38	hi:11E74+11E78,hi:11F7C+11F80
@@ -1011,7 +1011,7 @@ EXE_12B56	convert	There is no memory card in slot 1.[n]Please press the [c4]○[
 EXE_12B9D	convert	The memory card in slot 1[n]is not formatted.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードは{nl}フォーマットされていません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12B9D	88	hi:11FBC+11FC0
 EXE_12BF6	convert	Could not load data from[n]the memory card in slot 1.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードの{nl}データロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12BF6	88	hi:11FDC+11FE0
 EXE_12C4F	convert	Found data that can be converted[n]on the memory card in slot 1.[n]Converting the data.	スロット１のメモリーカードに{nl}変換可能なデータを見つけました{nl}データを変換します	SLPS_026.37	12C4F	80	hi:11F34+11F38
-EXE_12CA0	convert	There is no data that can be converted[n]on the memory card in slot 1.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードには{nl}変換可能なデータが見つかりません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12CA0	96	hi:12004+12008
+EXE_12CA0	convert	There is no data to convert[n]on the memory card in slot 1.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードには{nl}変換可能なデータが見つかりません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12CA0	96	hi:12004+12008
 EXE_12D01	convert	Data conversion is complete.[n]Convert other data?	データの変換を終了しました。{nl}ほかのデータをコンバートしますか？	SLPS_026.37	12D01	64	-
 EXE_12D42	convert		{clear}{str}{xy:C800}{num:03}／{num:03}{nl}{str}	SLPS_026.37	12D42	20	hi:12898+1289C,hi:129AC+129B0
 EXE_12D57	convert		□□□□□□□□□□	SLPS_026.37	12D57	20	-
@@ -1048,7 +1048,7 @@ EXE_5C673	save	Save failed.[n]Please press the [c4]○[c7] button.	セーブに�
 EXE_5C6A8	save	Load failed.[n]Please press the [c4]○[c7] button.	ロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C6A8	52	hi:EFA4+EFA8,hi:F71C+F720
 EXE_5C6DD	save	Save complete.[n]Please press the [c4]○[c7] button.	セーブが終了しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C6DD	52	hi:F188+F18C,hi:FA9C+FAA0
 EXE_5C712	save	Data loaded.[n]Is this the data you want?	ロードしました{nl}このデータでよろしいですか？	SLPS_026.37	5C712	44	hi:F004+F008,hi:F75C+F760
-EXE_5C73F	save	There is already data here.[n]Do you want to overwrite it?	既にデータが存在します{nl}上書きしてもよろしいですか？	SLPS_026.37	5C73F	52	hi:F0E4+F0EC,hi:FA00+FA08
+EXE_5C73F	save	Data already exists here.[n]Overwrite it?	既にデータが存在します{nl}上書きしてもよろしいですか？	SLPS_026.37	5C73F	52	hi:F0E4+F0EC,hi:FA00+FA08
 EXE_5C774	save	There is no data on the memory card.[n]Please press the [c4]○[c7] button.	メモリーカードにデータがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C774	66	hi:EF5C+EF60,hi:F6D4+F6D8
 EXE_5C7B7	save	Please do not remove the memory card.	メモリーカードを抜かないで下さい	SLPS_026.37	5C7B7	32	hi:1042C+10430
 EXE_5C7D8	save	[str][n][str]{xy:B010}Level [num02]{xy:A020}TIME [num03]:[num02]:[num02]	{str}{nl}{str}{xy:B010}レベル{num:02}{xy:A020}ＴＩＭＥ{num:03}：{num:02}：{num:02}	SLPS_026.37	5C7D8	44	hi:FF74+FF78

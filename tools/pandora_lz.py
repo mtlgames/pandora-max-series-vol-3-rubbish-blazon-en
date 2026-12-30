@@ -69,10 +69,10 @@ def decompress(data: bytes, offset: int = 0) -> tuple[bytes, int]:
     return bytes(out), pos - offset
 
 
-def _match(data, pos):
+def _match(data, pos, window=8192):
     """Longest match, nearest on ties. The original encoder uses short distances 1..255."""
     end = min(len(data), pos + 8192)
-    start = max(0, pos - 8192)
+    start = max(0, pos - window)
     length, distance = 1, 0
     # A two-byte match is profitable only in the short window.
     if pos + 2 <= end:
@@ -92,8 +92,34 @@ def _match(data, pos):
     return distance, length
 
 
-def compress(data: bytes) -> bytes:
-    """Allocate each 32-bit word when the decoder would first request it."""
+def _extra(length, base):
+    """Bits of the length beyond the token's own field."""
+    return 2 * (length - base).bit_length() + 1 if length >= base else 0
+
+
+def cheapest(data):
+    """[(distance, length)] by position for the fewest bits, for a stream that has to be smaller than the original's."""
+    end = len(data)
+    cost, best = [0] * (end + 1), [(0, 1)] * end
+    for pos in range(end - 1, -1, -1):
+        low, pick = 9 + cost[pos + 1], (0, 1)
+        far = _match(data, pos)
+        near = far if far[0] < 256 else _match(data, pos, 255)
+        for (distance, longest), base, bits in ((near, 5, 12), (far, 10, 18)):
+            if not distance or bits == 18 and distance < 256:
+                continue
+            shortest = 2 if bits == 12 else 3
+            for length in {longest, *range(shortest, min(longest, 48) + 1)}:
+                c = bits + _extra(length, base) + cost[pos + length]
+                if c < low:
+                    low, pick = c, (distance, length)
+        cost[pos], best[pos] = low, pick
+    return best
+
+
+def compress(data: bytes, best=None) -> bytes:
+    """Allocate each 32-bit word when the decoder would first request it. `best`: cheapest(data) in place of the
+    original encoder's longest match."""
     out = bytearray(struct.pack("<I", len(data)))
     flag_pos = left = 0
 
@@ -116,7 +142,7 @@ def compress(data: bytes) -> bytes:
     octets, halves = slots(1), slots(2)
     pos = 0
     while pos < len(data):
-        distance, length = _match(data, pos)
+        distance, length = best[pos] if best else _match(data, pos)
         if not distance:
             bits(0, 1)
             out[next(octets)] = data[pos]

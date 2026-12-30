@@ -29,12 +29,12 @@ SYSD_SUKI2_003F4	lyrics	I love you, my hero[n]  even when you're shy[n]I love yo
 SYSD_SUKI2_00435	lyrics	I love you, my hero[n]  everything you are[n]I love you, my hero[n]  with all my heart	{clear}好きよ勇者さま{nl}　あなたの全て{nl}好きよ勇者さま{nl}　愛しています	SYSD.GRP/SUKI2.BIN	435	64	abs:FC
 SYSD_SUKI2_00476	lyrics	[n]Interlude: 30 seconds	{clear}　{nl}間奏：３０秒	SYSD.GRP/SUKI2.BIN	476	18	abs:8C
 SYSD_SUKI2_00489	lyrics	Spoken[n][c2]Chief, I...[n]I'll become a hero![n]I'll become a hero, and...	{clear}セリフ{nl}{color:02}村長、オレ……{nl}勇者になるよ{nl}勇者になって…	SYSD.GRP/SUKI2.BIN	489	57	-
-SYSD_SUKI2_004C3	lyrics	[n]Girls'll be falling[n]all over me![c4]＠	{clear}　{nl}モテモテ{nl}だもんねー{color:04}＠{color:07}	SYSD.GRP/SUKI2.BIN	4C3	34	-
+SYSD_SUKI2_004C3	lyrics	[n]I'll have girls falling[n]all over me![c4]＠	{clear}　{nl}モテモテ{nl}だもんねー{color:04}＠{color:07}	SYSD.GRP/SUKI2.BIN	4C3	34	-
 SYSD_SUKI2_004E6	lyrics	Alfred[n]"Chief, I...[n]I'll become a hero![n]I'll become a hero, and"	{clear}アルフレッド{nl}「{indent}村長、オレ……{nl}勇者になるよ{nl}勇者になって」{outdent}	SYSD.GRP/SUKI2.BIN	4E6	66	-
 SYSD_SUKI2_00529	lyrics	And what do heroes do?[n]They fight bandits to make a name,	{clear}イリーシャ{nl}「{indent}勇者といえば{nl}名をあげる為に山賊と戦ったり、	SYSD.GRP/SUKI2.BIN	529	62	-
 SYSD_SUKI2_00568	lyrics	they sit the Dragon Knights exam,[n]they duel student council presidents,	{clear}ドラゴンナイツの試験を受けたり、生徒会長と勝負したり、	SYSD.GRP/SUKI2.BIN	568	56	-
 SYSD_SUKI2_005A1	lyrics	and in the end they get laid off[n]and have to build bombs!	{clear}果てはリストラされて爆弾を作らなければならない	SYSD.GRP/SUKI2.BIN	5A1	48	-
 SYSD_SUKI2_005D2	lyrics	It's such a dangerous job, isn't it~!	{clear}危険な職業ではありませんか～！」{outdent}	SYSD.GRP/SUKI2.BIN	5D2	36	-
-SYSD_SUKI2_005F7	lyrics	YOU ARE AN IDIOT.[n]GO GET EATEN BY MON-STERS.	{clear}ドグー{nl}「{indent}アナタバカデスネ。もんすたーニクワレテシマイナサイ」{outdent}	SYSD.GRP/SUKI2.BIN	5F7	68	-
-SYSD_SUKI2_0063C	lyrics	Eek! If you must eat someone,[n]eat me, Stein-sama!	{clear}もあもあ{nl}「{indent}いやーん。{nl}たべるなら{nl}わたしをたべて{nl}ステインさま」{outdent}	SYSD.GRP/SUKI2.BIN	63C	72	-
+SYSD_SUKI2_005F7	lyrics	YOU ARE IDIOT.[n]GO GET EATEN BY MON-STERS.	{clear}ドグー{nl}「{indent}アナタバカデスネ。もんすたーニクワレテシマイナサイ」{outdent}	SYSD.GRP/SUKI2.BIN	5F7	68	-
+SYSD_SUKI2_0063C	lyrics	Eeeek![n]If you're gonna eat somebody,[n]eat widdle me,[n]Stein-sama!	{clear}もあもあ{nl}「{indent}いやーん。{nl}たべるなら{nl}わたしをたべて{nl}ステインさま」{outdent}	SYSD.GRP/SUKI2.BIN	63C	72	-
 SYSD_SUKI2_00685	lyrics	Female {font:FF}Phorkyas{font:00}[n]"Y'all take responsibility[n]for me, too, ya hear!!"	{clear}女版{font:FF}フォルキュアス{font:00}{nl}「{indent}おらのせぎにんもとっでけれ～!!」{outdent}	SYSD.GRP/SUKI2.BIN	685	66	-

@@ -50,6 +50,12 @@ def test_long_text_pages_with_a_key_press():
         assert page.count('{nl}') < 4
 
 
+def test_speaker_lines_inside_a_battle_message():
+    markup, bad = compose('OVERLAY_BATTLE_09212', '"Whoa!"[wait][@フォルキュアス]"Stay calm!"')
+    assert not bad
+    assert '{waitpage}Phorkyas{nl}"Stay calm!"' in markup
+
+
 def test_one_line_fields_refuse_long_text():
     item = next(e for e in batches.index().values() if e['box'] == 'equipment')
     assert batches.width_problems(item, 'Knife') == []

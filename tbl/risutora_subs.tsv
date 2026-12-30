@@ -1,0 +1,30 @@
+first	last	y	jp	en	source
+70	121	104	平成不況、大ニッポン	Great Japan,|Great Slump	LI001
+124	185	104	バブルがはじけ|お先真っ暗の今	Bubble burst,|future pitch black	LI002
+188	249	112	サラリーマンが危ない！！	Salarymen are in danger!!	LI003
+280	339	112	リストラの朝	Layoff Morning	TITL
+342	405	104	ある朝、大河原泰造は突然、肩をたたかれた。	One day,|a tap on the shoulder.	LI004; his name follows two cues later
+406	449	24	ぽん	PAT	DR00
+450	535	104	大河原泰造46歳。世間の風は冷たかった。	Taizo Ogawara, 46.|The world was a cold place.	LI005; the card fades out over the next shot
+546	640	158	車田「やあ、新入りだね。|大丈夫、つらいのは最初の一週間ぐらいだよ。	Kurumada: "Hey, new guy.|Only the first week hurts.	DKGD_O.BIN_000604
+641	735	158	すぐなれるから。|子供は家に帰ってこないし、	You'll soon be used to it.|My kids never come home,	DKGD_O.BIN_000604
+736	829	158	奥さんは男つくって逃げるし、|気楽なもんだよ、わっはっは」	my wife ran off with a guy.|A carefree life! Ha-ha!"	DKGD_O.BIN_000604
+830	941	158	染山「私なんか、もう家ないもんね。|公園にテント張って、楽しく暮らすのさ。	Someyama: "Me? I'm homeless!|I live it up in a park tent.	DKGD_O.BIN_0006D8
+942	1053	158	さあ、あんたも仲間だ。|リストラ・ライフを楽しもうよ」	C'mon, you're one of us.|Enjoy the laid-off life!"	DKGD_O.BIN_0006D8
+1118	1179	112	いやだ	NO WAY	LI006-LI008, three flashes
+1184	1207	104	リストラなんていやだ！！	NO LAYOFF|FOR ME!!	LI009
+1268	1353	104	…そうだ。爆弾を作ってしまおう。|そして、会社を爆破するのだ。	...I know. I'll make a bomb|and blow up the company.	LI010
+1364	1425	112	会社が悪い	BLAME THE COMPANY	LI011
+1442	1503	112	政治が悪い	BLAME THE POLITICIANS	LI012
+1520	1579	112	ニッポンが悪い	BLAME JAPAN	LI013
+1596	1655	198	会社爆破計画を実行に移す	Now his bomb plot begins:	LI014, moved up over the silent bomb shot
+1656	1715	112	「太陽を盗んだ男」|大河原泰造。	"The Man Who Stole the Sun"	LI014, white card
+1716	1775	112	が、しかし…	BUT THEN...	LI015
+1776	1821	24	バーン	BAM!	DR04
+1822	1943	104	会社には先客がいた。|会社を占拠したテロリスト軍団と、|いやがおうにも戦うことになって|しまったリストラ男のダイ・ハード。	Terrorists got there first.|Now it's a laid-off Die Hard.	LI016
+1972	2181	158	泰造「…な、なんてことだ。|どうして私をクビにした|部長のバカヤロウを助けにゃあならんのだ」	Taizo: "...I-I don't believe this.|Why save the idiot boss|who fired me?"	DKGD_O.BIN_000830
+2204	2324	96	男泰造46歳|果たして自分を捨てた会社を救うことはできるのか！？	TAIZO, AGE 46|Can he save the firm|that dumped him!?	LI017; cross-fades into the next card
+2325	2423	104	「ドラゴンナイツ・グロリアス」に続き、|飯島健男が送る	After "Dragon Knights Glorious,"|from Takeo Iijima:	LI018
+2424	2523	104	全サラリーマン待望の|ココロの癒しゲーム、ついに登場！！	At last, a soul-healing game|for all salarymen!!	LI018
+2540	2609	153	泰造「みなさん…、|一緒に幸せになりましょう」	Taizo: "Let's all find|happiness together."	DKGD_O.BIN_0008C0
+2610	2883	96	ニッポンのサラリーマンの幸せを考え、近日公開。	For the happiness|of Japan's salarymen,|coming soon.	LI019; this version says "coming soon", Vol. 1's "spring 2000"

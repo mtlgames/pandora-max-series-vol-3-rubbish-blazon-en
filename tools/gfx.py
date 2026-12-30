@@ -7,7 +7,8 @@
     python -X utf8 tools/gfx.py sheet GROUP       work/gfx/GROUP_sheet.png, original beside English, for a look
 
 gfx/GROUP.tsv columns: image, jp, en, rects, font, size, fill, line, align, note
-  image  ARCHIVE/MEMBER, #n for the n-th TIM of a .FUS or .SFL: LBST.BIN/TITLESET.SFL#4, SYSD.GRP/SHOP.PCK/WINDOW05.DIV;
+  image  ARCHIVE/MEMBER, #n for the n-th TIM of a .FUS or .SFL, frame of an .ANI or block of a battle .BIN:
+         LBST.BIN/TITLESET.SFL#4, SYSD.GRP/SHOP.PCK/WINDOW05.DIV;
          NAME@i when an archive holds the name more than once (i = its directory position)
   en     what the picture says in English, | between lines
   rects  x,y,w,h of the area(s) to clear and draw in, ; between them; "all" for the whole picture. With several rects
@@ -19,7 +20,7 @@ gfx/GROUP.tsv columns: image, jp, en, rects, font, size, fill, line, align, note
 A row with `keep` in note stays Japanese or was already English; say why there.
 """
 from pathlib import Path
-from struct import unpack_from
+from struct import pack, unpack_from
 import sys
 
 from PIL import Image, ImageChops, ImageDraw, ImageFont
@@ -192,6 +193,64 @@ def tims(data):
     return out
 
 
+def tim(bpp, w, h, palette, pixels):
+    """A TIM around raw palette and pixel bytes."""
+    clut = pack("<IHHHH", 12+len(palette), 0, 0, len(palette)//2, 1)+palette if palette else b""
+    return (pack("<II", 0x10, {4: 0, 8: 1, 16: 2}[bpp] | (8 if palette else 0)) + clut
+            + pack("<IHHHH", 12+len(pixels), 0, 0, w*bpp//16, h) + pixels)
+
+
+def ani_frames(data):
+    """(offset, stored length, palette bytes, bpp, w, h, raw) of every frame of an .ANI: header of 16 bytes (w, h,
+    frames, 1, 0, depth, 0, raw size with 2 on top for LZ), 16 bytes a frame (w, h, x, y, offset, time), then the
+    frames, palette first."""
+    count, depth, packed = data[4], data[7], data[15] == 2
+    bpp = (4, 8, 16)[depth]
+    starts = [unpack_from("<HHHHI", data, 16+16*i) for i in range(count)]
+    for w, h, _, _, at in starts:
+        clut = (32, 512, 0)[depth]
+        size = clut+w*h*bpp//8
+        raw, used = pandora_lz.decompress(data[at:]) if packed else (data[at:at+size], size)
+        yield at, used, clut, bpp, w, h, raw
+
+
+def ani_tims(data):
+    return [tim(bpp, w, h, raw[:clut], raw[clut:]) for _, _, clut, bpp, w, h, raw in ani_frames(data)]
+
+
+def ani_put(data, new):
+    """The .ANI with frames {index: TIM} replaced; later offsets move with a packed frame's length."""
+    frames = list(ani_frames(data))
+    out, moved = bytearray(data[:min(f[0] for f in frames)]), {}
+    for i in sorted(range(len(frames)), key=lambda i: frames[i][0]):
+        at, used, clut, *_, raw = frames[i]
+        if at not in moved:
+            stored = data[at:at+used]
+            if i in new:
+                body = new[i][20:20+clut]+new[i][-(len(raw)-clut):]
+                stored = compress(body) if data[15] == 2 else body
+            moved[at] = len(out)
+            out += stored+bytes(-len(stored) % 4)
+        out[24+16*i:28+16*i] = moved[at].to_bytes(4, "little")
+    return bytes(out)
+
+
+def blocks(data):
+    """The LZ streams of a battle .BIN, listed by the offsets at its start."""
+    offsets = unpack_from(f"<{u32(data)//4}I", data)
+    return [decompress(data[at:]) for at in offsets]
+
+
+def blocks_put(data, new):
+    offsets = [*unpack_from(f"<{u32(data)//4}I", data), len(data)]
+    out = bytearray(data[:offsets[0]])
+    for i, (at, end) in enumerate(zip(offsets, offsets[1:])):
+        out[4*i:4*i+4] = len(out).to_bytes(4, "little")
+        stream = compress(new[i]) if i in new else data[at:end]
+        out += stream+bytes(-len(stream) % 4)
+    return bytes(out)
+
+
 def source(name):
     """Bytes of the picture a row names."""
     name, _, n = name.partition("#")
@@ -199,9 +258,10 @@ def source(name):
     data = archive(top)[path[0]]
     for part in path[1:]:
         data = dict(members(data))[part]
-    if part_of(name) in ("SFL", "Z32"):
+    kind = part_of(name)
+    if kind in ("SFL", "Z32"):
         data = decompress(data)
-    return tims(data)[int(n)] if n else data
+    return {"ANI": ani_tims, "BIN": blocks}.get(kind, tims)(data)[int(n)] if n else data
 
 
 def part_of(name):

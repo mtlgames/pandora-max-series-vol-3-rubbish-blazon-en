@@ -254,7 +254,7 @@ SYSDATA_SL_NAME2_00184	convert	Day 1: Ogata-san's Room	１日目・緒方{wrap:0
 SYSDATA_SL_NAME2_001A1	convert	Day 1: Key Found	１日目・鍵発見	SYSDATA.GRP/SL_NAME2.BIN	1A1	14	abs:34
 SYSDATA_SL_NAME2_001B3	convert	Day 1: Hidden Stairs	１日目・隠し階段発見	SYSDATA.GRP/SL_NAME2.BIN	1B3	20	abs:38
 SYSDATA_SL_NAME2_001CB	convert	Day 1: Dinner	１日目・夕食	SYSDATA.GRP/SL_NAME2.BIN	1CB	12	abs:3C
-SYSDATA_SL_NAME2_001DB	convert	Day 1: Card Game Ends	１日目・神経衰弱終了	SYSDATA.GRP/SL_NAME2.BIN	1DB	20	abs:40
+SYSDATA_SL_NAME2_001DB	convert	Day 1: Concentration Ends	１日目・神経衰弱終了	SYSDATA.GRP/SL_NAME2.BIN	1DB	20	abs:40
 SYSDATA_SL_NAME2_001F3	convert	Day 1: After Dinner	１日目・夕食後	SYSDATA.GRP/SL_NAME2.BIN	1F3	14	abs:44
 SYSDATA_SL_NAME2_00205	convert	Day 2: Waking Up	２日目・起床	SYSDATA.GRP/SL_NAME2.BIN	205	12	abs:48
 SYSDATA_SL_NAME2_00215	convert	Day 2: Kanda-san's Fear	２日目・神田{wrap:01}さんの不安	SYSDATA.GRP/SL_NAME2.BIN	215	25	abs:4C
@@ -267,8 +267,8 @@ SYSDATA_SL_NAME2_002A8	convert	Day 2: Kanda-san Faints	２日目・神田{wrap:0
 SYSDATA_SL_NAME2_002C3	convert	Day 2: Beyond the Door	２日目・扉の向こうから	SYSDATA.GRP/SL_NAME2.BIN	2C3	22	abs:68
 SYSDATA_SL_NAME2_002DD	convert	Day 2: Dinner	２日目・夕食	SYSDATA.GRP/SL_NAME2.BIN	2DD	12	abs:6C
 SYSDATA_SL_NAME2_002ED	convert	Day 3: Waking Up	３日目・起床	SYSDATA.GRP/SL_NAME2.BIN	2ED	12	abs:70
-SYSDATA_SL_NAME2_002FD	convert	Day 3: Sakura's Death	３日目・佐倉老人死亡	SYSDATA.GRP/SL_NAME2.BIN	2FD	20	abs:74
-SYSDATA_SL_NAME2_00315	convert	Day 3: Sakura's Death	３日目・佐倉老人死亡	SYSDATA.GRP/SL_NAME2.BIN	315	20	abs:78
+SYSDATA_SL_NAME2_002FD	convert	Day 3: Old Man Sakura's Death	３日目・佐倉老人死亡	SYSDATA.GRP/SL_NAME2.BIN	2FD	20	abs:74
+SYSDATA_SL_NAME2_00315	convert	Day 3: Old Man Sakura's Death	３日目・佐倉老人死亡	SYSDATA.GRP/SL_NAME2.BIN	315	20	abs:78
 SYSDATA_SL_NAME2_0032D	convert	Day 3: "Wanna Know...?"	３日目・{pair}「{indent}知りたい{wrap:02}…？」{outdent}	SYSDATA.GRP/SL_NAME2.BIN	32D	33	abs:7C
 SYSDATA_SL_NAME2_00352	convert	Day 3: Going to Aoi-san	３日目・葵{wrap:01}さんの元へ	SYSDATA.GRP/SL_NAME2.BIN	352	23	abs:80
 SYSDATA_SL_NAME2_0036D	convert	Day 3: Aoi-san's Room	３日目・葵{wrap:01}さんの部屋	SYSDATA.GRP/SL_NAME2.BIN	36D	23	abs:84
@@ -282,7 +282,7 @@ SYSDATA_SL_NAME2_0041D	convert	Day 3: Shot Through	３日目・射抜かれて	S
 SYSDATA_SL_NAME2_00433	convert	Day 3: The Giant Tree	３日目・巨木の前	SYSDATA.GRP/SL_NAME2.BIN	433	16	abs:A4
 SYSDATA_SL_NAME2_00447	convert	Day 3: Find Kana-chan	３日目・可奈{wrap:02}ちゃん捜索	SYSDATA.GRP/SL_NAME2.BIN	447	25	abs:A8
 SYSDATA_SL_NAME2_00464	convert	Day 3: Ueda-san's Voice	３日目・植田{wrap:01}さんの声	SYSDATA.GRP/SL_NAME2.BIN	464	23	abs:AC
-SYSDATA_SL_NAME2_0047F	convert	Day 3: "Run, Alone"	３日目・{pair}「{indent}ひとりで逃げ{wrap:01}て」{outdent}	SYSDATA.GRP/SL_NAME2.BIN	47F	35	abs:B0
+SYSDATA_SL_NAME2_0047F	convert	Day 3: "Get Away Without Me"	３日目・{pair}「{indent}ひとりで逃げ{wrap:01}て」{outdent}	SYSDATA.GRP/SL_NAME2.BIN	47F	35	abs:B0
 SYSDATA_SL_NAME2_004A6	convert	Day 3: Hostage	３日目・人質	SYSDATA.GRP/SL_NAME2.BIN	4A6	12	abs:B4
 SYSDATA_SL_NAME2_004B6	convert	Day 3: Break-In Prep	３日目・突入準備	SYSDATA.GRP/SL_NAME2.BIN	4B6	16	abs:B8
 SYSDATA_SL_NAME2_004CA	convert	Prologue: Heian Era	序章・時は平安	SYSDATA.GRP/SL_NAME2.BIN	4CA	14	abs:BC
