@@ -15,10 +15,10 @@ LBSO.BIN/INFOICON.SFL#12	あなたのまわりの変わりモノ	Oddballs|Around
 LBSO.BIN/INFOICON.SFL#14	なんでも自慢！	Brag About|Anything!	9,9,61,61						-
 LBSO.BIN/INFOICON.SFL#15	こんなコーナー希望！	We Want|a Corner|Like This!	9,9,61,61						-
 LBSO.BIN/INFOICON.SFL#16	イベント情報	Event|News	9,9,61,61						-
-LBSO.BIN/APSERIES.SFL#1	ごちゃちる チルちゃん、遭難するの巻	Gocha Chill|Chill Gets Lost	all						-
+LBSO.BIN/APSERIES.SFL#1	ごちゃちる チルちゃん、遭難するの巻	Gocha Chill|Chill-chan Gets Lost!	all						-
 LBSO.BIN/APSERIES.SFL#10	外伝	Side|Story	20,36,90,52						-
 LBSO.BIN/APSERIES.SFL#6	設定資料集	Concept|Art	all						-
-LBSO.BIN/APSERIES.SFL#7	辞典	Dictionary	14,34,101,53						-
+LBSO.BIN/APSERIES.SFL#7	辞典	Encyclopedia	14,34,101,53						-
 LBSO.BIN/APSERIES.SFL#8	座談会 茶	Roundtable|TEA	all						-
 LBSO.BIN/YOKOKUP.FUS#5	特報 んも	BIG|NEWS|One	2,5,56,34;13,37,34,11						-
 LBSO.BIN/YOKOKUP.FUS#6	特報 にぃ	BIG|NEWS|Two	2,5,56,34;13,37,34,11						-
@@ -46,61 +46,3 @@ LBSO.BIN/ILLUST.FUS#12	(tiny handwriting)	-							keep: tiny unreadable handwrit
 LBSO.BIN/ILLUST.FUS#13	(tiny handwriting)	-							keep: tiny unreadable handwriting; title already English
 LBSO.BIN/YOKOKUP.FUS#2	(Catch! tagline)	-							keep: tiny unreadable tagline under the English Catch! title
 LBSO.BIN/YOKOKUP.FUS#10	(Catch! tagline)	-							keep: tiny unreadable tagline under the English Catch! title
-LBSS.BIN/DKG10.Z32#0	リリス色々	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/DKG17.Z32#0	キャランポ	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/DKG22.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/DKG23.Z32#0	ギルティ	-							keep: handwritten name; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/DKG24.Z32#0	(handwritten note)	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/DKG25.Z32#0	パトリシア	-							keep: handwritten name; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/DKG30.Z32#0	バムル (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv DDAT)
-LBSS.BIN/RB00.Z32#0	アリエル / 神秘のアリエル	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB01.Z32#0	神秘のアリエル	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB05.Z32#0	アルフレッド	-							keep: handwritten name; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB06.Z32#0	アルフレッド	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB07.Z32#0	アルフレッド / カタルーシ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB09.Z32#0	アルフレッド	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB10.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB14.Z32#0	イリーシャ	-							keep: handwritten name; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB15.Z32#0	イリーシャ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB19.Z32#0	イリーシャ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB20.Z32#0	イリーシャ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB22.Z32#0	シルフィー	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB23.Z32#0	シルフィー	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB24.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB25.Z32#0	ジレーネ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB26.Z32#0	ジレーネ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB27.Z32#0	くち	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB28.Z32#0	ジレーネ くち	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB29.Z32#0	ターレス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB31.Z32#0	ターレス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB32.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB35.Z32#0	ステイン	-							keep: handwritten name; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB36.Z32#0	ステイン	-							keep: handwritten name and notes; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB37.Z32#0	ステイン	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB38.Z32#0	ステイン	-							keep: handwritten name and notes; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB39.Z32#0	ステイン エンデミオン	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB40.Z32#0	ヴィクトール	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB41.Z32#0	ヴィクトール	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB42.Z32#0	(tiny colour notes)	-							keep: tiny unreadable handwritten colour notes; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB45.Z32#0	テリュース	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB47.Z32#0	テリュース	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB48.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB49.Z32#0	(faint notes)	-							keep: faint unreadable handwritten notes; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB50.Z32#0	フォルキュアス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB53.Z32#0	フォルキュアス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB56.Z32#0	スパイラル	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB57.Z32#0	没モンスター	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB66.Z32#0	ローズ三兄弟	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/RB67.Z32#0	(handwritten names)	-							keep: handwritten names under the line-up; game shows a comment beside it (lbss.tsv RDAT)
-LBSS.BIN/YAKATA01.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA02.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA03.Z32#0	マイ (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA04.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA05.Z32#0	美沙 (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA06.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA07.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA08.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA12.Z32#0	(handwritten note)	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA13.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA14.Z32#0	少年 (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
-LBSS.BIN/YAKATA15.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)

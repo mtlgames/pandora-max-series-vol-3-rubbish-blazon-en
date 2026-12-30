@@ -20,6 +20,14 @@ GLUE = re.compile(r"\{(?:wrap:..|pair|nowrap)\}")
 BEAT = re.compile(r"\{speed:0(.)\}(?:\{beat\})+\{speed:7F\}")
 # name_table at 80076878, two pointers per person; 0022 is the short name that Irisha uses for the hero
 NAMES = {"{name:00}": "[Alfred]", "{surname:00}": "[Surname]", "{name:05}": "[Prill]", "{dynamic:0022}": "[Al]"}
+# Rows whose original has a slip: the text to follow instead.
+# - The hero's default name although the player can change it. The HP line is substituted into 17C05, and a name inside a
+#   substituted string cuts off what comes after it (one return address, 80017EA4), so it carries 17C05's own ending.
+# - The hero's thought printed into Phorkyas's open box: 6A2F clears it first.
+AMENDED = {"SYSD_RD_0_11_12558": "{dynamic:0022}のＨ{wrap:01}Ｐ－２０{waitpage}{speed:7F}{color:07}",
+           "SYSD_SUKI2_004E6": "{clear}{name:00}{nl}「{indent}村長、オレ……{nl}勇者になるよ{nl}勇者になって」{outdent}",
+           "SYSD_RD_1_10_06A2F": "{outdent}{clear}ふ{wrap:02}～ん、{speed:01}{wrap:01}やっぱりこの入り口からは{nl}"
+                                 "誰も出ることができないらしい{wrap:01}な。{waitpage}"}
 SPOKEN = {"[Alfred]": "Alfred", "[Prill]": "Prill"}
 SHOWN = {"{waitline}": "[page]", "{waitpage}": "[wait]", "{wait}": "[pause]", "{clear}": "[clear]",
          "{style2}": "[em]", "{endstyle2}": "[/em]", "{str}": "[str]", "{color:7F}": "[/c]", **NAMES}
@@ -93,9 +101,13 @@ def parts(jp):
     return head, speaker, name_tail, opened, s, closed, tail
 
 
+def source(row):
+    return AMENDED.get(row.get("id"), row["jp"])
+
+
 def view(row, group):
     """(speaker, JP body) as the translator sees them."""
-    return shown(row["jp"], group in FLOW)
+    return shown(source(row), group in FLOW)
 
 
 @lru_cache(None)
@@ -214,7 +226,8 @@ def tokens(en):
 def compose(row, en, group, box):
     """(markup, problems). box = (px, spacing, lines) from tbl/limits.tsv."""
     px, spacing, most = box
-    head, speaker, name_tail, opened, jp_body, closed, tail = parts(row["jp"])
+    jp_text = source(row)
+    head, speaker, name_tail, opened, jp_body, closed, tail = parts(jp_text)
     problems = []
     body = tokens(en)
     tail = tail.replace("　", "")
@@ -226,13 +239,13 @@ def compose(row, en, group, box):
     def inner(text):
         """An [@X] speaker line inside the text."""
         jp = next((k for k, v in NAMES.items() if v[1:-1] == text), text)
-        return name_mark(jp)+(":" if re.search(re.escape(jp)+"：", row["jp"]) else "")+"{nl}"
+        return name_mark(jp)+(":" if re.search(re.escape(jp)+"：", jp_text) else "")+"{nl}"
 
     if group not in FLOW:
         body = re.sub(r"\[@([^\]]*)\]", lambda m: inner(m[1]), body)
         out += quote
         used, limit = 1, px
-        if not re.search(r"\{xy", row["jp"]):
+        if not re.search(r"\{xy", jp_text):
             segments = re.split(r"(\{(?:clear|waitline|waitpage)\})", body)
         else:  # each cursor move starts its own field
             segments = re.split(r"(\{(?:clear|waitline|waitpage|xy:....|xy16:.{8})\})", body)
@@ -273,5 +286,5 @@ def compose(row, en, group, box):
                     out, used = re.sub(r"(\{nl\})+$", "", out)+"{waitline}", 0
                 out += line+("{nl}" if i < len(lines)-1 else "")
                 used += 1
-    out = beats(out, row["jp"])
+    out = beats(out, jp_text)
     return out+closed.replace("」", '"')+tail, problems

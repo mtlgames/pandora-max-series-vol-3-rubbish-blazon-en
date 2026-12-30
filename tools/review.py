@@ -17,7 +17,7 @@ from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
 AGENT = "codex"
-AT_ONCE = 5
+AT_ONCE = 8
 PY = [sys.executable, "-X", "utf8"]
 REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
 

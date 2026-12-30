@@ -1,0 +1,59 @@
+image	jp	en	rects	font	size	fill	line	align	note
+LBSS.BIN/DKG10.Z32#0	リリス 色々。	Various|Liliths	169,97,40,13;172,110,38,13	PatrickHand-Regular	14	202028		left	-
+LBSS.BIN/DKG17.Z32#0	チャランポ① チャランポ② 一応 ニュアンスを 残しつつ。	Charanpo|Charanpo|Keeping|the nuance	111,82,38,13;12,143,42,12;110,56,40,11;110,65,40,11	PatrickHand-Regular	13;13;11	50505C			-
+LBSS.BIN/DKG22.Z32#0	グリッケンの 中身 カブト なしだと こんな感じでる。	What's inside|Glicken.|Without the helmet,|he looks like this.	214,145,64,13;214,159,64,12;212,180,68,12;212,192,68,12	PatrickHand-Regular	13;13;11	484854		left	circled 上 kept: the artist's mark, also on DKG24
+LBSS.BIN/DKG23.Z32#0	ギルティ	Guilty	236,28,48,17	PatrickHand-Regular	16	202028			-
+LBSS.BIN/DKG24.Z32#0	シンシア	|Cynthia	201,172,18,9;192,196,42,13	PatrickHand-Regular	13	606070			circled 上 kept: the artist's mark, also on DKG22
+LBSS.BIN/DKG25.Z32#0	パトリシア	Patricia	104,27,52,17	PatrickHand-Regular	16	303038			unreadable 3 px scribble over the right sketch left
+LBSS.BIN/DKG30.Z32#0	バムル 名前の響きで なんとなく 真黒い竜と思ってしまいました。 (たてがみ)はこんな感じでいいでしょうか？	Bamul|From the name,|I pictured a|jet-black dragon.|Would a mane|like this|be all right?	181,114,28,11;181,123,54,11;181,131,58,11;181,139,58,11;207,186,46,11;207,194,46,11;207,202,46,11	PatrickHand-Regular	12;11	202028		left	blurred notes: best reading, checked against the comment in lbss.tsv
+LBSS.BIN/RB00.Z32#0	アリエル 緋色のアリエル	Ariel|Scarlet Ariel	14,31,36,11;146,31,48,11	PatrickHand-Regular	14	202028			dates (H11 = 1999) left
+LBSS.BIN/RB01.Z32#0	緋色のアリエル	Scarlet Ariel	144,87,47,17,1	PatrickHand-Regular	13	383840			-
+LBSS.BIN/RB05.Z32#0	アルフレッド①	Alfred	88,25,46,14	PatrickHand-Regular	15	303038			-
+LBSS.BIN/RB06.Z32#0	アルフレッド	Alfred|Alfred	256,28,46,13;108,165,46,13	PatrickHand-Regular	15	202028			-
+LBSS.BIN/RB07.Z32#0	アルフレッド カタルーシ	Alfred|Catalusi	123,36,43,22,1	PatrickHand-Regular	11	202028			-
+LBSS.BIN/RB09.Z32#0	アルフレッド	Alfred	258,104,33,9	PatrickHand-Regular	12	303038			-
+LBSS.BIN/RB10.Z32#0	アルフレッド	Alfred|Alfred	24,28,34,14,1;158,29,34,14,1	PatrickHand-Regular	12	9098A8			faint labels
+LBSS.BIN/RB14.Z32#0	イリーシャ①	Irisha	132,42,41,14	PatrickHand-Regular	16	202028			-
+LBSS.BIN/RB15.Z32#0	イリーシャ② イリーシャ	Irisha|Irisha	7,26,37,13;164,28,36,12	PatrickHand-Regular	15	202028			-
+LBSS.BIN/RB19.Z32#0	イリーシャ	Irisha	146,23,42,14	PatrickHand-Regular	16	202028			-
+LBSS.BIN/RB20.Z32#0	イリーシャ	Irisha	146,24,38,19,1	PatrickHand-Regular	14	303038			unreadable 4 px notes beside the pendants left
+LBSS.BIN/RB22.Z32#0	シルフィー	Sylphy|Sylphy	20,27,40,11;160,23,32,12	PatrickHand-Regular	14	202028			-
+LBSS.BIN/RB23.Z32#0	シルフィー	Sylphy	252,34,34,13	PatrickHand-Regular	14	202028			-
+LBSS.BIN/RB24.Z32#0	イリーシャ シルフィー	Irisha|Sylphy	34,23,32,15,1;194,55,32,15,1	PatrickHand-Regular	12	9098A8			faint labels; unreadable 3 px note beside the pendant left
+LBSS.BIN/RB25.Z32#0	ジレーネ	Sirene	189,178,40,15	PatrickHand-Regular	16	202028			-
+LBSS.BIN/RB26.Z32#0	ジレーネ	Sirene	207,182,38,14	PatrickHand-Regular	16	202028			-
+LBSS.BIN/RB27.Z32#0	くち	Mouth	203,191,28,12	PatrickHand-Regular	13	484854			-
+LBSS.BIN/RB28.Z32#0	ジレーネ くち	Sirene|Mouth	206,29,62,24,1;162,75,32,13	PatrickHand-Regular	17;14	202028			-
+LBSS.BIN/RB29.Z32#0	ターレス	Thales|Thales	99,26,34,12;259,30,34,12	PatrickHand-Regular	14	202028			-
+LBSS.BIN/RB31.Z32#0	ターレス	Thales|Thales	18,30,30,12;241,147,40,14	PatrickHand-Regular	13;15	202028			-
+LBSS.BIN/RB32.Z32#0	ターレス ジレーネ	Thales|Sirene	28,26,30,14,1;173,46,31,14,1	PatrickHand-Regular	11	9098A8			faint labels; unreadable 4 px colour notes left
+LBSS.BIN/RB35.Z32#0	ステイン①	Stein	129,25,37,15	PatrickHand-Regular	16	202028			-
+LBSS.BIN/RB36.Z32#0	ステイン② クールビューティー風？ 柄	Stein|Cool beauty|Pattern	10,23,33,13;264,94,44,12;258,171,34,9	PatrickHand-Regular	14;11	404048			-
+LBSS.BIN/RB37.Z32#0	ステイン	Stein	81,178,38,14	PatrickHand-Regular	16	202028			-
+LBSS.BIN/RB38.Z32#0	ステイン クールビューティー風 柄	Stein|Cool beauty|Pattern	256,34,32,13;134,85,42,12;131,168,32,9	PatrickHand-Regular	14;11	202028			-
+LBSS.BIN/RB39.Z32#0	ステイン・エンデミオン	Stein|Endymion	12,36,42,22,1	PatrickHand-Regular	11	202028			-
+LBSS.BIN/RB40.Z32#0	ヴィクトール	Viktor	19,24,42,13	PatrickHand-Regular	15	303038			-
+LBSS.BIN/RB41.Z32#0	ヴィクトール	Viktor	118,30,30,12	PatrickHand-Regular	13	202028			-
+LBSS.BIN/RB42.Z32#0	柄	Pattern	276,173,32,9	PatrickHand-Regular	10	787884			unreadable 2 px note under the eyes left
+LBSS.BIN/RB45.Z32#0	テリュース	Terrius	141,32,34,10	PatrickHand-Regular	13	202028			-
+LBSS.BIN/RB47.Z32#0	テリュース	Terrius	21,29,34,10	PatrickHand-Regular	13	202028			-
+LBSS.BIN/RB48.Z32#0	テリュース 緋色のアリエル	Terrius|Scarlet Ariel	28,30,33,14,1;176,39,47,14,1	PatrickHand-Regular	12	9098A8			faint labels
+LBSS.BIN/RB49.Z32#0	フォルキュアス	Phorkyas	82,48,40,15,1	PatrickHand-Regular	12	9098A8			faint label; unreadable 4 px colour note left
+LBSS.BIN/RB50.Z32#0	フォルキュアス① フォルキュアス	Phorkyas|Phorkyas	106,23,53,13;229,183,42,12	PatrickHand-Regular	15;13	101018			-
+LBSS.BIN/RB53.Z32#0	フォルキュアス	Phorkyas	156,30,50,13	PatrickHand-Regular	15	202028			-
+LBSS.BIN/RB56.Z32#0	スパイラル	Spiral	221,39,53,14	PatrickHand-Regular	17	101018			-
+LBSS.BIN/RB57.Z32#0	没モンスター	Scrapped|monsters	5,45,75,22	PatrickHand-Regular	14	202028			-
+LBSS.BIN/RB66.Z32#0	ローズ三兄弟	Rose Brothers	174,25,54,13	PatrickHand-Regular	14	303038			unreadable 5 px notes left
+LBSS.BIN/RB67.Z32#0	シルフィー ステイン アルフレッド イリーシャ フォルキュアス	||||Sylphy|Stein|Alfred|Irisha|Phorkyas	61,206,22,6;103,206,13,6;151,206,14,6;217,206,21,6;56,214,30,11;98,214,28,11;142,214,30,11;180,214,30,11;214,214,40,11	PatrickHand-Regular	11	202028			the heights over the heads are figures
+LBSS.BIN/YAKATA01.Z32#0	葵 黒のストレート （濡羽烏色ってやつです） アクアマリンの ついたチョーカー 白	Aoi|Straight black hair|(the raven-black kind)|Choker with|an aquamarine|White	128,26,34,23,1;122,89,66,11;122,100,66,12;143,120,46,11;143,130,46,11;139,157,26,9	PatrickHand-Regular	16;11	202028		left	-
+LBSS.BIN/YAKATA02.Z32#0	省吾 ピアス チョーカー アルマーニの サングラス エルメスの ブレス ブルガリの時計 黒の ジャケット	Shogo|Earrings|Choker|Armani|sunglasses|Hermes|bracelet|Bvlgari watch|Designer|black|jacket	160,121,27,15;252,68,36,11;247,81,34,9;268,96,46,9;268,104,46,11;176,151,28,9;176,160,28,9;261,140,54,12;19,84,27,11;19,94,20,8;19,101,20,11	PatrickHand-Regular	14;11	101018		left	left note blurred: best reading, checked against the comment in lbss.tsv
+LBSS.BIN/YAKATA03.Z32#0	マイ オレンジの ミニワンピ ヴィトンの エナメル バッグ ワキの下の所で 胴体とそでが つながってる	Mai|Orange|minidress|Vuitton|enamel|bag|The sleeves|join the body|at the armpit	131,33,40,20;4,131,42,11;4,143,42,12;146,71,36,9;152,80,30,9;152,88,30,11;100,113,46,13;92,126,54,14;92,140,54,14	PatrickHand-Regular	22;13;13;12;12;12;14	101018			-
+LBSS.BIN/YAKATA04.Z32#0	遠藤 黒 グレーの下着	Endo|Black|Gray undershirt	143,21,34,13;68,102,21,11;148,95,56,12	PatrickHand-Regular	15;12	202028			-
+LBSS.BIN/YAKATA05.Z32#0	美沙 目の下に くま 紺の ボーダー 白の 開襟シャツ リボン 黒のカーディガンを はおってます	Misa|Bags under|the eyes|Navy|stripes|White|open collar|Ribbon|Black cardigan|on her shoulders	133,37,22,10;136,96,39,11;136,106,39,11;138,135,26,11;138,145,26,11;258,91,40,9;266,99,42,12;272,126,30,9;283,135,36,11;283,145,36,11	PatrickHand-Regular	13;11	202028		left	-
+LBSS.BIN/YAKATA06.Z32#0	緒方 ○ーヨー○ドーあたりの 売れ残りっぽい ポロシャツ 普通の 時計	Ogata|Polo shirt, like|an unsold leftover|from a superstore|Ordinary|watch	258,24,42,21,1;260,98,57,11;260,107,57,11;260,116,57,11;273,132,42,11;273,142,42,10	PatrickHand-Regular	15;11	101018		left	blurred notes: best reading; the shop's name is masked in the original too
+LBSS.BIN/YAKATA07.Z32#0	可奈 カチューシャも (赤) かな レースの ソックス くつ	Kana|The headband|is red, too|Kana|Lace|socks|Shoes	148,80,40,24,1;122,24,46,9;122,33,46,16;125,56,28,10;17,92,20,9;17,101,19,9;22,113,17,12	PatrickHand-Regular	17;11	202028			small notes blurred: best reading
+LBSS.BIN/YAKATA08.Z32#0	しわ… 佐倉老人 クリーム色の シャツ 髪は白髪 ひょろひょろに してる えりに スカーフ 仕立ての悪い スーツ	Wrinkles...|Old man Sakura|Cream|shirt|White hair,|all wispy||Scarf at|the collar|Ill-fitting|suit	142,53,46,10;138,81,58,12;216,39,30,9;219,47,19,8;251,31,50,11;251,39,36,11;272,48,20,8;270,61,34,9;270,69,34,9;206,143,28,11;206,153,28,9	PatrickHand-Regular	12;12;11	303038		left	blurred 3 px lines under the shirt note and in the pocket drawing left
+LBSS.BIN/YAKATA12.Z32#0	このほうが ちょっと細い	|A bit slimmer	175,108,14,5;176,113,46,10	PatrickHand-Regular	12	202028		left	-
+LBSS.BIN/YAKATA13.Z32#0	巫女 ルック ワンピース	Shrine maiden|look||Dress	216,130,40,9;216,139,24,9;241,104,9,28;222,108,27,12	PatrickHand-Regular	11;11;11;12	202028		left	-
+LBSS.BIN/YAKATA14.Z32#0	少年 ゲームボーイみたいな 携帯ゲーム 髪 短めに しました	Boy|Handheld console,|like a Game Boy|Cut his|hair short	126,172,42,21;143,137,52,11;143,146,52,11;196,131,28,10;204,141,36,10	PatrickHand-Regular	20;11	202028			-
+LBSS.BIN/YAKATA15.Z32#0	目をあけると こんな感じなんで しょうけど… 普段が この目 だから→ こっちの顔って のはどうでしょう？	With his eyes open|he'd look like this,|I guess...|Usually|these eyes|So...|How about|this face?	198,63,66,11;198,73,66,11;196,83,31,11;192,96,30,11;204,120,25,11;192,133,22,9;196,143,31,9;190,152,34,8	PatrickHand-Regular	12	202028		left	-

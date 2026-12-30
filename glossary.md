@@ -10,7 +10,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Credits: English.
 - Register / flavour: docs/style-reference.md.
 - Abbreviations: none; full names and terms everywhere, prefer engine changes over shortening.
-- The hero's name is typed by the player: always the token [Alfred] / [Al], never spelled out.
+- The hero's name is typed by the player: always the token [Alfred] / [Al], never spelled out. Outside the story, the
+  developers' interviews, the comments on their sketches and the sketches themselves talk about the character they made:
+  there it is plain Alfred, as in the Japanese (D10).
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
@@ -130,6 +132,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | ダワ | dawa | | money | |
+| 辞典 | encyclopedia | | the menu feature | Dictionary, dictionary |
 | 勇者 | hero | | a licensed post, one per village; lower case | |
 | 勇者候補 | hero candidate | | | |
 | 勇者証書 | hero's certificate | | | |
@@ -515,4 +518,4 @@ Not checked by the tools; follow them when the same words come up again.
 - After the cure Luca says Sir [Alfred] / Sir Phorkyas; Terrius's アニキ = my brother (narration), Bro (to his face)
 - 緑水のすみか = the home of green water; 兄弟を…放て。さすれば与えられん = Release the brothers into the home of green water, and it shall be given
 - Cries: ぴぎゃあ = Pigyaa; キュ～ = Kyuu; ギャオース = GYAOOOS; ミュー = Mew
-- Extras: １５パズル = 15 Puzzle; 円盤生成 = disc creation; 辞典 = encyclopedia; サウンドテスト = Sound Test
+- Extras: １５パズル = 15 Puzzle; 円盤生成 = disc creation; サウンドテスト = Sound Test

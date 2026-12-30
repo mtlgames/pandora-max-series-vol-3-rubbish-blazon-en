@@ -27,7 +27,7 @@ CATCH_Y_CATCH_Y_0695E	dialogue	I've taken a liking to you.	{leading:01}君のこ
 CATCH_Y_CATCH_Y_06985	dialogue	Would you mind if I came along?	ついて{wrap:01}いって{wrap:01}も、いいかし{wrap:01}ら？	CATCH_Y.GRP/CATCH_Y.DAT	6985	37	abs:1CB9
 CATCH_Y_CATCH_Y_069AE	dialogue	[c6]Shizuku	{color:06}しずく{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	69AE	12	abs:1F3E
 CATCH_Y_CATCH_Y_069BE	dialogue	You are just as I imagined.	{leading:01}{wrap:01}やっぱり{wrap:01}思っていた通りで{wrap:01}す。{nl}	CATCH_Y.GRP/CATCH_Y.DAT	69BE	42	abs:1F66
-CATCH_Y_CATCH_Y_069EC	dialogue	You're such a kind person, Master[c4]＠	ご主人様{wrap:01}は、とても優しい方ですね{color:04}＠{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	69EC	43	abs:1F71
+CATCH_Y_CATCH_Y_069EC	dialogue	You truly are a kind person, Master[c4]＠	ご主人様{wrap:01}は、とても優しい方ですね{color:04}＠{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	69EC	43	abs:1F71
 CATCH_Y_CATCH_Y_06A1B	dialogue	[c6]Ayuri	{color:06}あゆり{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	6A1B	12	abs:24E7
 CATCH_Y_CATCH_Y_06A2B	dialogue	You're living with Shizuku-chan, aren't you?	{leading:01}しずく{wrap:02}ちゃんと一緒に{wrap:01}住んで{wrap:01}るんだよね{nl}	CATCH_Y.GRP/CATCH_Y.DAT	6A2B	50	abs:250F
 CATCH_Y_CATCH_Y_06A61	dialogue	Somehow... you two don't seem like cousins.	{wrap:01}なんだか……イトコには見えない{wrap:01}な。	CATCH_Y.GRP/CATCH_Y.DAT	6A61	40	abs:251A

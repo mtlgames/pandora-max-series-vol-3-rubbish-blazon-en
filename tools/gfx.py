@@ -12,9 +12,10 @@ gfx/GROUP.tsv columns: image, jp, en, rects, font, size, fill, line, align, note
          NAME@i when an archive holds the name more than once (i = its directory position)
   en     what the picture says in English, | between lines
   rects  x,y,w,h of the area(s) to clear and draw in, ; between them; "all" for the whole picture. With several rects
-         the lines of `en` go one to each
+         the lines of `en` go one to each; an empty line only clears its rect. x,y,w,h,1 also draws a thin frame round it
   font   a file under fonts/ without .ttf; empty when tools/gfx_GROUP.py or a hand-made PNG supplies the picture
-  size   largest pixel size; the text is condensed, then shrunk, until it fits its rect
+  size   largest pixel size, one for all lines or one a line with ; between them (the last one goes on); the text is
+         condensed, then shrunk, until it fits its rect
   fill   RRGGBB of the letters; line: RRGGBB of a 1 px outline (RRGGBB:2 for 2 px), empty for none
   align  left, center, right
 A row with `keep` in note stays Japanese or was already English; say why there.
@@ -287,7 +288,12 @@ def rows(group):
 def rects(row, size):
     if row["rects"] in ("all", ""):
         return [(0, 0, *size)]
-    return [tuple(map(int, r.split(","))) for r in row["rects"].split(";")]
+    return [tuple(map(int, r.split(",")[:4])) for r in row["rects"].split(";")]
+
+
+def framed(row):
+    """Per rect: does it get a frame (a fifth number)."""
+    return [r.count(",") == 4 for r in row["rects"].split(";")]
 
 
 def original(name):
@@ -328,8 +334,14 @@ def draw(row):
         crop = im.crop((x, y, x+w, y+h))
         edge = [crop.getpixel(p) for p in ((0, 0), (w-1, 0), (0, h-1), (w-1, h-1))]
         im.paste(max(edge, key=edge.count), (x, y, x+w, y+h))
-    for (x, y, w, h), text in zip(bands, lines):
-        art = lettering(text, row["font"], int(row["size"] or h), (w, h), "#"+row["fill"],
+    for (x, y, w, h), frame in zip(areas, framed(row)):
+        if frame:
+            ImageDraw.Draw(im).rectangle((x, y, x+w-1, y+h-1), outline="#"+row["fill"])
+    sizes = row["size"].split(";")
+    for n, ((x, y, w, h), text) in enumerate(zip(bands, lines)):
+        if not text:
+            continue
+        art = lettering(text, row["font"], int(sizes[min(n, len(sizes)-1)] or h), (w, h), "#"+row["fill"],
                         "#"+stroke_color if stroke else None, stroke)
         dx = {"left": 0, "right": w-art.width}.get(row["align"], (w-art.width)//2)
         im.alpha_composite(art, (x+dx, y+(h-art.height)//2))

@@ -56,6 +56,18 @@ def test_speaker_lines_inside_a_battle_message():
     assert '{waitpage}Phorkyas{nl}"Stay calm!"' in markup
 
 
+def test_a_renamed_hero_keeps_the_name():
+    markup, bad = compose('SYSD_RD_0_11_12558', '[Al] lost 20 HP.')
+    assert not bad and markup == '{dynamic:0022} lost 20 HP.{waitpage}{speed:7F}{color:07}'
+    markup, bad = compose('SYSD_SUKI2_004E6', entry('SYSD_SUKI2_004E6')['en'])
+    assert not bad and markup.startswith('{clear}{name:00}{nl}"{indent}Chief')
+
+
+def test_a_cleared_box_has_no_speaker():
+    e = entry('SYSD_RD_1_10_06A2F')
+    assert not e['speaker'] and compose(e['id'], e['en'])[0].startswith('{outdent}{clear}')
+
+
 def test_one_line_fields_refuse_long_text():
     item = next(e for e in batches.index().values() if e['box'] == 'equipment')
     assert batches.width_problems(item, 'Knife') == []

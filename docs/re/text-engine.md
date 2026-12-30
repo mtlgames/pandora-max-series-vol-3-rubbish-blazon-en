@@ -67,3 +67,7 @@ Disassembled directly from jump table `0x8001723C` (return-action jump table at 
 | `02 22 ??` | `0x22` | 1 | Auto-width decimal integer print (overwrites arg byte in RAM with digit count, then runs `0x17`) |
 | `02 23 W` | `0x23` | 1 | Print integer arg as `W`-digit fullwidth hex |
 | `03 24 A B` | `0x24` | 2 | Insert dynamic string from `0x8001A160(A, B, 0) + 1` |
+
+Insertions (`0x1B`-`0x1F`, `0x24`) nest one level only: each stores its return address in `0x1C($s0)`, and `0x80017EA4` clears it. A name inside a string that itself came through `0x1F` returns to that string, and the outer message ends with it, its `{waitpage}` lost. Put the outer message's tail into the inner string (`SYSD_RD_0_11_12558`, verified with a renamed hero in `work/qa/rename_hp/`).
+
+`0x80019E68(person, field)` points `name_table` at the typed name after name entry and on loading a save; before that it holds the defaults.

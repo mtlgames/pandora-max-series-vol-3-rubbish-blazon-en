@@ -36,8 +36,10 @@ import re
 import sys
 from collections import Counter
 from fnmatch import fnmatch
+from functools import lru_cache
 from pathlib import Path
 
+import flow
 import tlform
 from text_sources import JP
 
@@ -120,7 +122,9 @@ def shape(loaded):
                 e["dup"] = prev.get("dup") or prev["id"]
                 if prev["quote"] and prev["speaker"]:
                     e["speaker"] = prev["speaker"].removesuffix(" (cont.)") + " (cont.)"
-            _, _, _, opened, _, closed, tail = tlform.parts(row["jp"])
+            head, _, _, opened, _, closed, tail = tlform.parts(tlform.source(row))
+            if "{clear}" in head and e["speaker"].endswith(" (cont.)"):
+                e["speaker"], e["dup"] = "", None
             e["quote"] = not closed and bool(opened or (e.get("dup") and prev and prev["quote"]))
             unfinished = flow and not re.search(r"\{(?:waitpage|clear)\}", tail)
             prev = e if unfinished else None
@@ -566,7 +570,7 @@ def pairs(names, out, lang2=None, ids=()):
         new.update((k, (v, made)) for k, v in read_out(b))
     text, english = [], {}
     for path, _, entries in docs():
-        entries = [e for e in entries if wanted(e) and not e.get("same")]
+        entries = [e for e in entries if wanted(e) and not e.get("same") or entry_key(e) in want]
         keys, edited = [entry_key(e) for e in entries], path.stat().st_mtime
         for k, e in zip(keys, entries):
             v, made = new.get(k, ("", 0))
@@ -582,6 +586,7 @@ def pairs(names, out, lang2=None, ids=()):
             text.append(f"   {english[k]}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
+    assert want <= english.keys(), f"no such rows: {sorted(want-english.keys())[:8]}"
     text.append(f"## END - {len(want)} entries")  # reviewers stop after one Read pass; this tells them they did
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
@@ -593,14 +598,33 @@ def pairs(names, out, lang2=None, ids=()):
     return 0
 
 
+@lru_cache(None)
+def labels(source):
+    """{row id: branch lines (tools/flow.py)} of one script; nothing for text without bytecode."""
+    if not source.startswith("SYSD.GRP/") or not source.endswith(".DAT"):
+        return {}
+    rows = [(e, e["_row"]) for _, _, entries in docs() for e in entries if e["_row"]["source"] == source]
+    return flow.marks(source, [(r["id"], int(r["offset"], 16), [int(x.split(":")[1], 16) for x in r["refs"].split(",")],
+                                wanted(e) and not e.get("same")) for e, r in rows if r["refs"].startswith("abs:")])
+
+
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), with
+    `-- ` lines for choices, jumps and their labels."""
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        rows, source = [], None
+        for e in entries:
+            if e.get("jp"):
+                notes = labels(e["_row"]["source"]).get(e["id"], [])
+                if e["_row"]["source"] != source:
+                    source = e["_row"]["source"]
+                    notes = [f"== {source}", *notes]
+                rows.append("".join(f"{x}\n" for x in notes)
+                            + f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n")
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)

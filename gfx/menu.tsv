@@ -16,7 +16,7 @@ LBSM.BIN/WALLP.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Bla
 LBSM.BIN/BANAR.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						small logo banner
 LBSM.BIN/TW.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						logo thumbnail; lower row is the same logo split in swapped halves
 LBST.BIN/TITLESET.SFL#4	はじめから|つづきから|データロード|おまけ|オプション	New Game|Continue|Load Game|Extras|Options	all						title menu planks
-LBSM.BIN/STA.SFL#1	メニュー|アイテム|魔法|装備|ステータス|オプション|スキル|技|謎|辞典|？	Menu|Items|Magic|Equipment|Status|Options|Skills|Arts|Mystery|Dictionary|?	all						main menu strip
+LBSM.BIN/STA.SFL#1	メニュー|アイテム|魔法|装備|ステータス|オプション|スキル|技|謎|辞典|？	Menu|Items|Magic|Equipment|Status|Options|Skills|Arts|Mystery|Encyclopedia|?	all						main menu strip
 LBSM.BIN/STA3.FUS#1	メニュー|アイテム|魔法|装備|ステータス|オプション|スキル|技|謎|？	Menu|Items|Magic|Equipment|Status|Options|Skills|Arts|Mystery|?	all						main menu strip without Dictionary
 SYSG.GRP/AP50.DIV	メニュー	Menu	all						-
 SYSG.GRP/AP51.DIV	ステータス	Status	all						-

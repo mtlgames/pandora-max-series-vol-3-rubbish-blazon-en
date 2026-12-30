@@ -3,6 +3,7 @@
 -- (party/stats/items/unlocks) and triggers any scene, mode, menu, submenu, battle, minigame, gallery, or credits.
 --   python -X utf8 tools/skill.py emu.py build/rubbish_blazon_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='town_ifuree'" --frames 1600 --sheet
 --   options, each --var NAME=1: GOD (pin party HP/MP), NOENC (disable random encounters), FAST (instant text, max stats/money)
+--   HERO='Zack' NICK='Zak' rename the hero
 --   scene_states.py regen also passes SCENE_FLAG/SCENE_VAL (the RAM byte proving the scene is reached): this logs
 --   "SCENE_OK <scene>" / "SCENE_FAIL <scene>" each time that check flips, and the last line must be SCENE_OK.
 
@@ -195,6 +196,9 @@ local SCENES = {
   dbg_menu         = { file = MAIN, label = L_DBGMENU, setup = "full" },
 }
 
+-- SCENE='script' with FILE and LABEL: any label of any story script, such as FILE='RD_0_11.DAT' LABEL='LA1111Z2'
+if FILE then SCENES.script = { file = "\\SYSD.GRP\\" .. FILE, label = LABEL, setup = "party" } end
+
 -- PROJECT 3: Trigger the scene load inside the main loop (0x80014170)
 local function trigger(s, vm, sdata)
   if s.setup == "party" then setup_party(sdata, false)
@@ -224,6 +228,11 @@ end
 local function cheats()
   local sdata = peek32(SDATA_PTR_ADDR)
   if sdata < 0x80010000 or sdata >= 0x80200000 then return end
+  if HERO then
+    pokestr(sdata + 0x09FD, HERO)
+    poke32(0x80076878, sdata + 0x09FD) -- as 0x80019E68 does after name entry and on loading a save
+  end
+  if NICK then pokestr(sdata + 0x0A21, NICK) end
   if GOD then
     for _, b in ipairs(CHAR_BASES) do
       poke16(sdata + b + 5, 999)

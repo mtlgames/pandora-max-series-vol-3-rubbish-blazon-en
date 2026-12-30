@@ -31639,7 +31639,7 @@ SYSD_RD_0_11_1243F	dialogue	272	1	4
 SYSD_RD_0_11_124A3	dialogue	272	1	4
 SYSD_RD_0_11_124D7	dialogue	272	1	4
 SYSD_RD_0_11_12524	dialogue	272	1	4
-SYSD_RD_0_11_12558	pickup	128	1	1
+SYSD_RD_0_11_12558	narration	272	1	8
 SYSD_RD_0_11_1256F	dialogue,narration	272	1	4
 SYSD_RD_0_11_125B4	dialogue	272	1	4
 SYSD_RD_0_11_125E6	dialogue,narration	272	1	4

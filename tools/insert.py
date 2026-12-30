@@ -26,7 +26,7 @@ EXE_BASE = 0x80010000
 class Row:
     def __init__(self, entry):
         r = entry["_row"]
-        self.id, self.kind, self.jp, self.key = r["id"], r["box"], r["jp"], r["source"]
+        self.id, self.kind, self.jp, self.key = r["id"], r["box"], tlform.source(r), r["source"]
         self.off, self.size = int(r["offset"], 16), int(r["size"])
         self.refs = [] if r["refs"] == "-" else [x.split(":") for x in r["refs"].split(",")]
         self.box, self.limit = entry["box"], entry["limit"]

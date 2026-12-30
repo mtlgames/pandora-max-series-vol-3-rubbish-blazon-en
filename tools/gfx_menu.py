@@ -296,7 +296,7 @@ def plank_base(a, rows, x0=9, x1=71, donor=STRIP):
 
 def strips():
     common = ["Items", "Magic", "Equipment", "Status", "Options", "Skills", "Arts"]
-    for name, low in ((STRIP, ["Mystery", "Dictionary", "?"]), ("LBSM.BIN/STA3.FUS#1", ["Mystery", "?"])):
+    for name, low in ((STRIP, ["Mystery", "Encyclopedia", "?"]), ("LBSM.BIN/STA3.FUS#1", ["Mystery", "?"])):
         a = np.array(original(name))
         a = scrub(a, 13, 2, 68, 14)
         lower = list(enumerate(low, 9))

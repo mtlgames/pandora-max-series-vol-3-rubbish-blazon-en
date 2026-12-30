@@ -18,8 +18,9 @@ from text_sources import EXE, ROOT, require
 
 OUT = ROOT/'tbl/limits.tsv'
 TREE = ROOT/'work/disc/tree'
-# a save slot's text and the level-up line fill the whole width; their catalog group is the box of one value
-WHOLE_LINE = {'EXE_5C7D8': ('save',), 'EXE_5C805': ('save',), 'EXE_6674C': ('battle',)}
+# a save slot's text and the level-up line fill the whole width; their catalog group is the box of one value.
+# The HP line is a line of its own in the message 17C05, not an item name
+WHOLE_LINE = {'SYSD_RD_0_11_12558': ('narration',),'EXE_5C7D8': ('save',), 'EXE_5C805': ('save',), 'EXE_6674C': ('battle',)}
 
 
 def rows():

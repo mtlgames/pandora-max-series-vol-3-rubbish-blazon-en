@@ -3,8 +3,10 @@
 You read one chapter of a JP->English fan translation straight through, in script order, the way a player meets it,
 judging what per-batch review (single lines, a little context) can't see. Read-only. Everything you need is in this
 prompt: rulings and names, voice table, synopsis, then the chapter as `>> id | speaker | JP` / English.
-The script branches: a run of lines after a choice may be an alternative to the run before it. Don't read alternatives
-as one sequence. A line shown elsewhere in the game with identical Japanese appears only once.
+The script branches, and `-- ` lines mark where: `-- choice, leads to 3823` is an option of a choice window, `-- 3823:` the
+place it leads to, `-- when ..: go to 43F4` and `-- go to 43F4` skip to that label, `-- return` ends a routine. Two runs of
+lines that no path joins are alternatives: don't read them as one sequence. `== ` starts the next script file. A line shown
+elsewhere in the game with identical Japanese appears only once.
 Tokens: `[Alfred]` `[Al]` `[Surname]` `[Prill]` are names the game fills in; `[wait]` `[pause]` `[page]` key presses; `[n]` line
 break; `[c6]..[/c]` colour; `[em]..[/em]` wobbly shout; `[str]` `[num..]` values; `[@X]` a speaker label the build translates;
 `＠ ◇ ▽ ； ｜ ＿ ♪` little pictures. Quote marks round spoken lines, speaker names, wrapping and paging are added by the build.
