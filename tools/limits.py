@@ -18,6 +18,8 @@ from text_sources import EXE, ROOT, require
 
 OUT = ROOT/'tbl/limits.tsv'
 TREE = ROOT/'work/disc/tree'
+# a save slot's text and the level-up line fill the whole width; their catalog group is the box of one value
+WHOLE_LINE = {'EXE_5C7D8': ('save',), 'EXE_5C805': ('save',), 'EXE_6674C': ('battle',)}
 
 
 def rows():
@@ -66,6 +68,7 @@ def table():
             groups = windows.groups(row, data[key], catalog)
             if groups and groups[0] == 'party' and row[2] in enemies:
                 groups = ('enemy',)
+            groups = WHOLE_LINE.get(row[0], groups)
             if groups:
                 b = [limits[g] for g in groups]
                 out.append('\t'.join((row[0], ','.join(groups), str(min(x[0] for x in b)),

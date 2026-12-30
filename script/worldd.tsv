@@ -1,114 +1,114 @@
 id	box	en	jp	source	offset	size	refs
-WORLDD_IFUREE_07B44	dialogue		村長の家に{wrap:01}入ったよ	WORLDD.GRP/IFUREE.DAT	7B44	21	abs:43D
-WORLDD_IFUREE_07B5D	dialogue		よろずやに{wrap:01}入ったよ	WORLDD.GRP/IFUREE.DAT	7B5D	21	abs:470
-WORLDD_IFUREE_07B7F	dialogue		{clear}{speed:00}村長の家	WORLDD.GRP/IFUREE.DAT	7B7F	13	abs:16CD
-WORLDD_IFUREE_07B90	dialogue		{clear}{speed:00}よろずや	WORLDD.GRP/IFUREE.DAT	7B90	13	abs:171A
-WORLDD_IFUREE_07BA1	dialogue		{clear}{speed:00}外　へ	WORLDD.GRP/IFUREE.DAT	7BA1	11	abs:1767
-WORLDD_IFUREE_07BB0	dialogue		{speed:00}{pair}「{indent}”いつでもあなたを見てる私♪”{nl}…この後の歌詞が{nl}思いだせな{wrap:01}いんだよ{wrap:02}なぁ」{outdent}	WORLDD.GRP/IFUREE.DAT	7BB0	91	abs:2FCE
-WORLDD_IFUREE_07C0F	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/IFUREE.DAT	7C0F	144	abs:2FF8
-WORLDD_IFUREE_07CA3	dialogue		{speed:00}{pair}「{indent}{wrap:01}カン{wrap:01}ウー峠{wrap:01}は、今日も風が強そう{wrap:01}だ。{nl}{wrap:01}吹っ飛ばされないように気を{nl}つけろ{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7CA3	103	abs:3028
-WORLDD_IFUREE_07D0E	dialogue		{speed:00}{pair}「{indent}迷いの洞窟の赤い{wrap:01}水っ{wrap:01}て、体に良いらしい{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7D0E	62	abs:3073
-WORLDD_IFUREE_07D50	dialogue		{speed:00}{pair}「{indent}ケイ{wrap:01}レーズの森の泉{wrap:01}は、{nl}飲むと元気が出るらしい{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7D50	70	abs:309D
-WORLDD_IFUREE_07D9A	dialogue		{speed:00}{pair}「{indent}イ{wrap:01}リー{wrap:01}シャが行方不明に{nl}{wrap:01}なっ{wrap:01}たん{wrap:01}だっ{wrap:01}て」{outdent}	WORLDD.GRP/IFUREE.DAT	7D9A	69	abs:30C7
-WORLDD_IFUREE_07DE3	dialogue		{speed:00}{pair}「{indent}イ{wrap:01}リー{wrap:02}シャ、村長が{nl}心配していた{wrap:01}ぞ」{outdent}	WORLDD.GRP/IFUREE.DAT	7DE3	56	abs:30F1
-WORLDD_IFUREE_07E1F	dialogue		{speed:00}{pair}「{indent}{wrap:01}モンス{wrap:01}ターの弱点を突くのが{nl}戦いの基{wrap:01}本。{nl}特に属性は大事{wrap:01}だ」{outdent}	WORLDD.GRP/IFUREE.DAT	7E1F	83	abs:311B
-WORLDD_IFUREE_07E76	dialogue		{speed:00}{pair}「{indent}大凶が出て{wrap:01}も、むこうの奴{nl}みたいに投げやりになるな{wrap:01}よ。{nl}そのうちツキは必ず{wrap:01}やってく{wrap:01}る」{outdent}	WORLDD.GRP/IFUREE.DAT	7E76	109	abs:3145
-WORLDD_IFUREE_07EE7	dialogue		{speed:00}{pair}「{indent}{wrap:01}ダン{wrap:02}ジョンの宝箱を全部開ける{wrap:01}と、{nl}女の子にあえるという{nl}変な噂を聞いた{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7EE7	97	abs:3259
-WORLDD_IFUREE_07F4C	dialogue		{speed:00}{pair}「{indent}{wrap:01}モンス{wrap:01}ターの中に{wrap:01}は、{nl}特殊な能力を{wrap:01}持ってる奴が{nl}いるか{wrap:01}ら、辞典をよく{nl}{wrap:02}チェックした方がいい{wrap:01}ぞ」{outdent}	WORLDD.GRP/IFUREE.DAT	7F4C	126	abs:3283
-WORLDD_IFUREE_07FCE	dialogue		{speed:00}{pair}「{indent}いや～いい天気だね{wrap:01}～。{nl}”あなたのそばに{wrap:01}ずっといたいの♪”{nl}思わず{wrap:01}歌っ{wrap:02}ちゃった{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7FCE	108	abs:331A
-WORLDD_IFUREE_0803E	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/IFUREE.DAT	803E	144	abs:3344
-WORLDD_IFUREE_080D2	dialogue		{speed:00}{pair}「{indent}この前宝箱{wrap:01}で、大{wrap:01}凶っていう札を引{nl}いてからついてなくて{wrap:02}さぁ。{nl}宝箱にはト{wrap:01}ラップが掛{wrap:01}かってる{wrap:01}わ、{nl}敵から逃げられ{wrap:01}ねぇ{wrap:01}わ、散々だ{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	80D2	166	abs:3374
-WORLDD_IFUREE_0817C	dialogue		{speed:00}{pair}「{indent}武器を両手に装備すると{nl}攻撃力は上がるけど防御力は{nl}下がるから気を付けな{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	817C	90	abs:339E
-WORLDD_IFUREE_081DA	dialogue		{speed:00}　　　よろず屋{nl}武器合成・円盤生成は{nl}よそを当{wrap:01}たってくださ{wrap:01}い。	WORLDD.GRP/IFUREE.DAT	81DA	71	abs:34BA
-WORLDD_IFUREE_08225	dialogue		{speed:00}セ{wrap:01}ティマで今ト{wrap:01}レン{wrap:02}ディ！{nl}{color:04}＠{color:02}甲羅の鎧入荷{color:04}＠{color:7F}{nl}ナウな{wrap:01}ヤングにバカウ{wrap:01}ケ。	WORLDD.GRP/IFUREE.DAT	8225	98	abs:34E4
-WORLDD_IFUREE_0828B	dialogue		{speed:00}大都市の店に{wrap:01}も、{nl}価格では負けま{wrap:02}せん！{nl}…勝ちもしま{wrap:01}せん{wrap:01}が。{nl}　　　{color:06}イフ{wrap:01}レー商店会{color:7F}	WORLDD.GRP/IFUREE.DAT	828B	106	abs:350E
-WORLDD_IFUREE_082F9	dialogue		{speed:00}武器合成は{wrap:01}タータで{wrap:01}も、{nl}お買い物はぜひ地元{wrap:01}で。{nl}　　　{color:06}イフ{wrap:01}レー商店会{color:07}	WORLDD.GRP/IFUREE.DAT	82F9	89	abs:3538
-WORLDD_IFUREE_08356	dialogue		{speed:00}手に入らない聖水より{wrap:01}も、{nl}安全確実・{color:02}{wrap:01}バン{wrap:01}ブー{wrap:01}アー{wrap:01}マー{color:7F}。{nl}　　　　　{color:06}イフ{wrap:01}レー商店会{color:7F}	WORLDD.GRP/IFUREE.DAT	8356	113	abs:3562
-WORLDD_IFUREE_083CB	dialogue		{speed:00}勇者テ{wrap:02}リュース{wrap:01}も、{nl}{color:02}{wrap:01}バン{wrap:01}ブー{wrap:01}アー{wrap:01}マー{color:7F}で{nl}大きくなりまし{wrap:01}た。{nl}　　　{color:06}イフ{wrap:01}レー商店会{color:7F}	WORLDD.GRP/IFUREE.DAT	83CB	119	abs:35A1
-WORLDD_IFUREE_08446	dialogue		{speed:00}{color:03}▽▽▽{color:7F}店じまい{wrap:01}セール{color:03}▽▽▽{color:7F}	WORLDD.GRP/IFUREE.DAT	8446	44	abs:35CB
-WORLDD_IFUREE_08476	dialogue		{speed:00}{pair}「{indent}{wrap:01}ワン{wrap:02}ワン」{outdent}	WORLDD.GRP/IFUREE.DAT	8476	27	abs:36D4
-WORLDD_IFUREE_08495	dialogue		{speed:00}{pair}「{indent}ガルルルルル{wrap:01}ル」{outdent}{nl}犬{wrap:01}は、こちら側を威嚇してい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	8495	68	abs:36FE
-WORLDD_IFUREE_084DD	dialogue		{speed:00}{pair}「{indent}{wrap:01}ザッ{wrap:01}ザッ{wrap:02}ザッ」{outdent}{nl}犬{wrap:01}は、地面を{wrap:01}掘ってい{wrap:01}る。{nl}{wrap:01}あ、何か出てきた{wrap:01}ぞ。	WORLDD.GRP/IFUREE.DAT	84DD	97	abs:372E
-WORLDD_IFUREE_08542	dialogue		{wrap:01}アース{wrap:01}ボールを手に入れた	WORLDD.GRP/IFUREE.DAT	8542	30	abs:377B
-WORLDD_IFUREE_08564	dialogue		{speed:00}{pair}「{indent}メ{wrap:03}エーー」{outdent}	WORLDD.GRP/IFUREE.DAT	8564	24	abs:38A3
-WORLDD_IFUREE_08580	dialogue		{speed:00}{pair}「{indent}ウ{wrap:05}メーー！！」{outdent}{nl}羊はおいしそう{wrap:01}に、草を{wrap:01}食んでい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	8580	73	abs:38D7
-WORLDD_IFUREE_085CD	dialogue		{speed:00}羊{wrap:01}は、草をくわえながら{nl}こちらに歩いてく{wrap:01}る。{nl}目の前に草を置いて{wrap:01}いっ{wrap:01}た。	WORLDD.GRP/IFUREE.DAT	85CD	87	abs:3907
-WORLDD_IFUREE_08628	dialogue		薬草を手に入れた	WORLDD.GRP/IFUREE.DAT	8628	16	abs:3954
-WORLDD_IFUREE_0863C	dialogue		{speed:00}{pair}「{indent}メ{wrap:01}エーメ{wrap:02}エー」{outdent}	WORLDD.GRP/IFUREE.DAT	863C	31	abs:3A7C
-WORLDD_IFUREE_0865F	dialogue		{speed:00}{pair}「{indent}{wrap:02}メーー{wrap:04}エーーー」{outdent}{nl}羊{wrap:01}は、楽しそうに鳴いてい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	865F	69	abs:3AA6
-WORLDD_IFUREE_086A8	dialogue		{speed:00}{pair}「{indent}{wrap:01}メ、メ{wrap:03}エーー」{outdent}{nl}遠くを見詰{wrap:01}め、鳴いてい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	86A8	65	abs:3AD0
+WORLDD_IFUREE_07B44	dialogue	Entered the Chief's house	村長の家に{wrap:01}入ったよ	WORLDD.GRP/IFUREE.DAT	7B44	21	abs:43D
+WORLDD_IFUREE_07B5D	dialogue	Entered the general store	よろずやに{wrap:01}入ったよ	WORLDD.GRP/IFUREE.DAT	7B5D	21	abs:470
+WORLDD_IFUREE_07B7F	dialogue	Chief's House	{clear}{speed:00}村長の家	WORLDD.GRP/IFUREE.DAT	7B7F	13	abs:16CD
+WORLDD_IFUREE_07B90	dialogue	General Store	{clear}{speed:00}よろずや	WORLDD.GRP/IFUREE.DAT	7B90	13	abs:171A
+WORLDD_IFUREE_07BA1	dialogue	Outside	{clear}{speed:00}外　へ	WORLDD.GRP/IFUREE.DAT	7BA1	11	abs:1767
+WORLDD_IFUREE_07BB0	dialogue	"I'm always watching you♪"... Now how did the rest of the lyrics go?	{speed:00}{pair}「{indent}”いつでもあなたを見てる私♪”{nl}…この後の歌詞が{nl}思いだせな{wrap:01}いんだよ{wrap:02}なぁ」{outdent}	WORLDD.GRP/IFUREE.DAT	7BB0	91	abs:2FCE
+WORLDD_IFUREE_07C0F	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/IFUREE.DAT	7C0F	144	abs:2FF8
+WORLDD_IFUREE_07CA3	dialogue	Looks like the wind's strong again today at the Pass of Kanwoo. Careful you don't get blown away.	{speed:00}{pair}「{indent}{wrap:01}カン{wrap:01}ウー峠{wrap:01}は、今日も風が強そう{wrap:01}だ。{nl}{wrap:01}吹っ飛ばされないように気を{nl}つけろ{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7CA3	103	abs:3028
+WORLDD_IFUREE_07D0E	dialogue	They say the red water in the Cave of Delusion is good for you.	{speed:00}{pair}「{indent}迷いの洞窟の赤い{wrap:01}水っ{wrap:01}て、体に良いらしい{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7D0E	62	abs:3073
+WORLDD_IFUREE_07D50	dialogue	They say a drink from the spring in the Forest of Carase perks you right up.	{speed:00}{pair}「{indent}ケイ{wrap:01}レーズの森の泉{wrap:01}は、{nl}飲むと元気が出るらしい{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7D50	70	abs:309D
+WORLDD_IFUREE_07D9A	dialogue	I hear Irisha's gone missing.	{speed:00}{pair}「{indent}イ{wrap:01}リー{wrap:01}シャが行方不明に{nl}{wrap:01}なっ{wrap:01}たん{wrap:01}だっ{wrap:01}て」{outdent}	WORLDD.GRP/IFUREE.DAT	7D9A	69	abs:30C7
+WORLDD_IFUREE_07DE3	dialogue	Irisha, the Chief was worried about you.	{speed:00}{pair}「{indent}イ{wrap:01}リー{wrap:02}シャ、村長が{nl}心配していた{wrap:01}ぞ」{outdent}	WORLDD.GRP/IFUREE.DAT	7DE3	56	abs:30F1
+WORLDD_IFUREE_07E1F	dialogue	Hitting a monster's weak point is the basis of combat. Elements matter most of all.	{speed:00}{pair}「{indent}{wrap:01}モンス{wrap:01}ターの弱点を突くのが{nl}戦いの基{wrap:01}本。{nl}特に属性は大事{wrap:01}だ」{outdent}	WORLDD.GRP/IFUREE.DAT	7E1F	83	abs:311B
+WORLDD_IFUREE_07E76	dialogue	Even if you draw Terrible Luck, don't give up on life like that guy over there. Your luck is bound to turn sooner or later.	{speed:00}{pair}「{indent}大凶が出て{wrap:01}も、むこうの奴{nl}みたいに投げやりになるな{wrap:01}よ。{nl}そのうちツキは必ず{wrap:01}やってく{wrap:01}る」{outdent}	WORLDD.GRP/IFUREE.DAT	7E76	109	abs:3145
+WORLDD_IFUREE_07EE7	dialogue	I heard a weird rumor that if you open every treasure chest in a dungeon, you get to meet a girl.	{speed:00}{pair}「{indent}{wrap:01}ダン{wrap:02}ジョンの宝箱を全部開ける{wrap:01}と、{nl}女の子にあえるという{nl}変な噂を聞いた{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7EE7	97	abs:3259
+WORLDD_IFUREE_07F4C	dialogue	Some monsters have special abilities, so you'd better check the encyclopedia often.	{speed:00}{pair}「{indent}{wrap:01}モンス{wrap:01}ターの中に{wrap:01}は、{nl}特殊な能力を{wrap:01}持ってる奴が{nl}いるか{wrap:01}ら、辞典をよく{nl}{wrap:02}チェックした方がいい{wrap:01}ぞ」{outdent}	WORLDD.GRP/IFUREE.DAT	7F4C	126	abs:3283
+WORLDD_IFUREE_07FCE	dialogue	Ahh, what lovely weather. "I want to stay by your side forever♪" Oops, I just had to sing.	{speed:00}{pair}「{indent}いや～いい天気だね{wrap:01}～。{nl}”あなたのそばに{wrap:01}ずっといたいの♪”{nl}思わず{wrap:01}歌っ{wrap:02}ちゃった{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	7FCE	108	abs:331A
+WORLDD_IFUREE_0803E	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/IFUREE.DAT	803E	144	abs:3344
+WORLDD_IFUREE_080D2	dialogue	I've had no luck at all since I drew a slip that said Terrible Luck from a treasure chest the other day. The chests are trapped, I can't get away from enemies... It's been awful.	{speed:00}{pair}「{indent}この前宝箱{wrap:01}で、大{wrap:01}凶っていう札を引{nl}いてからついてなくて{wrap:02}さぁ。{nl}宝箱にはト{wrap:01}ラップが掛{wrap:01}かってる{wrap:01}わ、{nl}敵から逃げられ{wrap:01}ねぇ{wrap:01}わ、散々だ{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	80D2	166	abs:3374
+WORLDD_IFUREE_0817C	dialogue	Holding a weapon in each hand raises your attack but lowers your defense, so watch out.	{speed:00}{pair}「{indent}武器を両手に装備すると{nl}攻撃力は上がるけど防御力は{nl}下がるから気を付けな{wrap:01}よ」{outdent}	WORLDD.GRP/IFUREE.DAT	817C	90	abs:339E
+WORLDD_IFUREE_081DA	dialogue	General Store[n]For weapon synthesis and disc creation, please try elsewhere.	{speed:00}　　　よろず屋{nl}武器合成・円盤生成は{nl}よそを当{wrap:01}たってくださ{wrap:01}い。	WORLDD.GRP/IFUREE.DAT	81DA	71	abs:34BA
+WORLDD_IFUREE_08225	dialogue	All the rage in Setima! [c4]＠[c2]Shell Armor now in stock[c4]＠[/c][n]Groovy! All the hip young cats dig it.	{speed:00}セ{wrap:01}ティマで今ト{wrap:01}レン{wrap:02}ディ！{nl}{color:04}＠{color:02}甲羅の鎧入荷{color:04}＠{color:7F}{nl}ナウな{wrap:01}ヤングにバカウ{wrap:01}ケ。	WORLDD.GRP/IFUREE.DAT	8225	98	abs:34E4
+WORLDD_IFUREE_0828B	dialogue	We won't be beaten on price by the big-city shops! ...We won't beat their prices, either.[n]   [c6]Ifuree Merchants' Association	{speed:00}大都市の店に{wrap:01}も、{nl}価格では負けま{wrap:02}せん！{nl}…勝ちもしま{wrap:01}せん{wrap:01}が。{nl}　　　{color:06}イフ{wrap:01}レー商店会{color:7F}	WORLDD.GRP/IFUREE.DAT	828B	106	abs:350E
+WORLDD_IFUREE_082F9	dialogue	Tarta may do weapon synthesis, but please do your shopping right here at home.[n]   [c6]Ifuree Merchants' Association	{speed:00}武器合成は{wrap:01}タータで{wrap:01}も、{nl}お買い物はぜひ地元{wrap:01}で。{nl}　　　{color:06}イフ{wrap:01}レー商店会{color:07}	WORLDD.GRP/IFUREE.DAT	82F9	89	abs:3538
+WORLDD_IFUREE_08356	dialogue	Why wait for holy water you can't get? Safe, reliable [c2]Bamboo Armor[/c].[n]     [c6]Ifuree Merchants' Association	{speed:00}手に入らない聖水より{wrap:01}も、{nl}安全確実・{color:02}{wrap:01}バン{wrap:01}ブー{wrap:01}アー{wrap:01}マー{color:7F}。{nl}　　　　　{color:06}イフ{wrap:01}レー商店会{color:7F}	WORLDD.GRP/IFUREE.DAT	8356	113	abs:3562
+WORLDD_IFUREE_083CB	dialogue	The hero Terrius grew up big and strong on [c2]Bamboo Armor[/c], too.[n]   [c6]Ifuree Merchants' Association	{speed:00}勇者テ{wrap:02}リュース{wrap:01}も、{nl}{color:02}{wrap:01}バン{wrap:01}ブー{wrap:01}アー{wrap:01}マー{color:7F}で{nl}大きくなりまし{wrap:01}た。{nl}　　　{color:06}イフ{wrap:01}レー商店会{color:7F}	WORLDD.GRP/IFUREE.DAT	83CB	119	abs:35A1
+WORLDD_IFUREE_08446	dialogue	[c3]▽▽▽[/c]Going Out of Business Sale[c3]▽▽▽	{speed:00}{color:03}▽▽▽{color:7F}店じまい{wrap:01}セール{color:03}▽▽▽{color:7F}	WORLDD.GRP/IFUREE.DAT	8446	44	abs:35CB
+WORLDD_IFUREE_08476	dialogue	Woof woof!	{speed:00}{pair}「{indent}{wrap:01}ワン{wrap:02}ワン」{outdent}	WORLDD.GRP/IFUREE.DAT	8476	27	abs:36D4
+WORLDD_IFUREE_08495	dialogue	"Grrrrrrr..."[n]The dog is growling a warning at me.	{speed:00}{pair}「{indent}ガルルルルル{wrap:01}ル」{outdent}{nl}犬{wrap:01}は、こちら側を威嚇してい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	8495	68	abs:36FE
+WORLDD_IFUREE_084DD	dialogue	"Scritch, scritch, scritch."[n]The dog is digging in the ground. Oh, something's coming up.	{speed:00}{pair}「{indent}{wrap:01}ザッ{wrap:01}ザッ{wrap:02}ザッ」{outdent}{nl}犬{wrap:01}は、地面を{wrap:01}掘ってい{wrap:01}る。{nl}{wrap:01}あ、何か出てきた{wrap:01}ぞ。	WORLDD.GRP/IFUREE.DAT	84DD	97	abs:372E
+WORLDD_IFUREE_08542	dialogue	Got "Earth Ball"!	{wrap:01}アース{wrap:01}ボールを手に入れた	WORLDD.GRP/IFUREE.DAT	8542	30	abs:377B
+WORLDD_IFUREE_08564	dialogue	Baaa.	{speed:00}{pair}「{indent}メ{wrap:03}エーー」{outdent}	WORLDD.GRP/IFUREE.DAT	8564	24	abs:38A3
+WORLDD_IFUREE_08580	dialogue	"Not baaad!!"[n]The sheep is munching the grass with relish.	{speed:00}{pair}「{indent}ウ{wrap:05}メーー！！」{outdent}{nl}羊はおいしそう{wrap:01}に、草を{wrap:01}食んでい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	8580	73	abs:38D7
+WORLDD_IFUREE_085CD	dialogue	The sheep walks over with some grass in its mouth. It sets the grass down in front of me and leaves.	{speed:00}羊{wrap:01}は、草をくわえながら{nl}こちらに歩いてく{wrap:01}る。{nl}目の前に草を置いて{wrap:01}いっ{wrap:01}た。	WORLDD.GRP/IFUREE.DAT	85CD	87	abs:3907
+WORLDD_IFUREE_08628	dialogue	Got "Healing Herbs"!	薬草を手に入れた	WORLDD.GRP/IFUREE.DAT	8628	16	abs:3954
+WORLDD_IFUREE_0863C	dialogue	Baaa, baaa.	{speed:00}{pair}「{indent}メ{wrap:01}エーメ{wrap:02}エー」{outdent}	WORLDD.GRP/IFUREE.DAT	863C	31	abs:3A7C
+WORLDD_IFUREE_0865F	dialogue	"Baaa-aaaah!"[n]The sheep is bleating happily.	{speed:00}{pair}「{indent}{wrap:02}メーー{wrap:04}エーーー」{outdent}{nl}羊{wrap:01}は、楽しそうに鳴いてい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	865F	69	abs:3AA6
+WORLDD_IFUREE_086A8	dialogue	"B-Baaa..."[n]The sheep bleats, gazing off into the distance.	{speed:00}{pair}「{indent}{wrap:01}メ、メ{wrap:03}エーー」{outdent}{nl}遠くを見詰{wrap:01}め、鳴いてい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	86A8	65	abs:3AD0
 WORLDD_IFUREE_0879D	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/IFUREE.DAT	879D	19	abs:4F7E
 WORLDD_IFUREE_087B4	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/IFUREE.DAT	87B4	19	abs:507E
-WORLDD_IFUREE_087CB	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/IFUREE.DAT	87CB	50	abs:6272
-WORLDD_IFUREE_08818	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/IFUREE.DAT	8818	23	abs:62EF
+WORLDD_IFUREE_087CB	dialogue	Next internal process goes here. [c6][str]	{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/IFUREE.DAT	87CB	50	abs:6272
+WORLDD_IFUREE_08818	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/IFUREE.DAT	8818	23	abs:62EF
 WORLDD_KAREIRU_05B00	title	Map of Kareil	カーレイル全図	WORLDD.GRP/KAREIRU.DAT	5B00	14	abs:163
 WORLDD_KAREIRU_06C38	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/KAREIRU.DAT	6C38	19	abs:4588
 WORLDD_KAREIRU_06C4F	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/KAREIRU.DAT	6C4F	19	abs:4688
-WORLDD_KAREIRU_06C66	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/KAREIRU.DAT	6C66	50	abs:587C
-WORLDD_KAREIRU_06CB3	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/KAREIRU.DAT	6CB3	23	abs:58F9
-WORLDD_SETIMA_07271	dialogue		{clear}{speed:00}レスト{wrap:01}ラン	WORLDD.GRP/SETIMA.DAT	7271	18	abs:156F
-WORLDD_SETIMA_07287	dialogue		{clear}{speed:00}公　園	WORLDD.GRP/SETIMA.DAT	7287	11	abs:15BC
-WORLDD_SETIMA_07296	dialogue		{clear}{speed:00}宿　屋	WORLDD.GRP/SETIMA.DAT	7296	11	abs:1609
-WORLDD_SETIMA_072A5	dialogue		{clear}{speed:00}武器屋	WORLDD.GRP/SETIMA.DAT	72A5	11	abs:1656
-WORLDD_SETIMA_072B4	dialogue		{clear}{speed:00}修道院	WORLDD.GRP/SETIMA.DAT	72B4	11	abs:16A3
-WORLDD_SETIMA_072C3	dialogue		{clear}{speed:00}道具屋	WORLDD.GRP/SETIMA.DAT	72C3	11	abs:16F0
-WORLDD_SETIMA_072D2	dialogue		{clear}{speed:00}外　へ	WORLDD.GRP/SETIMA.DAT	72D2	11	abs:173D
-WORLDD_SETIMA_072E1	dialogue		{speed:00}{pair}「{indent}私は古代遺跡を研究してい{wrap:01}る。{nl}ブ{wrap:01}レーマという山に{wrap:01}は、動く石像や{nl}空飛ぶ円盤が{wrap:01}…」{outdent}	WORLDD.GRP/SETIMA.DAT	72E1	103	abs:2A04
-WORLDD_SETIMA_0734C	dialogue		{speed:00}{pair}「{indent}ブ{wrap:01}レーマ山に美男子が入る{wrap:01}と、{nl}珍しいアイテムが手に入る{nl}らしいのだが{wrap:01}…」{outdent}	WORLDD.GRP/SETIMA.DAT	734C	92	abs:2A2E
-WORLDD_SETIMA_073AC	dialogue		{speed:00}{pair}「{indent}ブ{wrap:01}レーマ山から{nl}”浮気ばかりして{wrap:01}ちゃ{nl}お仕置きし{wrap:01}ちゃうから♪”という{nl}謎の石版を発見したのだが{wrap:01}…」{outdent}	WORLDD.GRP/SETIMA.DAT	73AC	121	abs:2AC5
-WORLDD_SETIMA_07429	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	7429	144	abs:2AEF
-WORLDD_SETIMA_074BD	dialogue		{speed:00}{pair}「{indent}{wrap:01}カン{wrap:01}ウー峠の化石{wrap:01}と、{nl}古代遺跡の関連性は…ブツブ{wrap:01}ツ」{outdent}	WORLDD.GRP/SETIMA.DAT	74BD	75	abs:2B1F
-WORLDD_SETIMA_0750C	dialogue		{speed:00}{pair}「{indent}修道{wrap:01}院っ{wrap:01}て、いいよね{wrap:01}～。{nl}”修道院{wrap:01}”、ひびきが{nl}いい{wrap:01}もん{wrap:01}なぁ{wrap:01}～」{outdent}	WORLDD.GRP/SETIMA.DAT	750C	96	abs:2C07
-WORLDD_SETIMA_07570	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トー{wrap:01}ルって何か{nl}裏で{wrap:01}やってる{wrap:01}よ。そう{wrap:01}じゃな{wrap:02}きゃ、{nl}爵位{wrap:01}なんてもらえ{wrap:01}ねぇ{wrap:01}よ」{outdent}	WORLDD.GRP/SETIMA.DAT	7570	121	abs:2C31
-WORLDD_SETIMA_075ED	dialogue		{speed:00}{pair}「{indent}北西にある崖が見えるか{wrap:01}い？{nl}落石がひどく{wrap:01}て、ころころ地形が{nl}変わ{wrap:01}るんだ{wrap:01}よ」{outdent}	WORLDD.GRP/SETIMA.DAT	75ED	97	abs:2C66
-WORLDD_SETIMA_07652	dialogue		{speed:00}{pair}「{indent}”好きよ勇者さま　強くなくても{nl}好きよ勇者さま　私がいるわ♪”{nl}さ{wrap:01}て、歌詞は全部集めたか{wrap:02}な？」{outdent}	WORLDD.GRP/SETIMA.DAT	7652	111	abs:2CFD
-WORLDD_SETIMA_076C5	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	76C5	144	abs:2D27
-WORLDD_SETIMA_07759	dialogue		{speed:00}{pair}「{indent}見{wrap:01}たんだ{wrap:01}よ！空飛{wrap:01}ぶ、お釜{wrap:02}を！！{nl}本当{wrap:01}だっ{wrap:01}て、信じてくれ{wrap:02}よぅ」{outdent}	WORLDD.GRP/SETIMA.DAT	7759	92	abs:2D62
-WORLDD_SETIMA_077B9	dialogue		{speed:00}{pair}「{indent}宝{wrap:01}箱って全て集める{wrap:01}と、{nl}何か起こるのか{wrap:02}な？」{outdent}	WORLDD.GRP/SETIMA.DAT	77B9	64	abs:2D8C
-WORLDD_SETIMA_077FD	dialogue		{speed:00}{pair}「{indent}ようこ{wrap:01}そ、セ{wrap:01}ティマの街{wrap:01}へ」{outdent}	WORLDD.GRP/SETIMA.DAT	77FD	46	abs:2E7F
-WORLDD_SETIMA_0782F	dialogue		{speed:00}{pair}「{indent}最近{wrap:01}ヴィク{wrap:01}トール邸に{nl}怪しい人が{wrap:01}入っていく{wrap:01}の。{nl}何か裏でして{wrap:01}るって噂本当かし{wrap:01}ら」{outdent}	WORLDD.GRP/SETIMA.DAT	782F	109	abs:2EA9
-WORLDD_SETIMA_078A0	dialogue		{speed:00}{pair}「{indent}修道院が騒がしいの{wrap:01}よ。{wrap:02}まぁ、{nl}お祭りの準備でもしてい{wrap:01}るんで{wrap:01}しょ{wrap:01}う」{outdent}	WORLDD.GRP/SETIMA.DAT	78A0	92	abs:2EDE
-WORLDD_SETIMA_07900	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール様の屋敷の警備{wrap:01}が、{nl}なぜか最近厳重に{wrap:01}なったそう{wrap:01}ね。{nl}サイ{wrap:01}レンまでつけそう{wrap:01}よ」{outdent}	WORLDD.GRP/SETIMA.DAT	7900	120	abs:2F08
-WORLDD_SETIMA_0797C	dialogue		{speed:00}{pair}「{indent}伯爵別邸に{wrap:01}すんでいる黒騎{wrap:01}士っ{wrap:01}て、{nl}{wrap:01}ヴィク{wrap:01}トール様{wrap:01}と、{wrap:01}どんな関係なのかし{wrap:01}ら」{outdent}	WORLDD.GRP/SETIMA.DAT	797C	109	abs:2F32
-WORLDD_SETIMA_079ED	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール邸２階の７つの鎧{wrap:01}は、{nl}部屋の数を表しているらしいの{wrap:01}よ。{nl}使用人の夫がそう{wrap:01}言っていた{wrap:01}わ」{outdent}	WORLDD.GRP/SETIMA.DAT	79ED	127	abs:2F5C
-WORLDD_SETIMA_07A70	dialogue		{speed:00}{pair}「{indent}山アラチ{wrap:01}は、聖水を{nl}{wrap:01}持っていないと大変みたいなの{wrap:01}よ。{nl}危なく{wrap:01}なった{wrap:01}ら、迷わず{nl}逃げた方がいい{wrap:02}わ。」{outdent}	WORLDD.GRP/SETIMA.DAT	7A70	127	abs:3041
-WORLDD_SETIMA_07AF3	dialogue		{speed:00}{pair}「{indent}”好きよ勇者さま　浮気者でも{nl}好きよ勇者さま　愛しています♪”{nl}この歌を今度{wrap:01}ヴィク{wrap:01}トール様に{nl}送ろうと思う{wrap:01}の」{outdent}	WORLDD.GRP/SETIMA.DAT	7AF3	130	abs:30D8
-WORLDD_SETIMA_07B79	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	7B79	144	abs:3102
-WORLDD_SETIMA_07C0D	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール{wrap:01}様って素敵だ{wrap:01}わ。{nl}あの{wrap:01}ルックス{wrap:01}に、落ち着いた雰囲{wrap:01}気！{nl}謎が多{wrap:01}いっての{wrap:01}も、ミステリアスで{nl}いいのよ{wrap:01}ね。ああ～{wrap:01}ヴィク{wrap:01}トールさ{wrap:01}まぁ{wrap:01}～」{outdent}	WORLDD.GRP/SETIMA.DAT	7C0D	193	abs:313D
-WORLDD_SETIMA_07CD2	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール様の{nl}いやな噂を聞くけ{wrap:01}ど、{nl}{wrap:01}みんな{wrap:01}妬んでいるだけ{wrap:01}よ。{nl}あ{wrap:01}あ、可哀相な{wrap:01}ヴィク{wrap:01}トール{wrap:01}様」{outdent}	WORLDD.GRP/SETIMA.DAT	7CD2	137	abs:3167
+WORLDD_KAREIRU_06C66	dialogue	Next internal process goes here. [c6][str]	{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/KAREIRU.DAT	6C66	50	abs:587C
+WORLDD_KAREIRU_06CB3	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/KAREIRU.DAT	6CB3	23	abs:58F9
+WORLDD_SETIMA_07271	dialogue	Restaurant	{clear}{speed:00}レスト{wrap:01}ラン	WORLDD.GRP/SETIMA.DAT	7271	18	abs:156F
+WORLDD_SETIMA_07287	dialogue	Park	{clear}{speed:00}公　園	WORLDD.GRP/SETIMA.DAT	7287	11	abs:15BC
+WORLDD_SETIMA_07296	dialogue	Inn	{clear}{speed:00}宿　屋	WORLDD.GRP/SETIMA.DAT	7296	11	abs:1609
+WORLDD_SETIMA_072A5	dialogue	Weapon Shop	{clear}{speed:00}武器屋	WORLDD.GRP/SETIMA.DAT	72A5	11	abs:1656
+WORLDD_SETIMA_072B4	dialogue	Abbey	{clear}{speed:00}修道院	WORLDD.GRP/SETIMA.DAT	72B4	11	abs:16A3
+WORLDD_SETIMA_072C3	dialogue	Item Shop	{clear}{speed:00}道具屋	WORLDD.GRP/SETIMA.DAT	72C3	11	abs:16F0
+WORLDD_SETIMA_072D2	dialogue	Outside	{clear}{speed:00}外　へ	WORLDD.GRP/SETIMA.DAT	72D2	11	abs:173D
+WORLDD_SETIMA_072E1	dialogue	I study ancient ruins. On a mountain called Blama, there are moving statues, flying saucers...	{speed:00}{pair}「{indent}私は古代遺跡を研究してい{wrap:01}る。{nl}ブ{wrap:01}レーマという山に{wrap:01}は、動く石像や{nl}空飛ぶ円盤が{wrap:01}…」{outdent}	WORLDD.GRP/SETIMA.DAT	72E1	103	abs:2A04
+WORLDD_SETIMA_0734C	dialogue	They say a rare item turns up when a handsome man sets foot on Mt. Blama...	{speed:00}{pair}「{indent}ブ{wrap:01}レーマ山に美男子が入る{wrap:01}と、{nl}珍しいアイテムが手に入る{nl}らしいのだが{wrap:01}…」{outdent}	WORLDD.GRP/SETIMA.DAT	734C	92	abs:2A2E
+WORLDD_SETIMA_073AC	dialogue	I found a mysterious stone tablet on Mt. Blama. It says, "If you keep on cheating, dear[n]I'll just have to punish you♪"	{speed:00}{pair}「{indent}ブ{wrap:01}レーマ山から{nl}”浮気ばかりして{wrap:01}ちゃ{nl}お仕置きし{wrap:01}ちゃうから♪”という{nl}謎の石版を発見したのだが{wrap:01}…」{outdent}	WORLDD.GRP/SETIMA.DAT	73AC	121	abs:2AC5
+WORLDD_SETIMA_07429	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	7429	144	abs:2AEF
+WORLDD_SETIMA_074BD	dialogue	The link between the fossils in the Pass of Kanwoo and the ancient ruins is... mumble, mumble...	{speed:00}{pair}「{indent}{wrap:01}カン{wrap:01}ウー峠の化石{wrap:01}と、{nl}古代遺跡の関連性は…ブツブ{wrap:01}ツ」{outdent}	WORLDD.GRP/SETIMA.DAT	74BD	75	abs:2B1F
+WORLDD_SETIMA_0750C	dialogue	Abbeys are great, aren't they~? "Abbey." It just has such a nice ring to it~	{speed:00}{pair}「{indent}修道{wrap:01}院っ{wrap:01}て、いいよね{wrap:01}～。{nl}”修道院{wrap:01}”、ひびきが{nl}いい{wrap:01}もん{wrap:01}なぁ{wrap:01}～」{outdent}	WORLDD.GRP/SETIMA.DAT	750C	96	abs:2C07
+WORLDD_SETIMA_07570	dialogue	That Viktor's up to something behind the scenes. How else would he get a title?	{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トー{wrap:01}ルって何か{nl}裏で{wrap:01}やってる{wrap:01}よ。そう{wrap:01}じゃな{wrap:02}きゃ、{nl}爵位{wrap:01}なんてもらえ{wrap:01}ねぇ{wrap:01}よ」{outdent}	WORLDD.GRP/SETIMA.DAT	7570	121	abs:2C31
+WORLDD_SETIMA_075ED	dialogue	See that cliff to the northwest? The rockslides are so bad, the lay of the land keeps changing.	{speed:00}{pair}「{indent}北西にある崖が見えるか{wrap:01}い？{nl}落石がひどく{wrap:01}て、ころころ地形が{nl}変わ{wrap:01}るんだ{wrap:01}よ」{outdent}	WORLDD.GRP/SETIMA.DAT	75ED	97	abs:2C66
+WORLDD_SETIMA_07652	dialogue	"I love you, my hero, strong or not[n]I love you, my hero, you've got me♪" So, have you collected all the lyrics?	{speed:00}{pair}「{indent}”好きよ勇者さま　強くなくても{nl}好きよ勇者さま　私がいるわ♪”{nl}さ{wrap:01}て、歌詞は全部集めたか{wrap:02}な？」{outdent}	WORLDD.GRP/SETIMA.DAT	7652	111	abs:2CFD
+WORLDD_SETIMA_076C5	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	76C5	144	abs:2D27
+WORLDD_SETIMA_07759	dialogue	I saw it, I tell you! A flying... cooking pot!! It's true, you've got to believe me!	{speed:00}{pair}「{indent}見{wrap:01}たんだ{wrap:01}よ！空飛{wrap:01}ぶ、お釜{wrap:02}を！！{nl}本当{wrap:01}だっ{wrap:01}て、信じてくれ{wrap:02}よぅ」{outdent}	WORLDD.GRP/SETIMA.DAT	7759	92	abs:2D62
+WORLDD_SETIMA_077B9	dialogue	I wonder if something happens when you collect every treasure chest?	{speed:00}{pair}「{indent}宝{wrap:01}箱って全て集める{wrap:01}と、{nl}何か起こるのか{wrap:02}な？」{outdent}	WORLDD.GRP/SETIMA.DAT	77B9	64	abs:2D8C
+WORLDD_SETIMA_077FD	dialogue	Welcome to the town of Setima.	{speed:00}{pair}「{indent}ようこ{wrap:01}そ、セ{wrap:01}ティマの街{wrap:01}へ」{outdent}	WORLDD.GRP/SETIMA.DAT	77FD	46	abs:2E7F
+WORLDD_SETIMA_0782F	dialogue	Suspicious people have been going into Viktor's Mansion lately. I wonder if it's true what they say, that something's going on behind the scenes.	{speed:00}{pair}「{indent}最近{wrap:01}ヴィク{wrap:01}トール邸に{nl}怪しい人が{wrap:01}入っていく{wrap:01}の。{nl}何か裏でして{wrap:01}るって噂本当かし{wrap:01}ら」{outdent}	WORLDD.GRP/SETIMA.DAT	782F	109	abs:2EA9
+WORLDD_SETIMA_078A0	dialogue	There's such a commotion at the abbey. Well, I suppose they're getting ready for the festival.	{speed:00}{pair}「{indent}修道院が騒がしいの{wrap:01}よ。{wrap:02}まぁ、{nl}お祭りの準備でもしてい{wrap:01}るんで{wrap:01}しょ{wrap:01}う」{outdent}	WORLDD.GRP/SETIMA.DAT	78A0	92	abs:2EDE
+WORLDD_SETIMA_07900	dialogue	I hear security at Viktor-sama's mansion has gotten awfully tight lately, for some reason. They may even put in a siren.	{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール様の屋敷の警備{wrap:01}が、{nl}なぜか最近厳重に{wrap:01}なったそう{wrap:01}ね。{nl}サイ{wrap:01}レンまでつけそう{wrap:01}よ」{outdent}	WORLDD.GRP/SETIMA.DAT	7900	120	abs:2F08
+WORLDD_SETIMA_0797C	dialogue	I wonder what connection the Black Knight who lives in the Count's Villa has to Viktor-sama.	{speed:00}{pair}「{indent}伯爵別邸に{wrap:01}すんでいる黒騎{wrap:01}士っ{wrap:01}て、{nl}{wrap:01}ヴィク{wrap:01}トール様{wrap:01}と、{wrap:01}どんな関係なのかし{wrap:01}ら」{outdent}	WORLDD.GRP/SETIMA.DAT	797C	109	abs:2F32
+WORLDD_SETIMA_079ED	dialogue	The 7 suits of armor on the second floor of Viktor's Mansion stand for the number of rooms, it seems. My husband's a servant there, and he told me so.	{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール邸２階の７つの鎧{wrap:01}は、{nl}部屋の数を表しているらしいの{wrap:01}よ。{nl}使用人の夫がそう{wrap:01}言っていた{wrap:01}わ」{outdent}	WORLDD.GRP/SETIMA.DAT	79ED	127	abs:2F5C
+WORLDD_SETIMA_07A70	dialogue	I hear a Porcupunk is real trouble if you don't have any holy water. If things get dangerous, don't think twice, just run.	{speed:00}{pair}「{indent}山アラチ{wrap:01}は、聖水を{nl}{wrap:01}持っていないと大変みたいなの{wrap:01}よ。{nl}危なく{wrap:01}なった{wrap:01}ら、迷わず{nl}逃げた方がいい{wrap:02}わ。」{outdent}	WORLDD.GRP/SETIMA.DAT	7A70	127	abs:3041
+WORLDD_SETIMA_07AF3	dialogue	"I love you, my hero, cheat or not[n]I love you, my hero, with all my heart♪" I'm thinking of sending this song to Viktor-sama.	{speed:00}{pair}「{indent}”好きよ勇者さま　浮気者でも{nl}好きよ勇者さま　愛しています♪”{nl}この歌を今度{wrap:01}ヴィク{wrap:01}トール様に{nl}送ろうと思う{wrap:01}の」{outdent}	WORLDD.GRP/SETIMA.DAT	7AF3	130	abs:30D8
+WORLDD_SETIMA_07B79	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	7B79	144	abs:3102
+WORLDD_SETIMA_07C0D	dialogue	Viktor-sama is so wonderful. Those looks, and that air of calm! And all those secrets just make him more mysterious. Ahhh, Viktor-samaaa~	{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール{wrap:01}様って素敵だ{wrap:01}わ。{nl}あの{wrap:01}ルックス{wrap:01}に、落ち着いた雰囲{wrap:01}気！{nl}謎が多{wrap:01}いっての{wrap:01}も、ミステリアスで{nl}いいのよ{wrap:01}ね。ああ～{wrap:01}ヴィク{wrap:01}トールさ{wrap:01}まぁ{wrap:01}～」{outdent}	WORLDD.GRP/SETIMA.DAT	7C0D	193	abs:313D
+WORLDD_SETIMA_07CD2	dialogue	You hear nasty rumors about Viktor-sama, but everyone's just jealous. Oh, poor Viktor-sama.	{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール様の{nl}いやな噂を聞くけ{wrap:01}ど、{nl}{wrap:01}みんな{wrap:01}妬んでいるだけ{wrap:01}よ。{nl}あ{wrap:01}あ、可哀相な{wrap:01}ヴィク{wrap:01}トール{wrap:01}様」{outdent}	WORLDD.GRP/SETIMA.DAT	7CD2	137	abs:3167
 WORLDD_SETIMA_07E0F	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/SETIMA.DAT	7E0F	19	abs:46A9
 WORLDD_SETIMA_07E26	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/SETIMA.DAT	7E26	19	abs:47A9
-WORLDD_SETIMA_07E3D	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/SETIMA.DAT	7E3D	50	abs:599D
-WORLDD_SETIMA_07E8A	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/SETIMA.DAT	7E8A	23	abs:5A1A
-WORLDD_TARTA_097D5	dialogue		{clear}{speed:00}宿　屋	WORLDD.GRP/TARTA.DAT	97D5	11	abs:1AEE
-WORLDD_TARTA_097E4	dialogue		{clear}{speed:00}武器屋	WORLDD.GRP/TARTA.DAT	97E4	11	abs:1B3B
-WORLDD_TARTA_097F3	dialogue		{clear}{speed:00}王　宮	WORLDD.GRP/TARTA.DAT	97F3	11	abs:1B88
-WORLDD_TARTA_09802	dialogue		{clear}{speed:00}道具屋	WORLDD.GRP/TARTA.DAT	9802	11	abs:1BD5
-WORLDD_TARTA_09811	dialogue		{clear}{speed:00}外　へ	WORLDD.GRP/TARTA.DAT	9811	11	abs:1C22
-WORLDD_TARTA_09820	dialogue		{speed:00}{pair}「{indent}{wrap:01}タータの職人は世界一{wrap:01}さ！{nl}でも最高の技を見るに{wrap:01}は、王様の紹介{nl}がいるらしい{wrap:01}ぜ」{outdent}	WORLDD.GRP/TARTA.DAT	9820	101	abs:3003
-WORLDD_TARTA_09889	dialogue		{speed:00}{pair}「{indent}武器合成の術はすごい{wrap:01}よ。{nl}{wrap:01}なん{wrap:01}たって王家御用達の秘伝だから{wrap:01}な」{outdent}	WORLDD.GRP/TARTA.DAT	9889	85	abs:302D
-WORLDD_TARTA_098E2	dialogue		{speed:00}{pair}「{indent}あの立派な城{wrap:01}は、{wrap:01}タータの誇り{wrap:01}さ」{outdent}	WORLDD.GRP/TARTA.DAT	98E2	52	abs:3057
-WORLDD_TARTA_0991A	dialogue		{speed:00}{pair}「{indent}連係は{wrap:01}使ってるか{wrap:01}い？実{wrap:01}は、特定の技同士が連係する{wrap:01}と、さらに強力な技に変化するとか{wrap:01}…」{outdent}	WORLDD.GRP/TARTA.DAT	991A	110	abs:3081
-WORLDD_TARTA_0998C	dialogue		{speed:00}{pair}「{indent}ようこそ{wrap:01}タータの街{wrap:01}へ」{outdent}	WORLDD.GRP/TARTA.DAT	998C	39	abs:317D
-WORLDD_TARTA_099B7	dialogue		{speed:00}{pair}「{indent}”私が運命の人{wrap:01}だって{nl}あなたはもう気づいているはず♪”{nl}ど{wrap:01}う？この歌唱{wrap:01}力。{wrap:01}タータの歌姫{nl}とは私のこと{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	99B7	130	abs:3214
-WORLDD_TARTA_09A3D	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/TARTA.DAT	9A3D	144	abs:323E
-WORLDD_TARTA_09AD1	dialogue		{speed:00}{pair}「{indent}お店の商品{wrap:01}は、品ぞろえ変わる{nl}らしいか{wrap:01}ら、{wrap:01}ちょく{wrap:01}ちょく覗きに{nl}行くのがいいかも{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	9AD1	108	abs:326E
-WORLDD_TARTA_09B41	dialogue		{speed:00}{pair}「{indent}男{wrap:01}は、顔より性格よ{wrap:01}ね」{outdent}	WORLDD.GRP/TARTA.DAT	9B41	39	abs:32A3
-WORLDD_TARTA_09B6C	dialogue		{speed:00}{pair}「{indent}男{wrap:01}は、{wrap:01}やっぱり顔{wrap:03}よ！！」{outdent}	WORLDD.GRP/TARTA.DAT	9B6C	44	abs:32CD
-WORLDD_TARTA_09B9C	dialogue		{speed:00}{pair}「{indent}”毎{wrap:01}日、他の女の子{nl}追いかけるあなた♪”{nl}すばらしい表現力で{wrap:01}しょ{wrap:01}う。{nl}私が{wrap:01}タータの歌姫{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	9B9C	116	abs:342F
-WORLDD_TARTA_09C14	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/TARTA.DAT	9C14	144	abs:3459
-WORLDD_TARTA_09CA8	dialogue		{speed:00}{pair}「{indent}”頭と水は使いよう”これ{wrap:01}は、{nl}この街に古くからあることわざなの{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	9CA8	83	abs:3494
-WORLDD_TARTA_09CFF	dialogue		{speed:00}{pair}「{indent}宝{wrap:01}箱って意外な所に置いて{wrap:01}あったり{nl}するらしい{wrap:01}わ。旅で{wrap:01}は、いろいろな所を{nl}調べた方がいいかも{wrap:01}ね」{outdent}	WORLDD.GRP/TARTA.DAT	9CFF	120	abs:34BE
-WORLDD_TARTA_09D7B	dialogue		{speed:00}{pair}「{indent}”オオカミと　星が重なり　月の花”{nl}ど{wrap:01}う？いい句で{wrap:01}しょ{wrap:01}う」{outdent}	WORLDD.GRP/TARTA.DAT	9D7B	78	abs:34E8
-WORLDD_TARTA_09DCD	dialogue		{speed:00}{pair}「{indent}{wrap:02}ウーー{wrap:02}ワン」{outdent}	WORLDD.GRP/TARTA.DAT	9DCD	29	abs:3626
-WORLDD_TARTA_09DEE	dialogue		{speed:00}{pair}「{indent}・・・{wrap:01}ヘッブ{wrap:01}シ」{outdent}{nl}犬{wrap:01}は、く{wrap:01}しゃみをし{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9DEE	66	abs:3650
-WORLDD_TARTA_09E34	dialogue		{speed:00}大事そうに何か咥えてい{wrap:01}る。{nl}物蔭にそれを隠した{wrap:01}ぞ。{nl}覗いてみる{wrap:01}と、子守りの笛{wrap:01}だっ{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9E34	102	abs:3680
-WORLDD_TARTA_09E9E	dialogue		子守りの笛を手に入れた	WORLDD.GRP/TARTA.DAT	9E9E	22	abs:36CD
-WORLDD_TARTA_09EB8	dialogue		{speed:00}{pair}「{indent}{wrap:02}ニャー{wrap:01}ゴ」{outdent}	WORLDD.GRP/TARTA.DAT	9EB8	27	abs:37EB
-WORLDD_TARTA_09ED7	dialogue		{speed:00}{pair}「{indent}{wrap:04}ファーーー{wrap:01}ア」{outdent}{nl}気持ちよさそう{wrap:01}に、{nl}あくびをしてい{wrap:01}る。	WORLDD.GRP/TARTA.DAT	9ED7	77	abs:3815
-WORLDD_TARTA_09F28	dialogue		{speed:00}猫は首に付いているものを{nl}嫌{wrap:01}がっている{wrap:01}ぞ。{nl}オレ{wrap:01}は、それを{wrap:01}取って{wrap:01}やっ{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9F28	93	abs:3845
-WORLDD_TARTA_09F89	dialogue		虹色の薬草を手に入れた	WORLDD.GRP/TARTA.DAT	9F89	22	abs:3892
+WORLDD_SETIMA_07E3D	dialogue	Next internal process goes here. [c6][str]	{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/SETIMA.DAT	7E3D	50	abs:599D
+WORLDD_SETIMA_07E8A	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/SETIMA.DAT	7E8A	23	abs:5A1A
+WORLDD_TARTA_097D5	dialogue	Inn	{clear}{speed:00}宿　屋	WORLDD.GRP/TARTA.DAT	97D5	11	abs:1AEE
+WORLDD_TARTA_097E4	dialogue	Weapon Shop	{clear}{speed:00}武器屋	WORLDD.GRP/TARTA.DAT	97E4	11	abs:1B3B
+WORLDD_TARTA_097F3	dialogue	Royal Palace	{clear}{speed:00}王　宮	WORLDD.GRP/TARTA.DAT	97F3	11	abs:1B88
+WORLDD_TARTA_09802	dialogue	Item Shop	{clear}{speed:00}道具屋	WORLDD.GRP/TARTA.DAT	9802	11	abs:1BD5
+WORLDD_TARTA_09811	dialogue	Outside	{clear}{speed:00}外　へ	WORLDD.GRP/TARTA.DAT	9811	11	abs:1C22
+WORLDD_TARTA_09820	dialogue	Tarta's craftsmen are the best in the world! But I hear you need a royal introduction to see their finest work.	{speed:00}{pair}「{indent}{wrap:01}タータの職人は世界一{wrap:01}さ！{nl}でも最高の技を見るに{wrap:01}は、王様の紹介{nl}がいるらしい{wrap:01}ぜ」{outdent}	WORLDD.GRP/TARTA.DAT	9820	101	abs:3003
+WORLDD_TARTA_09889	dialogue	Weapon synthesis is amazing stuff. It's a secret technique even the royal family swears by!	{speed:00}{pair}「{indent}武器合成の術はすごい{wrap:01}よ。{nl}{wrap:01}なん{wrap:01}たって王家御用達の秘伝だから{wrap:01}な」{outdent}	WORLDD.GRP/TARTA.DAT	9889	85	abs:302D
+WORLDD_TARTA_098E2	dialogue	That splendid castle is the pride of Tarta.	{speed:00}{pair}「{indent}あの立派な城{wrap:01}は、{wrap:01}タータの誇り{wrap:01}さ」{outdent}	WORLDD.GRP/TARTA.DAT	98E2	52	abs:3057
+WORLDD_TARTA_0991A	dialogue	Are you using combos? They say that when certain Arts combo together, they turn into even stronger ones...	{speed:00}{pair}「{indent}連係は{wrap:01}使ってるか{wrap:01}い？実{wrap:01}は、特定の技同士が連係する{wrap:01}と、さらに強力な技に変化するとか{wrap:01}…」{outdent}	WORLDD.GRP/TARTA.DAT	991A	110	abs:3081
+WORLDD_TARTA_0998C	dialogue	Welcome to the city of Tarta.	{speed:00}{pair}「{indent}ようこそ{wrap:01}タータの街{wrap:01}へ」{outdent}	WORLDD.GRP/TARTA.DAT	998C	39	abs:317D
+WORLDD_TARTA_099B7	dialogue	"You know by now, I'm sure you do[n]I'm the one that fate has picked for you♪" Well? How's that for a voice? I am the diva of Tarta.	{speed:00}{pair}「{indent}”私が運命の人{wrap:01}だって{nl}あなたはもう気づいているはず♪”{nl}ど{wrap:01}う？この歌唱{wrap:01}力。{wrap:01}タータの歌姫{nl}とは私のこと{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	99B7	130	abs:3214
+WORLDD_TARTA_09A3D	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/TARTA.DAT	9A3D	144	abs:323E
+WORLDD_TARTA_09AD1	dialogue	I hear the shops change what they have in stock, so it might pay to drop in now and then.	{speed:00}{pair}「{indent}お店の商品{wrap:01}は、品ぞろえ変わる{nl}らしいか{wrap:01}ら、{wrap:01}ちょく{wrap:01}ちょく覗きに{nl}行くのがいいかも{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	9AD1	108	abs:326E
+WORLDD_TARTA_09B41	dialogue	With men, it's personality over looks.	{speed:00}{pair}「{indent}男{wrap:01}は、顔より性格よ{wrap:01}ね」{outdent}	WORLDD.GRP/TARTA.DAT	9B41	39	abs:32A3
+WORLDD_TARTA_09B6C	dialogue	With men, it's looks, period!!	{speed:00}{pair}「{indent}男{wrap:01}は、{wrap:01}やっぱり顔{wrap:03}よ！！」{outdent}	WORLDD.GRP/TARTA.DAT	9B6C	44	abs:32CD
+WORLDD_TARTA_09B9C	dialogue	"Every single day you're off[n]chasing after other girls♪"[n]Such marvelous expression, no? I am the diva of Tarta.	{speed:00}{pair}「{indent}”毎{wrap:01}日、他の女の子{nl}追いかけるあなた♪”{nl}すばらしい表現力で{wrap:01}しょ{wrap:01}う。{nl}私が{wrap:01}タータの歌姫{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	9B9C	116	abs:342F
+WORLDD_TARTA_09C14	dialogue	"Congratulations!! You have completed the hit song 'Love Love My Hero'."[wait]"You can listen to it in the Sound Test."	{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/TARTA.DAT	9C14	144	abs:3459
+WORLDD_TARTA_09CA8	dialogue	"Brains and water are only as good as the use you put them to." That's an old, old saying in this city.	{speed:00}{pair}「{indent}”頭と水は使いよう”これ{wrap:01}は、{nl}この街に古くからあることわざなの{wrap:01}よ」{outdent}	WORLDD.GRP/TARTA.DAT	9CA8	83	abs:3494
+WORLDD_TARTA_09CFF	dialogue	I hear treasure chests turn up in the most unexpected places. When you're traveling, it might be good to look all over.	{speed:00}{pair}「{indent}宝{wrap:01}箱って意外な所に置いて{wrap:01}あったり{nl}するらしい{wrap:01}わ。旅で{wrap:01}は、いろいろな所を{nl}調べた方がいいかも{wrap:01}ね」{outdent}	WORLDD.GRP/TARTA.DAT	9CFF	120	abs:34BE
+WORLDD_TARTA_09D7B	dialogue	"The wolf and the star / overlap in the night sky / flower of the moon." Well? A fine verse, isn't it?	{speed:00}{pair}「{indent}”オオカミと　星が重なり　月の花”{nl}ど{wrap:01}う？いい句で{wrap:01}しょ{wrap:01}う」{outdent}	WORLDD.GRP/TARTA.DAT	9D7B	78	abs:34E8
+WORLDD_TARTA_09DCD	dialogue	Grrr... Woof!	{speed:00}{pair}「{indent}{wrap:02}ウーー{wrap:02}ワン」{outdent}	WORLDD.GRP/TARTA.DAT	9DCD	29	abs:3626
+WORLDD_TARTA_09DEE	dialogue	"...Ah-CHOO!"[n]The dog sneezed.	{speed:00}{pair}「{indent}・・・{wrap:01}ヘッブ{wrap:01}シ」{outdent}{nl}犬{wrap:01}は、く{wrap:01}しゃみをし{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9DEE	66	abs:3650
+WORLDD_TARTA_09E34	dialogue	It's carrying something in its mouth like a treasure. Oh, it hid it in the shadows. I took a peek, and it was a Lullaby Flute.	{speed:00}大事そうに何か咥えてい{wrap:01}る。{nl}物蔭にそれを隠した{wrap:01}ぞ。{nl}覗いてみる{wrap:01}と、子守りの笛{wrap:01}だっ{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9E34	102	abs:3680
+WORLDD_TARTA_09E9E	dialogue	Got "Lullaby Flute"!	子守りの笛を手に入れた	WORLDD.GRP/TARTA.DAT	9E9E	22	abs:36CD
+WORLDD_TARTA_09EB8	dialogue	Meooow.	{speed:00}{pair}「{indent}{wrap:02}ニャー{wrap:01}ゴ」{outdent}	WORLDD.GRP/TARTA.DAT	9EB8	27	abs:37EB
+WORLDD_TARTA_09ED7	dialogue	"Yaaawn..."[n]It's having a nice big yawn.	{speed:00}{pair}「{indent}{wrap:04}ファーーー{wrap:01}ア」{outdent}{nl}気持ちよさそう{wrap:01}に、{nl}あくびをしてい{wrap:01}る。	WORLDD.GRP/TARTA.DAT	9ED7	77	abs:3815
+WORLDD_TARTA_09F28	dialogue	The cat doesn't like the thing around its neck. I took it off for the poor thing.	{speed:00}猫は首に付いているものを{nl}嫌{wrap:01}がっている{wrap:01}ぞ。{nl}オレ{wrap:01}は、それを{wrap:01}取って{wrap:01}やっ{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9F28	93	abs:3845
+WORLDD_TARTA_09F89	dialogue	Got "Rainbow Herbs"!	虹色の薬草を手に入れた	WORLDD.GRP/TARTA.DAT	9F89	22	abs:3892
 WORLDD_TARTA_0A053	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/TARTA.DAT	A053	19	abs:6539
 WORLDD_TARTA_0A06A	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/TARTA.DAT	A06A	19	abs:6639
-WORLDD_TARTA_0A081	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/TARTA.DAT	A081	50	abs:782D
-WORLDD_TARTA_0A0CE	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/TARTA.DAT	A0CE	23	abs:78AA
+WORLDD_TARTA_0A081	dialogue	Next internal process goes here. [c6][str]	{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/TARTA.DAT	A081	50	abs:782D
+WORLDD_TARTA_0A0CE	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/TARTA.DAT	A0CE	23	abs:78AA

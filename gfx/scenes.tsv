@@ -1,0 +1,32 @@
+image	jp	en	rects	font	size	fill	line	align	note
+PACK.GRP/MF052.PCK/MF052.div	立入禁止|立入禁止	KEEP OUT|KEEP OUT	51,108,37,27;239,107,40,32						two lawn signs
+RUDGRAPH.GRP/NE077_00.DIV	大吉	Great Luck	all						fortune slip
+RUDGRAPH.GRP/NE077_01.DIV	中吉	Good Luck	all						fortune slip
+RUDGRAPH.GRP/NE077_02.DIV	小吉	Fair Luck	all						fortune slip
+RUDGRAPH.GRP/NE077_03.DIV	凶	Bad Luck	all						fortune slip
+RUDGRAPH.GRP/NE077_04.DIV	大凶	Terrible Luck	all						fortune slip
+RUGRAPH.GRP/LL07.DIV	～イフレー村・ターレス村長は語る～	~ Chief Thales of Ifuree Village Speaks ~	all						drawn like LL11, LL12
+RUGRAPH.GRP/LL_45_00.DIV	モテモテだもんね～ッ	Girls just love me~!	all						-
+RUGRAPH.GRP/LO007_2.DIV	村長の家	Chief's|House	all						door sign
+RUGRAPH.GRP/LO007_3.DIV	村長のお家	Chief's|Home	all						door sign
+RUGRAPH.GRP/LO047.DIV	しばらくお待ちください。	Please wait|a moment.	all						-
+RUGRAPH.GRP/LO048.DIV	しばらくおまちください	Please wait|a moment	all						-
+RUGRAPH.GRP/N15_01_0.DIV	ねむい	Sleepy	all						white handwriting over the portrait
+RUGRAPH.GRP/NE007.DIV	ぎゃあっ！	GYAAAH!	all						shout
+RUGRAPH.GRP/NE008.DIV	ココ。	Here.	all						arrow label
+RUGRAPH.GRP/NE014.DIV	-	Diet Food	all						keep: title already in English; the small print under it is tiny unreadable texture
+RUGRAPH.GRP/NE031.DIV	おいでませブレーマ山	Welcome to|Mt. Blama	all						arch banner
+RUGRAPH.GRP/NE048.DIV	-	-	all						keep: magazine cover, title already Latin letters; the cover lines are tiny unreadable texture
+RUGRAPH.GRP/NE078_0.DIV	肉	TRUE	all						calligraphy 肉体美 (beautiful physique), piece 1 of 3
+RUGRAPH.GRP/NE078_1.DIV	体	BODY	all						calligraphy, piece 2 of 3
+RUGRAPH.GRP/NE078_2.DIV	美	BEAUTY	all						calligraphy, piece 3 of 3
+RUGRAPH.GRP/NE078_3.DIV	たあれす	Thales	all						the chief's signature seal
+RUGRAPH.GRP/NE086_00.DIV	人々の生活の中に	In people's everyday lives,	all						opening narration 1 of 9
+RUGRAPH.GRP/NE086_01.DIV	魔法と剣が	magic and swords	all						opening narration 2 of 9
+RUGRAPH.GRP/NE086_02.DIV	息づく世界の物語……。	live on: a tale of such a world......	all						opening narration 3 of 9
+RUGRAPH.GRP/NE086_03.DIV	たくさんの王国が大きな争いも無く	Here many kingdoms, free of great strife,	all						opening narration 4 of 9
+RUGRAPH.GRP/NE086_04.DIV	共存するこの世界で、	existed side by side, and	all						opening narration 5 of 9
+RUGRAPH.GRP/NE086_05.DIV	人々はそれぞれ街や村に分かれ、	people, spread among towns and villages,	all						opening narration 6 of 9
+RUGRAPH.GRP/NE086_06.DIV	それぞれの暮らしをいとなんでいました。	each went about their own way of life.	all						opening narration 7 of 9
+RUGRAPH.GRP/NE086_07.DIV	この物語は国中に点在している、	Our story begins in one of the small	all						opening narration 8 of 9
+RUGRAPH.GRP/NE086_08.DIV	そんな小さな村のひとつから始まります。	villages scattered all across the land.	all						opening narration 9 of 9

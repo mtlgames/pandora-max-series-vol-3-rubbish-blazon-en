@@ -88,10 +88,10 @@ class Picture:
         d = self.data
         self.w, self.h, count = unpack_from("<HHH", d)
         kind = d[7]
-        if kind > 1:
+        if d[15] == 1:
             raise ValueError("MDEC .DIV")
-        self.bpp = (4, 8)[kind]
-        self.palette = halves(d, u32(d, 8), 1 << self.bpp)
+        self.bpp = (4, 8, 16)[kind]
+        self.palette = halves(d, u32(d, 8), 1 << self.bpp) if self.bpp < 16 else []
         packed = d[15] == 2
         self.parts, self.pixels = [], [0]*(self.w*self.h)
         for i in range(count):

@@ -73,4 +73,4 @@ def test_field_overflow():
     limits = windows.limits()['time-card']
     windows.check_literal('time-card', limits, r'XWXYZ123\nabcdefgh')
     with pytest.raises(ValueError):
-        windows.check_literal('time-card', limits, 'XXXXXXXXX')
+        windows.check_literal('time-card', limits, 'X' * 18)

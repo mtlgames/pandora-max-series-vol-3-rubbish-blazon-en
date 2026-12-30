@@ -1,0 +1,38 @@
+image	jp	en	rects	font	size	fill	line	align	note
+LBST.BIN/TITLESET.SFL#1	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						title logo; katakana relettered in its own chrome style
+LBSM.BIN/WALLP.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						teal logo wallpaper
+LBSM.BIN/BANAR.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						small logo banner
+LBSM.BIN/TW.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						logo thumbnail; lower row is the same logo split in swapped halves
+LBST.BIN/TITLESET.SFL#4	はじめから|つづきから|データロード|おまけ|オプション	New Game|Continue|Load Game|Extras|Options	all						title menu planks
+LBSM.BIN/STA.SFL#1	メニュー|アイテム|魔法|装備|ステータス|オプション|スキル|技|謎|辞典|？	Menu|Items|Magic|Equipment|Status|Options|Skills|Arts|Mystery|Dictionary|?	all						main menu strip
+LBSM.BIN/STA3.FUS#1	メニュー|アイテム|魔法|装備|ステータス|オプション|スキル|技|謎|？	Menu|Items|Magic|Equipment|Status|Options|Skills|Arts|Mystery|?	all						main menu strip without Dictionary
+SYSG.GRP/AP50.DIV	メニュー	Menu	all						-
+SYSG.GRP/AP51.DIV	ステータス	Status	all						-
+SYSG.GRP/AP52.DIV	スキル	Skills	all						-
+SYSG.GRP/AP53.DIV	技	Arts	all						-
+SYSG.GRP/AP54.DIV	魔法	Magic	all						-
+SYSG.GRP/AP55.DIV	アイテム	Items	all						-
+SYSG.GRP/AP56.DIV	装備	Equipment	all						-
+SYSG.GRP/AP67.DIV	辞典目次	Contents	all						dictionary contents page heading; plate holds one short word
+SYSG.GRP/AP68.DIV	モンスター辞典	Bestiary	all						monster dictionary
+SYSG.GRP/AP69.DIV	女の子リスト	Girl List	all						-
+SYSG.GRP/AP70.DIV	オプション	Options	all						-
+LBSM.BIN/OPTION.SFL#1	サウンド|振動設定|音量|メッセージ速度|ウィンドウ|決定	Sound|Vibration|Volume|Message Speed|Window|OK	all						options labels
+LBSM.BIN/OPTION.SFL#5	通常|半透明	Normal|Clear	all						window style
+LBSM.BIN/OPTION.SFL#8	選択肢色変更|ON|OFF	Choice Color|ON|OFF	all						only the heading redrawn
+LBSM.BIN/STA.SFL#6	運勢	Luck	all						label beside the luck value
+LBSM.BIN/STA.SFL#7	大吉	Great	all						luck value; the Luck label supplies the noun
+LBSM.BIN/STA.SFL#8	中吉	Good	all						luck value
+LBSM.BIN/STA.SFL#9	小吉	Fair	all						luck value
+LBSM.BIN/STA.SFL#10	凶	Bad	all						luck value
+LBSM.BIN/STA.SFL#11	大凶	Terrible	all						luck value
+LBSM.BIN/STA.SFL#12	△ボタンで装備品の詳細	△ Equipment details	all						triangle icon kept
+SYSG.GRP/SBHELP.DIV	セーブポイント通過	Passed a Save Point	all						-
+SYSG.GRP/COMPLETE.DIV	カンペキ	PERFECT	all						red stamp, frame kept
+SYSG.GRP/AP91.DIV	スロット1をチェック中です|メモリーカードを抜き差ししないで下さい	Checking slot 1|Do not remove the Memory Card	all						English banners kept
+SYSG.GRP/AP91_00.DIV	ロードが終了しました	Loading is complete.	all						English banners kept
+SYSG.GRP/AP91_02.DIV	ロードできませんでした	The data could not be loaded.	all						English banners kept
+SYSG.GRP/NOWLOAD.TIM	現在読み込み中	Please wait	all						first line already reads Now Loading...
+SYSD.GRP/SHOP.PCK/Window04.DIV	いくつ買いますか？|所持数|合計|所持金	How many to buy?|Owned|Total|Money	all						-
+SYSD.GRP/SHOP.PCK/Window05.DIV	これでいいですか？|はい|いいえ	Is this all right?|Yes|No	all						-
+SYSD.GRP/SHOP.PCK/Window07.DIV	いくつ売りますか？|所持数|合計|所持金	How many to sell?|Owned|Total|Money	all						-

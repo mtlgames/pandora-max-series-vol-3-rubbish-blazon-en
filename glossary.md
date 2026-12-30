@@ -77,7 +77,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | カタルーシ | Catalusi | | | |
 | ミントちゃん人形 | Mint-chan Doll | | item; the doll talks | |
 | ミントちゃん | Mint-chan | | no he/she | |
-| ごちゃちる | Gocha Chiru | | bonus comic's title | Gochachiru |
+| ごちゃちる | Gocha Chill | | bonus comic's title, as in Vol. 1's art and the heroine's name | Gocha Chiru, Gochachiru |
 | チル | Chill | | f, its heroine | Chiru |
 | ブッチ | Butch | | m, boar piglet | |
 | ケロッパ | Keroppa | | no he/she | |
@@ -88,7 +88,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | のーくさん | Noku-san | | bear | Nork |
 | ごちゃ村 | Gocha Village | | | |
 | みどり / ミドリ | Midori | | doll, all-caps voice | |
-| 可奈 / かな | Kana | | f, child, Vol. 2 | |
+| 可奈 | Kana | | f, child, Vol. 2 | |
 | 珠梨やすゆき | Yasuyuki Syuri | | designer; no he/she; spelled as in Vol. 1 | Shuri |
 | 珠梨さん | Syuri-san | | | Shuri |
 | 和田慶子 | Keiko Wada | | f, scenario | |
@@ -149,6 +149,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 三種の神器 | Three Sacred Treasures | | | |
 | 守護神 | guardian deity / guardian deities | | | |
 | 収穫祭 | Harvest Festival | | | |
+| 祈りの儀式 | prayer ceremony | | | |
+| 武器屋 | Weapon Shop / weapon shop / weapon dealer | | map label | |
+| 道具屋 | Item Shop / item shop | | map label | |
+| 君の瞳に乾杯 | Here's Looking at You | | Phorkyas's poem | |
+| 言語道断 | Beyond Words | | Phorkyas's poem | |
+| イリーシャに捧げる詩集 | Poems Dedicated to Irisha | | | |
 | 聖水壷 / 聖水の壷 | Holy Water Urn | | | Jar |
 | 聖水 | holy water | | | |
 | 龍眼草 | dragon-eye grass | | | |
@@ -156,8 +162,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 青い石のペンダント / 青い石の首飾り / 青い首飾り | Blue Pendant / blue stone pendant | | Irisha's | necklace |
 | ウィングドラゴン | Wing Dragon | | | |
 | 死者の呼ぶ館 | Shisha no Yobu Yakata | | Vol. 2 | |
-| 闇の蛹 | Pupa of Darkness | | teaser title | |
-| リストラの朝 | Restructured Morning | | teaser title | |
+| 闇の蛹 | Chrysalis of Darkness | | teaser title, as in Vol. 1's art | |
+| リストラの朝 | Layoff Morning | | teaser title, as in Vol. 1's art | |
 | ラビッシュブレイズン / ラビッシュ | Rubbish Blazon / Rubbish | | | |
 | 好き好き勇者様 / 好き好き勇者さま | Love Love My Hero | | opening song and skill | |
 | アリフレタコトバ | Ordinary Words | | ending song | |
@@ -500,3 +506,13 @@ Generic words: binding in the item, skill, enemy and party tables; elsewhere tra
 - つかの間の大団円 = A Brief Happy Ending; セーブタイトル００ = Save Title 00; ワールドマップ = World Map; 宿屋で一息 = A Breather at the Inn
 
 ## Decisions from earlier batches
+Not checked by the tools; follow them when the same words come up again.
+- よそ者 = outsider; 謁見の間 = audience chamber; 王宮 = Royal Palace; タータの歌姫 = the diva of Tarta; 宮廷魔道士の長 = head of the court mages
+- 勇者への旅 = the hero's journey; 勇者見習い = apprentice hero; 弟子 = pupil; 暗示 = hypnosis; 術者 = caster; 秘薬 = secret potion; お守り = Lucky Charm
+- イフレー商店会 = Ifuree Merchants' Association; よろずや = general store; 迷いの森 = forest of no return; カーベクス山 = Mount Carbex
+- 悪の帝王 = Emperor of Evil; 美女軍団 = Troupe of Beauties; 謎の動物 = Mystery Animal; フォルテッシモ / フラット = Fortissimo / Flat (drag aliases)
+- あの子 (the mother dragon, said by [Prill]) = that girl, everywhere: [Alfred] remarks on the echo; ホンモノ (the Vol. 1 hero) = the real thing
+- After the cure Luca says Sir [Alfred] / Sir Phorkyas; Terrius's アニキ = my brother (narration), Bro (to his face)
+- 緑水のすみか = the home of green water; 兄弟を…放て。さすれば与えられん = Release the brothers into the home of green water, and it shall be given
+- Cries: ぴぎゃあ = Pigyaa; キュ～ = Kyuu; ギャオース = GYAOOOS; ミュー = Mew
+- Extras: １５パズル = 15 Puzzle; 円盤生成 = disc creation; 辞典 = encyclopedia; サウンドテスト = Sound Test

@@ -1,454 +1,454 @@
 id	box	en	jp	source	offset	size	refs
 EXE_13310	catalog	Knife	ナイフ	SLPS_026.37	13310	6	rel:12FEC
-EXE_1331A	catalog		短剣{wrap:01}ランク１：片刃の小振りな短{wrap:01}剣。{nl}技：ア{wrap:01}タック{nl}	SLPS_026.37	1331A	59	rel:12FF0
+EXE_1331A	catalog	Dagger Rank 1: A small, single-edged dagger.[n]Arts: Attack	短剣{wrap:01}ランク１：片刃の小振りな短{wrap:01}剣。{nl}技：ア{wrap:01}タック{nl}	SLPS_026.37	1331A	59	rel:12FF0
 EXE_13359	catalog	Dagger	ダ{wrap:01}ガー	SLPS_026.37	13359	9	rel:12FF4
-EXE_13366	catalog		短剣{wrap:01}ランク２：戦闘用の両刃の短{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13366	81	rel:12FF8
+EXE_13366	catalog	Dagger Rank 2: A double-edged dagger made for combat.[n]Arts: Attack, Edge Stab	短剣{wrap:01}ランク２：戦闘用の両刃の短{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13366	81	rel:12FF8
 EXE_133BB	catalog	Kitchen Knife	包丁	SLPS_026.37	133BB	4	rel:12FFC
-EXE_133C3	catalog		短剣{wrap:01}ランク１７：料理用の刃{wrap:01}物。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}海竜	SLPS_026.37	133C3	81	rel:13000
+EXE_133C3	catalog	Dagger Rank 17: A blade meant for cooking.[n]Arts: Attack, Second Star, Sea Dragon	短剣{wrap:01}ランク１７：料理用の刃{wrap:01}物。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}海竜	SLPS_026.37	133C3	81	rel:13000
 EXE_13418	catalog	Short Sword	{wrap:02}ショート{wrap:01}ソード	SLPS_026.37	13418	20	rel:13004
-EXE_13430	catalog		剣{wrap:01}ランク２：幅広く先細りの刀{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}	SLPS_026.37	13430	84	rel:13008
+EXE_13430	catalog	Sword Rank 2: A broad sword that tapers to a point.[n]Arts: Attack, Heat Slash	剣{wrap:01}ランク２：幅広く先細りの刀{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}	SLPS_026.37	13430	84	rel:13008
 EXE_13488	catalog	Long Sword	{wrap:01}ロング{wrap:01}ソード	SLPS_026.37	13488	18	rel:1300C
-EXE_1349E	catalog		剣{wrap:01}ランク３：突き・斬り両用の長{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	1349E	95	rel:13010
+EXE_1349E	catalog	Sword Rank 3: A long sword for both thrusting and slashing.[n]Arts: Attack, Air Strike, Buster Down	剣{wrap:01}ランク３：突き・斬り両用の長{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	1349E	95	rel:13010
 EXE_13501	catalog	Broadsword	ブ{wrap:01}ロード{wrap:01}ソード	SLPS_026.37	13501	20	rel:13014
-EXE_13519	catalog		剣{wrap:01}ランク４：刀身の幅が広い長{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}	SLPS_026.37	13519	73	rel:13018
+EXE_13519	catalog	Sword Rank 4: A long sword with a wide blade.[n]Arts: Attack, Air Strike	剣{wrap:01}ランク４：刀身の幅が広い長{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}	SLPS_026.37	13519	73	rel:13018
 EXE_13566	catalog	Buster Sword	バス{wrap:01}ター{wrap:01}ソード	SLPS_026.37	13566	20	rel:1301C
-EXE_1357E	catalog		剣{wrap:01}ランク６：両手持ちの重い長{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	1357E	93	rel:13020
+EXE_1357E	catalog	Sword Rank 6: A heavy, two-handed long sword.[n]Arts: Attack, Air Strike, Buster Down	剣{wrap:01}ランク６：両手持ちの重い長{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	1357E	93	rel:13020
 EXE_135DF	catalog	Two-Hand Sword	{wrap:01}トゥ{wrap:01}ハンド{wrap:01}ソード	SLPS_026.37	135DF	25	rel:13024
-EXE_135FC	catalog		剣{wrap:01}ランク７：両手持ちの大きな刀{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	135FC	95	rel:13028
+EXE_135FC	catalog	Sword Rank 7: A large, two-handed sword.[n]Arts: Attack, Air Strike, Second Star	剣{wrap:01}ランク７：両手持ちの大きな刀{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	135FC	95	rel:13028
 EXE_1365F	catalog	Claymore	クレイモ{wrap:01}アー	SLPS_026.37	1365F	15	rel:1302C
-EXE_13672	catalog		剣{wrap:01}ランク８：重量級の両手持ち{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	13672	98	rel:13030
+EXE_13672	catalog	Sword Rank 8: A heavy two-handed sword.[n]Arts: Attack, Air Strike, Heat Slash	剣{wrap:01}ランク８：重量級の両手持ち{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	13672	98	rel:13030
 EXE_136D8	catalog	Rapier	レイピア	SLPS_026.37	136D8	8	rel:13034
-EXE_136E4	catalog		短剣{wrap:01}ランク４：突きに向く細身の{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}	SLPS_026.37	136E4	75	rel:13038
+EXE_136E4	catalog	Dagger Rank 4: A slender blade suited to thrusting.[n]Arts: Attack, Air Strike	短剣{wrap:01}ランク４：突きに向く細身の{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}	SLPS_026.37	136E4	75	rel:13038
 EXE_13733	catalog	Tuck	{wrap:01}タック	SLPS_026.37	13733	9	rel:1303C
-EXE_13740	catalog		剣{wrap:01}ランク１０：鎧を突き通す{wrap:01}剣。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}セ{wrap:01}カンドス{wrap:01}ター・デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	13740	119	rel:13040
+EXE_13740	catalog	Sword Rank 10: Pierces through armor.[n]Arts: Attack, Triple Stab, Second Star, Death Flicker	剣{wrap:01}ランク１０：鎧を突き通す{wrap:01}剣。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}セ{wrap:01}カンドス{wrap:01}ター・デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	13740	119	rel:13040
 EXE_137BB	catalog	Scimitar	シミ{wrap:01}ター	SLPS_026.37	137BB	11	rel:13044
-EXE_137CA	catalog		曲刀{wrap:01}ランク３：大きく湾曲した{wrap:01}剣。{nl}技：ア{wrap:01}タック・時化の出港{nl}{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	137CA	89	rel:13048
+EXE_137CA	catalog	Curved Sword Rank 3: Dramatically curved.[n]Arts: Attack, Stormy Departure, Edge Stab	曲刀{wrap:01}ランク３：大きく湾曲した{wrap:01}剣。{nl}技：ア{wrap:01}タック・時化の出港{nl}{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	137CA	89	rel:13048
 EXE_13827	catalog	Small Sword	ス{wrap:01}モール{wrap:01}ソード	SLPS_026.37	13827	20	rel:1304C
-EXE_1383F	catalog		剣{wrap:01}ランク１：細く{wrap:01}尖った軽量の{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}ガードブレイク{nl}	SLPS_026.37	1383F	79	rel:13050
+EXE_1383F	catalog	Sword Rank 1: A light sword, slim and pointed.[n]Arts: Attack, Guard Break	剣{wrap:01}ランク１：細く{wrap:01}尖った軽量の{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}ガードブレイク{nl}	SLPS_026.37	1383F	79	rel:13050
 EXE_13892	catalog	Gladius	グラ{wrap:01}ディウス	SLPS_026.37	13892	15	rel:13054
-EXE_138A5	catalog		短剣{wrap:01}ランク６：使いやすい両刃短{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	138A5	81	rel:13058
+EXE_138A5	catalog	Dagger Rank 6: An easy-to-use, double-edged dagger.[n]Arts: Attack, Edge Stab	短剣{wrap:01}ランク６：使いやすい両刃短{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	138A5	81	rel:13058
 EXE_138FA	catalog	Saber	{wrap:01}サーベル	SLPS_026.37	138FA	11	rel:1305C
-EXE_13909	catalog		短剣{wrap:01}ランク７：あらゆる攻撃に最{wrap:01}適。{nl}技：ア{wrap:01}タック・エアストライク{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	13909	100	rel:13060
+EXE_13909	catalog	Dagger Rank 7: Ideal for every kind of attack.[n]Arts: Attack, Air Strike, Heat Slash	短剣{wrap:01}ランク７：あらゆる攻撃に最{wrap:01}適。{nl}技：ア{wrap:01}タック・エアストライク{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	13909	100	rel:13060
 EXE_13971	catalog	Sickle	鎌	SLPS_026.37	13971	2	rel:13064
-EXE_13977	catalog		鎌／斧{wrap:01}ランク１：刃が湾曲した農{wrap:01}具。{nl}技：ア{wrap:01}タック・時化の出港{nl}{wrap:01}ガードブレイク	SLPS_026.37	13977	88	rel:13068
+EXE_13977	catalog	Scythe/Axe Rank 1: A curved farming tool.[n]Arts: Attack, Stormy Departure, Guard Break	鎌／斧{wrap:01}ランク１：刃が湾曲した農{wrap:01}具。{nl}技：ア{wrap:01}タック・時化の出港{nl}{wrap:01}ガードブレイク	SLPS_026.37	13977	88	rel:13068
 EXE_139D3	catalog	Great Scythe	大鎌	SLPS_026.37	139D3	4	rel:1306C
-EXE_139DB	catalog		鎌／斧{wrap:01}ランク５：両手持ちの大きな{wrap:01}鎌。{nl}技：エアストライク・時化の出港{nl}	SLPS_026.37	139DB	76	rel:13070
+EXE_139DB	catalog	Scythe/Axe Rank 5: A large, two-handed scythe.[n]Arts: Air Strike, Stormy Departure	鎌／斧{wrap:01}ランク５：両手持ちの大きな{wrap:01}鎌。{nl}技：エアストライク・時化の出港{nl}	SLPS_026.37	139DB	76	rel:13070
 EXE_13A2B	catalog	Wraith Scythe	死霊の鎌	SLPS_026.37	13A2B	8	rel:13074
-EXE_13A37	catalog		鎌／斧{wrap:01}ランク１５：命を吸う両手{wrap:01}鎌。{nl}技：幽霊船・セ{wrap:01}カンドス{wrap:01}ター{nl}カ{wrap:01}ウン{wrap:01}ター・ガス	SLPS_026.37	13A37	98	rel:13078
+EXE_13A37	catalog	Scythe/Axe Rank 15: Two-hand life-eater.[n]Arts: Ghost Ship, Second Star, Counter, Gas	鎌／斧{wrap:01}ランク１５：命を吸う両手{wrap:01}鎌。{nl}技：幽霊船・セ{wrap:01}カンドス{wrap:01}ター{nl}カ{wrap:01}ウン{wrap:01}ター・ガス	SLPS_026.37	13A37	98	rel:13078
 EXE_13A9D	catalog	Shamshir	{wrap:01}シャム{wrap:01}シール	SLPS_026.37	13A9D	18	rel:1307C
-EXE_13AB3	catalog		曲刀{wrap:01}ランク４：斬り合いに最適の{wrap:01}剣。{nl}技：ア{wrap:01}タック・時化の出港{nl}海峡横断	SLPS_026.37	13AB3	79	rel:13080
+EXE_13AB3	catalog	Curved Sword Rank 4: Ideal for duels.[n]Arts: Attack, Stormy Departure, Strait Crossing	曲刀{wrap:01}ランク４：斬り合いに最適の{wrap:01}剣。{nl}技：ア{wrap:01}タック・時化の出港{nl}海峡横断	SLPS_026.37	13AB3	79	rel:13080
 EXE_13B06	catalog	Jambiya	{wrap:02}ジャン{wrap:01}ビーヤ	SLPS_026.37	13B06	18	rel:13084
-EXE_13B1C	catalog		曲刀{wrap:01}ランク１：湾曲した両刃の{wrap:01}剣。{nl}技：ア{wrap:01}タック・バス{wrap:01}ターダ{wrap:01}ウン{nl}	SLPS_026.37	13B1C	79	rel:13088
+EXE_13B1C	catalog	Curved Sword Rank 1: A curved, double-edged sword.[n]Arts: Attack, Buster Down	曲刀{wrap:01}ランク１：湾曲した両刃の{wrap:01}剣。{nl}技：ア{wrap:01}タック・バス{wrap:01}ターダ{wrap:01}ウン{nl}	SLPS_026.37	13B1C	79	rel:13088
 EXE_13B6F	catalog	Kris	クリス	SLPS_026.37	13B6F	6	rel:1308C
-EXE_13B79	catalog		短剣{wrap:01}ランク８：鋭い両刃を持つ短{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	13B79	95	rel:13090
+EXE_13B79	catalog	Dagger Rank 8: A dagger with two keen edges.[n]Arts: Attack, Air Strike, Buster Down	短剣{wrap:01}ランク８：鋭い両刃を持つ短{wrap:01}剣。{nl}技：ア{wrap:01}タック・エアストライク{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	13B79	95	rel:13090
 EXE_13BDC	catalog	Kukri	ククリ	SLPS_026.37	13BDC	6	rel:13094
-EXE_13BE6	catalog		短剣{wrap:01}ランク９：広い刃先で大打{wrap:01}撃。{nl}技：ア{wrap:01}タック・エアストライク{nl}セ{wrap:01}カンドス{wrap:01}ター・幽霊船	SLPS_026.37	13BE6	101	rel:13098
+EXE_13BE6	catalog	Dagger Rank 9: Its broad tip hits hard.[n]Arts: Attack, Air Strike, Second Star, Ghost Ship	短剣{wrap:01}ランク９：広い刃先で大打{wrap:01}撃。{nl}技：ア{wrap:01}タック・エアストライク{nl}セ{wrap:01}カンドス{wrap:01}ター・幽霊船	SLPS_026.37	13BE6	101	rel:13098
 EXE_13C4F	catalog	Glaive	グレイヴ	SLPS_026.37	13C4F	8	rel:1309C
-EXE_13C5B	catalog		曲刀{wrap:01}ランク６：両手持ちの三日月{wrap:01}刀。{nl}技：ア{wrap:01}タック・時化の出港{nl}海峡横断	SLPS_026.37	13C5B	79	rel:130A0
+EXE_13C5B	catalog	Curved Sword Rank 6: Two-handed scimitar.[n]Arts: Attack, Stormy Departure, Strait Crossing	曲刀{wrap:01}ランク６：両手持ちの三日月{wrap:01}刀。{nl}技：ア{wrap:01}タック・時化の出港{nl}海峡横断	SLPS_026.37	13C5B	79	rel:130A0
 EXE_13CAE	catalog	Mop	{wrap:01}モップ	SLPS_026.37	13CAE	9	rel:130A4
-EXE_13CBB	catalog		槍{wrap:01}ランク６：両手持ちの長柄雑{wrap:01}巾。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ルー{wrap:01}レット・ナイトビ{wrap:02}ジョン	SLPS_026.37	13CBB	114	rel:130A8
+EXE_13CBB	catalog	Spear Rank 6: Two-handed rag on a stick.[n]Arts: Attack, Triple Stab, Roulette, Night Vision	槍{wrap:01}ランク６：両手持ちの長柄雑{wrap:01}巾。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ルー{wrap:01}レット・ナイトビ{wrap:02}ジョン	SLPS_026.37	13CBB	114	rel:130A8
 EXE_13D31	catalog	Spear	槍	SLPS_026.37	13D31	2	rel:130AC
-EXE_13D37	catalog		槍{wrap:01}ランク１：両手持ちの長柄武{wrap:01}器。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13D37	79	rel:130B0
+EXE_13D37	catalog	Spear Rank 1: A two-handed weapon with a long shaft.[n]Arts: Attack, Edge Stab	槍{wrap:01}ランク１：両手持ちの長柄武{wrap:01}器。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13D37	79	rel:130B0
 EXE_13D8A	catalog	Trident	トライ{wrap:01}デント	SLPS_026.37	13D8A	15	rel:130B4
-EXE_13D9D	catalog		槍{wrap:01}ランク２：３本の刃がついた{wrap:01}槍。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13D9D	79	rel:130B8
+EXE_13D9D	catalog	Spear Rank 2: A spear with three blades.[n]Arts: Attack, Edge Stab	槍{wrap:01}ランク２：３本の刃がついた{wrap:01}槍。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13D9D	79	rel:130B8
 EXE_13DF0	catalog	Fork	{wrap:02}フォーク	SLPS_026.37	13DF0	11	rel:130BC
-EXE_13DFF	catalog		槍{wrap:01}ランク５：両手用のふたまた{wrap:01}槍。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	13DFF	99	rel:130C0
+EXE_13DFF	catalog	Spear Rank 5: A two-handed, two-pronged spear.[n]Arts: Attack, Edge Stab, Triple Stab	槍{wrap:01}ランク５：両手用のふたまた{wrap:01}槍。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	13DFF	99	rel:130C0
 EXE_13E66	catalog	Pike	パイク	SLPS_026.37	13E66	6	rel:130C4
-EXE_13E70	catalog		槍{wrap:01}ランク４：両手持ちの強力{wrap:01}槍。{nl}技：ア{wrap:01}タック・{wrap:01}ガードブレイク{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	13E70	94	rel:130C8
+EXE_13E70	catalog	Spear Rank 4: A powerful two-handed spear.[n]Arts: Attack, Guard Break, Triple Stab	槍{wrap:01}ランク４：両手持ちの強力{wrap:01}槍。{nl}技：ア{wrap:01}タック・{wrap:01}ガードブレイク{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	13E70	94	rel:130C8
 EXE_13ED2	catalog	Club	クラブ	SLPS_026.37	13ED2	6	rel:130CC
-EXE_13EDC	catalog		棍棒{wrap:01}ランク１：威力の小さい棍{wrap:01}棒。{nl}技：ア{wrap:01}タック・時化の出港{nl}	SLPS_026.37	13EDC	69	rel:130D0
+EXE_13EDC	catalog	Club Rank 1: A club that doesn't pack much of a punch.[n]Arts: Attack, Stormy Departure	棍棒{wrap:01}ランク１：威力の小さい棍{wrap:01}棒。{nl}技：ア{wrap:01}タック・時化の出港{nl}	SLPS_026.37	13EDC	69	rel:130D0
 EXE_13F25	catalog	Mace	メイス	SLPS_026.37	13F25	6	rel:130D4
-EXE_13F2F	catalog		棍棒{wrap:01}ランク２：鉄製の棍{wrap:01}棒。{nl}技：ア{wrap:01}タック・時化の出港{nl}夢の島	SLPS_026.37	13F2F	69	rel:130D8
+EXE_13F2F	catalog	Club Rank 2: A club made of iron.[n]Arts: Attack, Stormy Departure, Isle of Dreams	棍棒{wrap:01}ランク２：鉄製の棍{wrap:01}棒。{nl}技：ア{wrap:01}タック・時化の出港{nl}夢の島	SLPS_026.37	13F2F	69	rel:130D8
 EXE_13F78	catalog	War Mace	{wrap:02}ウォーメイス	SLPS_026.37	13F78	15	rel:130DC
-EXE_13F8B	catalog		棍棒{wrap:01}ランク５：トゲつきのメイ{wrap:01}ス。{nl}技：ア{wrap:01}タック・時化の出港{nl}エアストライク	SLPS_026.37	13F8B	83	rel:130E0
+EXE_13F8B	catalog	Club Rank 5: A mace with spikes.[n]Arts: Attack, Stormy Departure, Air Strike	棍棒{wrap:01}ランク５：トゲつきのメイ{wrap:01}ス。{nl}技：ア{wrap:01}タック・時化の出港{nl}エアストライク	SLPS_026.37	13F8B	83	rel:130E0
 EXE_13FE2	catalog	Flail	フレイル	SLPS_026.37	13FE2	8	rel:130E4
-EXE_13FEE	catalog		棍棒{wrap:01}ランク３：先端の鉄球で打{wrap:01}撃。{nl}技：ア{wrap:01}タック・時化の出港{nl}	SLPS_026.37	13FEE	69	rel:130E8
+EXE_13FEE	catalog	Club Rank 3: Strikes with the iron ball at its tip.[n]Arts: Attack, Stormy Departure	棍棒{wrap:01}ランク３：先端の鉄球で打{wrap:01}撃。{nl}技：ア{wrap:01}タック・時化の出港{nl}	SLPS_026.37	13FEE	69	rel:130E8
 EXE_14037	catalog	Morning Star	{wrap:01}モー{wrap:01}ニングス{wrap:01}ター	SLPS_026.37	14037	25	rel:130EC
-EXE_14054	catalog		棍棒{wrap:01}ランク７：先端の鉄球で大打{wrap:01}撃。{nl}技：ア{wrap:01}タック・エアストライク{nl}海峡横断・バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	14054	105	rel:130F0
+EXE_14054	catalog	Club Rank 7: Its iron ball hits very hard.[n]Arts: Attack, Air Strike, Strait Crossing, Buster Down	棍棒{wrap:01}ランク７：先端の鉄球で大打{wrap:01}撃。{nl}技：ア{wrap:01}タック・エアストライク{nl}海峡横断・バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	14054	105	rel:130F0
 EXE_140C1	catalog	Hammer	{wrap:01}ハン{wrap:01}マー	SLPS_026.37	140C1	14	rel:130F4
-EXE_140D3	catalog		棍棒{wrap:01}ランク４：戦闘用の金{wrap:01}鎚。{nl}技：ア{wrap:01}タック・時化の出港{nl}幽霊船・怒号	SLPS_026.37	140D3	77	rel:130F8
+EXE_140D3	catalog	Club Rank 4: A hammer made for combat.[n]Arts: Attack, Stormy Departure, Ghost Ship, War Cry	棍棒{wrap:01}ランク４：戦闘用の金{wrap:01}鎚。{nl}技：ア{wrap:01}タック・時化の出港{nl}幽霊船・怒号	SLPS_026.37	140D3	77	rel:130F8
 EXE_14124	catalog	War Hammer	{wrap:02}ウォー{wrap:01}ハン{wrap:01}マー	SLPS_026.37	14124	23	rel:130FC
-EXE_1413F	catalog		棍棒{wrap:01}ランク１２：両手持ちの金{wrap:01}鎚。{nl}技：{wrap:01}ガード・時化の出港{nl}幽霊船・夢の島	SLPS_026.37	1413F	81	rel:13100
+EXE_1413F	catalog	Club Rank 12: A two-handed hammer.[n]Arts: Guard, Stormy Departure, Ghost Ship, Isle of Dreams	棍棒{wrap:01}ランク１２：両手持ちの金{wrap:01}鎚。{nl}技：{wrap:01}ガード・時化の出港{nl}幽霊船・夢の島	SLPS_026.37	1413F	81	rel:13100
 EXE_14194	catalog	Tomahawk	トマ{wrap:01}ホーク	SLPS_026.37	14194	13	rel:13104
-EXE_141A5	catalog		鎌／斧{wrap:01}ランク９：強力な小振りの戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	141A5	103	rel:13108
+EXE_141A5	catalog	Scythe/Axe Rank 9: Small but mighty war axe.[n]Arts: Attack, Triple Stab, Death Flicker	鎌／斧{wrap:01}ランク９：強力な小振りの戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	141A5	103	rel:13108
 EXE_14210	catalog	Hand Axe	{wrap:01}ハンド{wrap:01}アックス	SLPS_026.37	14210	20	rel:1310C
-EXE_14228	catalog		鎌／斧{wrap:01}ランク３：片手用の小型戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・時化の出港{nl}	SLPS_026.37	14228	71	rel:13110
+EXE_14228	catalog	Scythe/Axe Rank 3: A small, one-handed war axe.[n]Arts: Attack, Stormy Departure	鎌／斧{wrap:01}ランク３：片手用の小型戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・時化の出港{nl}	SLPS_026.37	14228	71	rel:13110
 EXE_14273	catalog	Battle Axe	バトル{wrap:01}アックス	SLPS_026.37	14273	17	rel:13114
-EXE_14288	catalog		鎌／斧{wrap:01}ランク６：両手用の巨大戦{wrap:01}斧。{nl}技：時化の出港・ス{wrap:01}リース{wrap:01}タッブ{nl}	SLPS_026.37	14288	80	rel:13118
+EXE_14288	catalog	Scythe/Axe Rank 6: A gigantic, two-handed war axe.[n]Arts: Stormy Departure, Triple Stab	鎌／斧{wrap:01}ランク６：両手用の巨大戦{wrap:01}斧。{nl}技：時化の出港・ス{wrap:01}リース{wrap:01}タッブ{nl}	SLPS_026.37	14288	80	rel:13118
 EXE_142DC	catalog	Dragon Sword	ドラ{wrap:01}ゴン{wrap:01}ソード	SLPS_026.37	142DC	20	rel:1311C
-EXE_142F4	catalog		剣{wrap:01}ランク１９：竜の紋章の長{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}ドラ{wrap:01}ゴンロア	SLPS_026.37	142F4	92	rel:13120
+EXE_142F4	catalog	Sword Rank 19: A long sword bearing a dragon crest.[n]Arts: Attack, Death Flicker, Dragon Roar	剣{wrap:01}ランク１９：竜の紋章の長{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}ドラ{wrap:01}ゴンロア	SLPS_026.37	142F4	92	rel:13120
 EXE_14354	catalog	Dragon Fauchard	ドラ{wrap:01}ゴン{wrap:01}ファ{wrap:01}ギー	SLPS_026.37	14354	25	rel:13124
-EXE_14371	catalog		槍{wrap:01}ランク１６：竜の牙製の両手{wrap:01}槍。{nl}技：ドラ{wrap:01}ゴンロア・セ{wrap:01}カンドス{wrap:01}ター{nl}海竜	SLPS_026.37	14371	87	rel:13128
+EXE_14371	catalog	Spear Rank 16: Dragon fang. Two-handed.[n]Arts: Dragon Roar, Second Star, Sea Dragon	槍{wrap:01}ランク１６：竜の牙製の両手{wrap:01}槍。{nl}技：ドラ{wrap:01}ゴンロア・セ{wrap:01}カンドス{wrap:01}ター{nl}海竜	SLPS_026.37	14371	87	rel:13128
 EXE_143CC	catalog	Gorgeous Sword	ゴウ{wrap:01}ジャス{wrap:01}ソード	SLPS_026.37	143CC	22	rel:1312C
-EXE_143E6	catalog		剣{wrap:01}ランク９：派手な両手持ち{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}ペイ{wrap:02}シャンス・怒号	SLPS_026.37	143E6	98	rel:13130
+EXE_143E6	catalog	Sword Rank 9: A flashy two-handed sword.[n]Arts: Attack, Edge Stab, Patience, War Cry	剣{wrap:01}ランク９：派手な両手持ち{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}ペイ{wrap:02}シャンス・怒号	SLPS_026.37	143E6	98	rel:13130
 EXE_1444C	catalog	Arm Sword	{wrap:01}アーム{wrap:01}ソード	SLPS_026.37	1444C	18	rel:13134
-EXE_14462	catalog		篭手{wrap:01}ランク１１：篭手に剣を付けた{wrap:01}物。{nl}技：{wrap:01}ガード・ス{wrap:01}リース{wrap:01}タッブ{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	14462	101	rel:13138
+EXE_14462	catalog	Gauntlet Rank 11: A gauntlet with a sword attached.[n]Arts: Guard, Triple Stab, Buster Down	篭手{wrap:01}ランク１１：篭手に剣を付けた{wrap:01}物。{nl}技：{wrap:01}ガード・ス{wrap:01}リース{wrap:01}タッブ{nl}バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	14462	101	rel:13138
 EXE_144CB	catalog	Beast Killer	{wrap:01}ビーストキ{wrap:01}ラー	SLPS_026.37	144CB	20	rel:1313C
-EXE_144E3	catalog		剣{wrap:01}ランク１２：対野獣用の武{wrap:01}器。{nl}技：{wrap:01}ガード・デスフ{wrap:01}リッ{wrap:01}カー{nl}セ{wrap:01}カンドス{wrap:01}ター・怒号	SLPS_026.37	144E3	101	rel:13140
+EXE_144E3	catalog	Sword Rank 12: Made for fighting beasts.[n]Arts: Guard, Death Flicker, Second Star, War Cry	剣{wrap:01}ランク１２：対野獣用の武{wrap:01}器。{nl}技：{wrap:01}ガード・デスフ{wrap:01}リッ{wrap:01}カー{nl}セ{wrap:01}カンドス{wrap:01}ター・怒号	SLPS_026.37	144E3	101	rel:13140
 EXE_1454C	catalog	Star Sword	ス{wrap:01}ター{wrap:01}ソード	SLPS_026.37	1454C	18	rel:13144
-EXE_14562	catalog		剣{wrap:01}ランク１８：天空石でできた{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	14562	97	rel:13148
+EXE_14562	catalog	Sword Rank 18: A sword made of skystone.[n]Arts: Attack, Death Flicker, Lucifer	剣{wrap:01}ランク１８：天空石でできた{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	14562	97	rel:13148
 EXE_145C7	catalog	Sun Disc	日輪	SLPS_026.37	145C7	4	rel:1314C
-EXE_145CF	catalog		曲刀{wrap:01}ランク９：敵を切り裂く{wrap:01}刀。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}	SLPS_026.37	145CF	77	rel:13150
+EXE_145CF	catalog	Curved Sword Rank 9: A blade that slices enemies apart.[n]Arts: Attack, Triple Stab	曲刀{wrap:01}ランク９：敵を切り裂く{wrap:01}刀。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}	SLPS_026.37	145CF	77	rel:13150
 EXE_14620	catalog	Dragon Killer	ドラ{wrap:01}ゴンキ{wrap:01}ラー	SLPS_026.37	14620	20	rel:13154
-EXE_14638	catalog		剣{wrap:01}ランク１６：両手持ちの竜殺{wrap:01}し。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}バス{wrap:01}ターダ{wrap:01}ウン・{wrap:01}ジェノサイド	SLPS_026.37	14638	116	rel:13158
+EXE_14638	catalog	Sword Rank 16: Two-handed dragon slayer.[n]Arts: Attack, Death Flicker, Buster Down, Genocide	剣{wrap:01}ランク１６：両手持ちの竜殺{wrap:01}し。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}バス{wrap:01}ターダ{wrap:01}ウン・{wrap:01}ジェノサイド	SLPS_026.37	14638	116	rel:13158
 EXE_146B0	catalog	Gloves	グ{wrap:01}ローブ	SLPS_026.37	146B0	11	rel:1315C
-EXE_146BF	catalog		篭手{wrap:01}ランク１：殴打系グ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}時化の出港	SLPS_026.37	146BF	90	rel:13160
+EXE_146BF	catalog	Gauntlet Rank 1: Gloves for punching.[n]Arts: Attack, Edge Stab, Stormy Departure	篭手{wrap:01}ランク１：殴打系グ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}時化の出港	SLPS_026.37	146BF	90	rel:13160
 EXE_1471D	catalog	Brass Knuckles	メリ{wrap:01}ケン{wrap:01}サック	SLPS_026.37	1471D	20	rel:13164
-EXE_14735	catalog		篭手{wrap:01}ランク４：鉄の{wrap:01}サックグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}ナイトビ{wrap:02}ジョン・怒号	SLPS_026.37	14735	110	rel:13168
+EXE_14735	catalog	Gauntlet Rank 4: Iron punching gloves.[n]Arts: Attack, Second Star, Night Vision, War Cry	篭手{wrap:01}ランク４：鉄の{wrap:01}サックグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}ナイトビ{wrap:02}ジョン・怒号	SLPS_026.37	14735	110	rel:13168
 EXE_147A7	catalog	Burning Fist	熱き拳	SLPS_026.37	147A7	6	rel:1316C
-EXE_147B1	catalog		篭手{wrap:01}ランク６：頑丈にできたグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・ドラ{wrap:01}ゴンロア{nl}デスフ{wrap:01}リッ{wrap:01}カー・怒号	SLPS_026.37	147B1	107	rel:13170
+EXE_147B1	catalog	Gauntlet Rank 6: Gloves built to last.[n]Arts: Attack, Dragon Roar, Death Flicker, War Cry	篭手{wrap:01}ランク６：頑丈にできたグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・ドラ{wrap:01}ゴンロア{nl}デスフ{wrap:01}リッ{wrap:01}カー・怒号	SLPS_026.37	147B1	107	rel:13170
 EXE_14820	catalog	Tiger Claw	タイ{wrap:01}ガーク{wrap:01}ロー	SLPS_026.37	14820	20	rel:13174
-EXE_14838	catalog		篭手{wrap:01}ランク８：トラに似せたカギ{wrap:01}爪。{nl}技：ア{wrap:01}タック・{wrap:01}ガードブレイク{nl}{wrap:02}ファング	SLPS_026.37	14838	89	rel:13178
+EXE_14838	catalog	Gauntlet Rank 8: Hooked claws modeled on a tiger's.[n]Arts: Attack, Guard Break, Fang	篭手{wrap:01}ランク８：トラに似せたカギ{wrap:01}爪。{nl}技：ア{wrap:01}タック・{wrap:01}ガードブレイク{nl}{wrap:02}ファング	SLPS_026.37	14838	89	rel:13178
 EXE_14895	catalog	Cestus	セスタス	SLPS_026.37	14895	8	rel:1317C
-EXE_148A1	catalog		篭手{wrap:01}ランク２：鋲つきグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}{wrap:01}ガード	SLPS_026.37	148A1	89	rel:13180
+EXE_148A1	catalog	Gauntlet Rank 2: Gloves with metal studs.[n]Arts: Attack, Edge Stab, Guard	篭手{wrap:01}ランク２：鋲つきグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}{wrap:01}ガード	SLPS_026.37	148A1	89	rel:13180
 EXE_148FE	catalog	Light Blade	ライトブ{wrap:01}レード	SLPS_026.37	148FE	17	rel:13184
-EXE_14913	catalog		剣{wrap:01}ランク１７：両手持ちの光の{wrap:01}剣。{nl}技：ア{wrap:01}タック・海峡横断{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	14913	85	rel:13188
+EXE_14913	catalog	Sword Rank 17: A two-handed sword of light.[n]Arts: Attack, Strait Crossing, Lucifer	剣{wrap:01}ランク１７：両手持ちの光の{wrap:01}剣。{nl}技：ア{wrap:01}タック・海峡横断{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	14913	85	rel:13188
 EXE_1496C	catalog	Dragon Dance	青龍の舞	SLPS_026.37	1496C	8	rel:1318C
-EXE_14978	catalog		曲刀{wrap:01}ランク１４：美しい青龍の宝{wrap:01}剣。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	14978	101	rel:13190
+EXE_14978	catalog	Curved Sword Rank 14: The Blue Dragon's prized blade, a thing of beauty.[n]Arts: Attack, Misty Moon, Death Flicker	曲刀{wrap:01}ランク１４：美しい青龍の宝{wrap:01}剣。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	14978	101	rel:13190
 EXE_149E1	catalog	Tachi	太刀	SLPS_026.37	149E1	4	rel:13194
-EXE_149E9	catalog		曲刀{wrap:01}ランク１１：東洋の強力な{wrap:01}刀。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}{wrap:01}ガードブレイク	SLPS_026.37	149E9	96	rel:13198
+EXE_149E9	catalog	Curved Sword Rank 11: A powerful blade from the East.[n]Arts: Attack, Death Flicker, Guard Break	曲刀{wrap:01}ランク１１：東洋の強力な{wrap:01}刀。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}{wrap:01}ガードブレイク	SLPS_026.37	149E9	96	rel:13198
 EXE_14A4D	catalog	Dark Blade	{wrap:01}ダークブ{wrap:01}レード	SLPS_026.37	14A4D	20	rel:1319C
-EXE_14A65	catalog		剣{wrap:01}ランク１３：怨念が宿る長{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}幽霊船	SLPS_026.37	14A65	83	rel:131A0
+EXE_14A65	catalog	Sword Rank 13: A long sword haunted by a grudge.[n]Arts: Attack, Death Flicker, Ghost Ship	剣{wrap:01}ランク１３：怨念が宿る長{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}幽霊船	SLPS_026.37	14A65	83	rel:131A0
 EXE_14ABC	catalog	Raw Garbage	生ゴミ	SLPS_026.37	14ABC	6	rel:131A4
-EXE_14AC6	catalog		その他{wrap:01}ランク１：凄い悪臭のゴミ{wrap:01}袋。{nl}技：ア{wrap:01}タック・ガス{nl}	SLPS_026.37	14AC6	65	rel:131A8
+EXE_14AC6	catalog	Other Rank 1: A garbage bag with an incredible stench.[n]Arts: Attack, Gas	その他{wrap:01}ランク１：凄い悪臭のゴミ{wrap:01}袋。{nl}技：ア{wrap:01}タック・ガス{nl}	SLPS_026.37	14AC6	65	rel:131A8
 EXE_14B0B	catalog	Sword of Madness	狂気の剣	SLPS_026.37	14B0B	8	rel:131AC
-EXE_14B17	catalog		剣{wrap:01}ランク１１：理性を奪う魔{wrap:01}剣。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ジェノサイド	SLPS_026.37	14B17	92	rel:131B0
+EXE_14B17	catalog	Sword Rank 11: A cursed sword that robs you of reason.[n]Arts: Attack, Triple Stab, Genocide	剣{wrap:01}ランク１１：理性を奪う魔{wrap:01}剣。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ジェノサイド	SLPS_026.37	14B17	92	rel:131B0
 EXE_14B77	catalog	Flame Sword	フレイム{wrap:01}ソード	SLPS_026.37	14B77	17	rel:131B4
-EXE_14B8C	catalog		剣{wrap:01}ランク１４：火神が宿る炎の{wrap:01}剣。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	14B8C	104	rel:131B8
+EXE_14B8C	catalog	Sword Rank 14: A flaming sword that houses the fire god.[n]Arts: Attack, Triple Stab, Heat Slash	剣{wrap:01}ランク１４：火神が宿る炎の{wrap:01}剣。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	14B8C	104	rel:131B8
 EXE_14BF8	catalog	Ice Spear	アイススピア	SLPS_026.37	14BF8	12	rel:131BC
-EXE_14C08	catalog		槍{wrap:01}ランク１２：水神が宿る両手{wrap:01}槍。{nl}技：海竜・セ{wrap:01}カンドス{wrap:01}ター{nl}ア{wrap:01}ヴォイ{wrap:02}ディング	SLPS_026.37	14C08	94	rel:131C0
+EXE_14C08	catalog	Spear Rank 12: A two-handed spear that houses the water god.[n]Arts: Sea Dragon, Second Star, Avoiding	槍{wrap:01}ランク１２：水神が宿る両手{wrap:01}槍。{nl}技：海竜・セ{wrap:01}カンドス{wrap:01}ター{nl}ア{wrap:01}ヴォイ{wrap:02}ディング	SLPS_026.37	14C08	94	rel:131C0
 EXE_14C6A	catalog	Ground Hammer	グ{wrap:01}ランド{wrap:01}ハン{wrap:01}マー	SLPS_026.37	14C6A	25	rel:131C4
-EXE_14C87	catalog		棍棒{wrap:01}ランク１３：地属性の両手用金{wrap:01}鎚。{nl}技：海峡横断・{wrap:01}ガードブレイク{nl}幽霊船・夢の島	SLPS_026.37	14C87	91	rel:131C8
+EXE_14C87	catalog	Club Rank 13: Two-handed earth hammer.[n]Arts: Strait Crossing, Guard Break, Ghost Ship, Isle of Dreams	棍棒{wrap:01}ランク１３：地属性の両手用金{wrap:01}鎚。{nl}技：海峡横断・{wrap:01}ガードブレイク{nl}幽霊船・夢の島	SLPS_026.37	14C87	91	rel:131C8
 EXE_14CE6	catalog	Wind Whip	{wrap:02}ウィンド{wrap:02}ウィップ	SLPS_026.37	14CE6	22	rel:131CC
-EXE_14D00	catalog		鞭{wrap:01}ランク９：風の聖霊のム{wrap:01}チ。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	14D00	96	rel:131D0
+EXE_14D00	catalog	Whip Rank 9: The whip of a wind spirit.[n]Arts: Attack, Counter, Heat Slash	鞭{wrap:01}ランク９：風の聖霊のム{wrap:01}チ。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	14D00	96	rel:131D0
 EXE_14D64	catalog	Crossbow	クロスボウ	SLPS_026.37	14D64	10	rel:131D4
-EXE_14D72	catalog		弓{wrap:01}ランク３：引き金式の弓{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	14D72	75	rel:131D8
+EXE_14D72	catalog	Bow Rank 3: A bow fired with a trigger.[n]Arts: Attack, Hard Shot	弓{wrap:01}ランク３：引き金式の弓{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	14D72	75	rel:131D8
 EXE_14DC1	catalog	Bow & Arrow	弓矢	SLPS_026.37	14DC1	4	rel:131DC
-EXE_14DC9	catalog		弓{wrap:01}ランク２：両手で使う小型弓{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	14DC9	79	rel:131E0
+EXE_14DC9	catalog	Bow Rank 2: A small bow used with both hands.[n]Arts: Attack, Hard Shot	弓{wrap:01}ランク２：両手で使う小型弓{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	14DC9	79	rel:131E0
 EXE_14E1C	catalog	Longbow	{wrap:01}ロングボウ	SLPS_026.37	14E1C	13	rel:131E4
-EXE_14E2D	catalog		弓{wrap:01}ランク５：大型のクロスボ{wrap:01}ウ。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}夢の島	SLPS_026.37	14E2D	83	rel:131E8
+EXE_14E2D	catalog	Bow Rank 5: A large crossbow.[n]Arts: Attack, Hard Shot, Isle of Dreams	弓{wrap:01}ランク５：大型のクロスボ{wrap:01}ウ。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}夢の島	SLPS_026.37	14E2D	83	rel:131E8
 EXE_14E84	catalog	Chakram	{wrap:01}チャクラム	SLPS_026.37	14E84	13	rel:131EC
-EXE_14E95	catalog		投擲{wrap:01}ランク６：{wrap:01}リング状の飛翔武{wrap:01}器。{nl}技：ア{wrap:01}タック・{wrap:01}ルーサ{wrap:02}ファー{nl}{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	14E95	102	rel:131F0
+EXE_14E95	catalog	Thrown Rank 6: A ring-shaped flying weapon.[n]Arts: Attack, Lucifer, Hard Shot	投擲{wrap:01}ランク６：{wrap:01}リング状の飛翔武{wrap:01}器。{nl}技：ア{wrap:01}タック・{wrap:01}ルーサ{wrap:02}ファー{nl}{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	14E95	102	rel:131F0
 EXE_14EFF	catalog	Rubber Band	ラ{wrap:01}バー{wrap:01}サークル	SLPS_026.37	14EFF	20	rel:131F4
-EXE_14F17	catalog		投擲{wrap:01}ランク２：伸縮性のある{wrap:01}紐。{nl}技：ア{wrap:01}タック・エアストライク{nl}	SLPS_026.37	14F17	71	rel:131F8
+EXE_14F17	catalog	Thrown Rank 2: A cord with plenty of stretch.[n]Arts: Attack, Air Strike	投擲{wrap:01}ランク２：伸縮性のある{wrap:01}紐。{nl}技：ア{wrap:01}タック・エアストライク{nl}	SLPS_026.37	14F17	71	rel:131F8
 EXE_14F62	catalog	Boomerang	{wrap:01}ブーメ{wrap:01}ラン	SLPS_026.37	14F62	16	rel:131FC
-EXE_14F76	catalog		投擲{wrap:01}ランク５：Ｖ字型の飛翔武{wrap:01}器。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	14F76	100	rel:13200
+EXE_14F76	catalog	Thrown Rank 5: A V-shaped flying weapon.[n]Arts: Attack, Counter, Heat Slash	投擲{wrap:01}ランク５：Ｖ字型の飛翔武{wrap:01}器。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	14F76	100	rel:13200
 EXE_14FDE	catalog	Javelin	{wrap:01}ジャベ{wrap:01}リン	SLPS_026.37	14FDE	16	rel:13204
-EXE_14FF2	catalog		槍{wrap:01}ランク９：接近戦に向いた{wrap:01}槍。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・{wrap:01}ガードブレイク{nl}セルダム	SLPS_026.37	14FF2	91	rel:13208
+EXE_14FF2	catalog	Spear Rank 9: A spear suited to close combat.[n]Arts: Triple Stab, Guard Break, Seldom	槍{wrap:01}ランク９：接近戦に向いた{wrap:01}槍。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・{wrap:01}ガードブレイク{nl}セルダム	SLPS_026.37	14FF2	91	rel:13208
 EXE_15051	catalog	Throwing Spear	投げやり	SLPS_026.37	15051	8	rel:1320C
-EXE_1505D	catalog		槍{wrap:01}ランク８：非常に軽い{wrap:01}槍。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・怒号{nl}ナイトビ{wrap:02}ジョン	SLPS_026.37	1505D	83	rel:13210
+EXE_1505D	catalog	Spear Rank 8: An extremely light spear.[n]Arts: Triple Stab, War Cry, Night Vision	槍{wrap:01}ランク８：非常に軽い{wrap:01}槍。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・怒号{nl}ナイトビ{wrap:02}ジョン	SLPS_026.37	1505D	83	rel:13210
 EXE_150B4	catalog	Lightning	ライト{wrap:01}ニング	SLPS_026.37	150B4	15	rel:13214
-EXE_150C7	catalog		弓{wrap:01}ランク１２：両手用の閃光弓{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	150C7	97	rel:13218
+EXE_150C7	catalog	Bow Rank 12: A two-handed bow of flashing light.[n]Arts: Attack, Hard Shot, Lucifer	弓{wrap:01}ランク１２：両手用の閃光弓{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	150C7	97	rel:13218
 EXE_1512C	catalog	Rose Whip	{wrap:01}ローズ{wrap:02}ウィップ	SLPS_026.37	1512C	20	rel:1321C
-EXE_15144	catalog		鞭{wrap:01}ランク１１：鉄トゲつきの{wrap:01}鞭。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}怒号	SLPS_026.37	15144	86	rel:13220
+EXE_15144	catalog	Whip Rank 11: A whip studded with iron thorns.[n]Arts: Attack, Heat Slash, War Cry	鞭{wrap:01}ランク１１：鉄トゲつきの{wrap:01}鞭。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}怒号	SLPS_026.37	15144	86	rel:13220
 EXE_1519E	catalog	Casting Net	投網	SLPS_026.37	1519E	4	rel:13224
-EXE_151A6	catalog		漁具{wrap:01}ランク１：漁業に使う{wrap:01}網。{nl}技：ア{wrap:01}タック・イルカの祝福{nl}	SLPS_026.37	151A6	67	rel:13228
+EXE_151A6	catalog	Fishing Gear Rank 1: A net used for catching fish.[n]Arts: Attack, Dolphin's Blessing	漁具{wrap:01}ランク１：漁業に使う{wrap:01}網。{nl}技：ア{wrap:01}タック・イルカの祝福{nl}	SLPS_026.37	151A6	67	rel:13228
 EXE_151ED	catalog	Thunder Net	{wrap:01}サン{wrap:01}ダー{wrap:01}ネット	SLPS_026.37	151ED	23	rel:1322C
-EXE_15208	catalog		漁具{wrap:01}ランク７：網から電気を放{wrap:01}出。{nl}技：ア{wrap:01}タック・{wrap:01}ワン{wrap:02}フォー{wrap:01}オール{nl}{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	15208	104	rel:13230
+EXE_15208	catalog	Fishing Gear Rank 7: A net that discharges electricity.[n]Arts: Attack, One for All, Hard Shot	漁具{wrap:01}ランク７：網から電気を放{wrap:01}出。{nl}技：ア{wrap:01}タック・{wrap:01}ワン{wrap:02}フォー{wrap:01}オール{nl}{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	15208	104	rel:13230
 EXE_15274	catalog	Fishing Rod	釣竿	SLPS_026.37	15274	4	rel:13234
-EXE_1527C	catalog		漁具{wrap:01}ランク３：棒に糸の付いた漁{wrap:01}具。{nl}技：ア{wrap:01}タック・イルカの祝福{nl}夢の島	SLPS_026.37	1527C	79	rel:13238
+EXE_1527C	catalog	Fishing Gear Rank 3: A stick with a line.[n]Arts: Attack, Dolphin's Blessing, Isle of Dreams	漁具{wrap:01}ランク３：棒に糸の付いた漁{wrap:01}具。{nl}技：ア{wrap:01}タック・イルカの祝福{nl}夢の島	SLPS_026.37	1527C	79	rel:13238
 EXE_152CF	catalog	Iron Rod	アイ{wrap:01}アン{wrap:01}ロッド	SLPS_026.37	152CF	20	rel:1323C
-EXE_152E7	catalog		漁具{wrap:01}ランク１２：強化した釣{wrap:01}竿。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}イルカの祝福・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	152E7	116	rel:13240
+EXE_152E7	catalog	Fishing Gear Rank 12: A reinforced rod.[n]Arts: Attack, Misty Moon, Dolphin's Blessing, Meditation	漁具{wrap:01}ランク１２：強化した釣{wrap:01}竿。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}イルカの祝福・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	152E7	116	rel:13240
 EXE_1535F	catalog	Whip	ムチ	SLPS_026.37	1535F	4	rel:13244
-EXE_15367	catalog		鞭{wrap:01}ランク４：ヒモ状の打撃武{wrap:01}器。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}	SLPS_026.37	15367	82	rel:13248
+EXE_15367	catalog	Whip Rank 4: A cord-like striking weapon.[n]Arts: Attack, Heat Slash	鞭{wrap:01}ランク４：ヒモ状の打撃武{wrap:01}器。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}	SLPS_026.37	15367	82	rel:13248
 EXE_153BD	catalog	Justice	{wrap:01}ジャス{wrap:01}ティス	SLPS_026.37	153BD	18	rel:1324C
-EXE_153D3	catalog		剣{wrap:01}ランク１５：悪を砕く正義の{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}{wrap:01}ジェノサイド・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	153D3	121	rel:13250
+EXE_153D3	catalog	Sword Rank 15: A just sword. Crushes evil.[n]Arts: Attack, Death Flicker, Genocide, Heat Slash	剣{wrap:01}ランク１５：悪を砕く正義の{wrap:01}剣。{nl}技：ア{wrap:01}タック・デスフ{wrap:01}リッ{wrap:01}カー{nl}{wrap:01}ジェノサイド・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	153D3	121	rel:13250
 EXE_15450	catalog	Judgment Staff	裁きの杖	SLPS_026.37	15450	8	rel:13254
-EXE_1545C	catalog		杖{wrap:01}ランク８：高名な魔道士の{wrap:01}杖。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}海竜	SLPS_026.37	1545C	81	rel:13258
+EXE_1545C	catalog	Staff Rank 8: The staff of a renowned mage.[n]Arts: Attack, Triple Stab, Sea Dragon	杖{wrap:01}ランク８：高名な魔道士の{wrap:01}杖。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}海竜	SLPS_026.37	1545C	81	rel:13258
 EXE_154B1	catalog	Darts	{wrap:01}ダーツ	SLPS_026.37	154B1	9	rel:1325C
-EXE_154BE	catalog		投擲{wrap:01}ランク７：小型の投げ{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	154BE	75	rel:13260
+EXE_154BE	catalog	Thrown Rank 7: Small arrows thrown by hand.[n]Arts: Attack, Hard Shot	投擲{wrap:01}ランク７：小型の投げ{wrap:01}矢。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	154BE	75	rel:13260
 EXE_1550D	catalog	Torch	たいまつ	SLPS_026.37	1550D	8	rel:13264
-EXE_15519	catalog		その他{wrap:01}ランク２：燃え盛る炎の{wrap:01}棒。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}	SLPS_026.37	15519	84	rel:13268
+EXE_15519	catalog	Other Rank 2: A stick ablaze with roaring flames.[n]Arts: Attack, Heat Slash	その他{wrap:01}ランク２：燃え盛る炎の{wrap:01}棒。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}	SLPS_026.37	15519	84	rel:13268
 EXE_15571	catalog	Healing Staff	癒しの杖	SLPS_026.37	15571	8	rel:1326C
-EXE_1557D	catalog		杖{wrap:01}ランク７：ＨＰを回復できる{wrap:01}杖。{nl}技：夢の島・{wrap:01}ハード{wrap:02}ショット{nl}イルカの祝福	SLPS_026.37	1557D	86	rel:13270
+EXE_1557D	catalog	Staff Rank 7: A staff that restores HP.[n]Arts: Isle of Dreams, Hard Shot, Dolphin's Blessing	杖{wrap:01}ランク７：ＨＰを回復できる{wrap:01}杖。{nl}技：夢の島・{wrap:01}ハード{wrap:02}ショット{nl}イルカの祝福	SLPS_026.37	1557D	86	rel:13270
 EXE_155D7	catalog	Wisdom Staff	知性の杖	SLPS_026.37	155D7	8	rel:13274
-EXE_155E3	catalog		杖{wrap:01}ランク５：ＥＰを回復できる{wrap:01}杖。{nl}技：{wrap:01}ハード{wrap:02}ショット・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション{nl}	SLPS_026.37	155E3	93	rel:13278
+EXE_155E3	catalog	Staff Rank 5: A staff that restores EP.[n]Arts: Hard Shot, Meditation	杖{wrap:01}ランク５：ＥＰを回復できる{wrap:01}杖。{nl}技：{wrap:01}ハード{wrap:02}ショット・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション{nl}	SLPS_026.37	155E3	93	rel:13278
 EXE_15644	catalog	Royal Staff	王家の杖	SLPS_026.37	15644	8	rel:1327C
-EXE_15650	catalog		杖{wrap:01}ランク１７：戦闘中ＥＰの上限が上{wrap:01}昇。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション{nl}ミス{wrap:01}ティ{wrap:02}ムーン	SLPS_026.37	15650	119	rel:13280
+EXE_15650	catalog	Staff Rank 17: Maximum EP rises in battle.[n]Arts: Triple Stab, Meditation, Misty Moon	杖{wrap:01}ランク１７：戦闘中ＥＰの上限が上{wrap:01}昇。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション{nl}ミス{wrap:01}ティ{wrap:02}ムーン	SLPS_026.37	15650	119	rel:13280
 EXE_156CB	catalog	Mithril Staff	ミスリルス{wrap:01}タッフ	SLPS_026.37	156CB	19	rel:13284
-EXE_156E2	catalog		杖{wrap:01}ランク４：魔法鉱石で{wrap:01}作った{wrap:01}杖。{nl}技：{wrap:01}エッジス{wrap:01}タッブ・{wrap:01}ハード{wrap:02}ショット{nl}エアストライク	SLPS_026.37	156E2	105	rel:13288
+EXE_156E2	catalog	Staff Rank 4: A staff made of magic ore.[n]Arts: Edge Stab, Hard Shot, Air Strike	杖{wrap:01}ランク４：魔法鉱石で{wrap:01}作った{wrap:01}杖。{nl}技：{wrap:01}エッジス{wrap:01}タッブ・{wrap:01}ハード{wrap:02}ショット{nl}エアストライク	SLPS_026.37	156E2	105	rel:13288
 EXE_1574F	catalog	Cane	杖	SLPS_026.37	1574F	2	rel:1328C
-EXE_15755	catalog		杖{wrap:01}ランク１：普通の木製{wrap:01}杖。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	15755	73	rel:13290
+EXE_15755	catalog	Staff Rank 1: An ordinary wooden staff.[n]Arts: Attack, Hard Shot	杖{wrap:01}ランク１：普通の木製{wrap:01}杖。{nl}技：ア{wrap:01}タック・{wrap:01}ハード{wrap:02}ショット{nl}	SLPS_026.37	15755	73	rel:13290
 EXE_157A2	catalog	Snake Staff	ヘビの杖	SLPS_026.37	157A2	8	rel:13294
-EXE_157AE	catalog		杖{wrap:01}ランク２：蛇で装飾された{wrap:01}杖。{nl}技：ガス・{wrap:01}ハード{wrap:02}ショット{nl}エアストライク	SLPS_026.37	157AE	84	rel:13298
+EXE_157AE	catalog	Staff Rank 2: A staff decorated with snakes.[n]Arts: Gas, Hard Shot, Air Strike	杖{wrap:01}ランク２：蛇で装飾された{wrap:01}杖。{nl}技：ガス・{wrap:01}ハード{wrap:02}ショット{nl}エアストライク	SLPS_026.37	157AE	84	rel:13298
 EXE_15806	catalog	Witch's Staff	魔女の杖	SLPS_026.37	15806	8	rel:1329C
-EXE_15812	catalog		杖{wrap:01}ランク１２：魔女が{wrap:01}好んで使う{wrap:01}杖。{nl}技：{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}夢の島・デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	15812	104	rel:132A0
+EXE_15812	catalog	Staff Rank 12: A favorite of witches.[n]Arts: Heat Slash, Isle of Dreams, Death Flicker	杖{wrap:01}ランク１２：魔女が{wrap:01}好んで使う{wrap:01}杖。{nl}技：{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}夢の島・デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	15812	104	rel:132A0
 EXE_1587E	catalog	Hero's Staff	勇者の杖	SLPS_026.37	1587E	8	rel:132A4
-EXE_1588A	catalog		杖{wrap:01}ランク１０：外見が派手な{wrap:01}杖。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1588A	97	rel:132A8
+EXE_1588A	catalog	Staff Rank 10: A staff with a flashy look.[n]Arts: Attack, Triple Stab, Death Flicker	杖{wrap:01}ランク１０：外見が派手な{wrap:01}杖。{nl}技：ア{wrap:01}タック・ス{wrap:01}リース{wrap:01}タッブ{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1588A	97	rel:132A8
 EXE_158EF	catalog	Sacred Tree Staff	神木の杖	SLPS_026.37	158EF	8	rel:132AC
-EXE_158FB	catalog		杖{wrap:01}ランク１１：戦闘中最大ＥＰが上{wrap:01}昇。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}海竜・イルカの祝福	SLPS_026.37	158FB	115	rel:132B0
+EXE_158FB	catalog	Staff Rank 11: Maximum EP rises in battle.[n]Arts: Triple Stab, Heat Slash, Sea Dragon, Dolphin's Blessing	杖{wrap:01}ランク１１：戦闘中最大ＥＰが上{wrap:01}昇。{nl}技：ス{wrap:01}リース{wrap:01}タッブ・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}海竜・イルカの祝福	SLPS_026.37	158FB	115	rel:132B0
 EXE_15972	catalog	Scissors	シ{wrap:01}ザース	SLPS_026.37	15972	11	rel:132B4
-EXE_15981	catalog		その他{wrap:01}ランク３：全てを切るハサ{wrap:01}ミ。{nl}技：{wrap:01}エッジス{wrap:01}タッブ・デスフ{wrap:01}リッ{wrap:01}カー{nl}	SLPS_026.37	15981	90	rel:132B8
+EXE_15981	catalog	Other Rank 3: Scissors that cut through everything.[n]Arts: Edge Stab, Death Flicker	その他{wrap:01}ランク３：全てを切るハサ{wrap:01}ミ。{nl}技：{wrap:01}エッジス{wrap:01}タッブ・デスフ{wrap:01}リッ{wrap:01}カー{nl}	SLPS_026.37	15981	90	rel:132B8
 EXE_159DF	catalog	School Bag	学生鞄	SLPS_026.37	159DF	6	rel:132BC
-EXE_159E9	catalog		その他{wrap:01}ランク９：鉄板入りの隠し武{wrap:01}器。{nl}技：ア{wrap:01}タック・エアストライク{nl}ペイ{wrap:02}シャンス	SLPS_026.37	159E9	92	rel:132C0
+EXE_159E9	catalog	Other Rank 9: A concealed weapon lined with iron plates.[n]Arts: Attack, Air Strike, Patience	その他{wrap:01}ランク９：鉄板入りの隠し武{wrap:01}器。{nl}技：ア{wrap:01}タック・エアストライク{nl}ペイ{wrap:02}シャンス	SLPS_026.37	159E9	92	rel:132C0
 EXE_15A49	catalog	Silver Music Box	銀のオル{wrap:01}ゴール	SLPS_026.37	15A49	17	rel:132C4
-EXE_15A5E	catalog		その他{wrap:01}ランク１１：音色で眠りの園{wrap:01}へ。{nl}技：{wrap:02}フォールアス{wrap:01}リープ・ペイ{wrap:02}シャンス{nl}	SLPS_026.37	15A5E	91	rel:132C8
+EXE_15A5E	catalog	Other Rank 11: Its tune carries you off to dreamland.[n]Arts: Fall Asleep, Patience	その他{wrap:01}ランク１１：音色で眠りの園{wrap:01}へ。{nl}技：{wrap:02}フォールアス{wrap:01}リープ・ペイ{wrap:02}シャンス{nl}	SLPS_026.37	15A5E	91	rel:132C8
 EXE_15ABD	catalog	Mint-chan Doll	{wrap:01}ミント{wrap:02}ちゃん人形	SLPS_026.37	15ABD	22	rel:132CC
-EXE_15AD7	catalog		その他{wrap:01}ランクなし：{wrap:01}ミント{wrap:02}ちゃんを召{wrap:01}喚。{nl}{wrap:01}ミント{wrap:01}ダンス{nl}	SLPS_026.37	15AD7	72	rel:132D0
+EXE_15AD7	catalog	Other, No Rank: Summons Mint-chan.[n]Mint Dance	その他{wrap:01}ランクなし：{wrap:01}ミント{wrap:02}ちゃんを召{wrap:01}喚。{nl}{wrap:01}ミント{wrap:01}ダンス{nl}	SLPS_026.37	15AD7	72	rel:132D0
 EXE_15B23	catalog	Carrot	{wrap:01}ニン{wrap:01}ジン	SLPS_026.37	15B23	14	rel:132D4
-EXE_15B35	catalog		その他{wrap:01}ランクなし：三種の神器の一{wrap:01}つ。ハ{wrap:01}ニーを召{wrap:01}喚。{nl}ハ{wrap:01}ニー{wrap:01}パンチ{nl}	SLPS_026.37	15B35	84	rel:132D8
+EXE_15B35	catalog	Other, No Rank: One of the Three Sacred Treasures. Summons Honey.[n]Honey Punch	その他{wrap:01}ランクなし：三種の神器の一{wrap:01}つ。ハ{wrap:01}ニーを召{wrap:01}喚。{nl}ハ{wrap:01}ニー{wrap:01}パンチ{nl}	SLPS_026.37	15B35	84	rel:132D8
 EXE_15B8D	catalog	Lipstick	口紅	SLPS_026.37	15B8D	4	rel:132DC
-EXE_15B95	catalog		その他{wrap:01}ランクなし：三種の神器の一{wrap:01}つ。もあもあを召{wrap:01}喚。{nl}情熱の{wrap:01}ベーゼ{nl}	SLPS_026.37	15B95	80	rel:132E0
+EXE_15B95	catalog	Other, No Rank: One of the Three Sacred Treasures. Summons Moamoa.[n]Kiss of Passion	その他{wrap:01}ランクなし：三種の神器の一{wrap:01}つ。もあもあを召{wrap:01}喚。{nl}情熱の{wrap:01}ベーゼ{nl}	SLPS_026.37	15B95	80	rel:132E0
 EXE_15BE9	catalog	Rice Paddle	{wrap:01}しゃもじ	SLPS_026.37	15BE9	11	rel:132E4
-EXE_15BF8	catalog		その他{wrap:01}ランクなし：三種の神器の一{wrap:01}つ。ド{wrap:01}グーを召{wrap:01}喚。{nl}未知との{wrap:01}ソー{wrap:01}グー{nl}	SLPS_026.37	15BF8	88	rel:132E8
+EXE_15BF8	catalog	Other, No Rank: One of the Three Sacred Treasures. Summons Dogu.[n]Dogu Encounter	その他{wrap:01}ランクなし：三種の神器の一{wrap:01}つ。ド{wrap:01}グーを召{wrap:01}喚。{nl}未知との{wrap:01}ソー{wrap:01}グー{nl}	SLPS_026.37	15BF8	88	rel:132E8
 EXE_15C54	catalog	Golden Right	黄金の右	SLPS_026.37	15C54	8	rel:132EC
-EXE_15C60	catalog		篭手{wrap:01}ランク１５：伝説のグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}ス{wrap:01}リース{wrap:01}タッブ・怒号	SLPS_026.37	15C60	104	rel:132F0
+EXE_15C60	catalog	Gauntlet Rank 15: Legendary gloves.[n]Arts: Attack, Counter, Triple Stab, War Cry	篭手{wrap:01}ランク１５：伝説のグ{wrap:01}ロー{wrap:01}ブ。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}ス{wrap:01}リース{wrap:01}タッブ・怒号	SLPS_026.37	15C60	104	rel:132F0
 EXE_15CCC	catalog	Paper Fan	ハリ{wrap:01}セン	SLPS_026.37	15CCC	11	rel:132F4
-EXE_15CDB	catalog		棍棒{wrap:01}ランク６：戦闘中最大ＨＰが上{wrap:01}昇。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	15CDB	104	rel:132F8
+EXE_15CDB	catalog	Club Rank 6: Maximum HP rises in battle.[n]Arts: Attack, Counter, Heat Slash	棍棒{wrap:01}ランク６：戦闘中最大ＨＰが上{wrap:01}昇。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	15CDB	104	rel:132F8
 EXE_15D47	catalog	Blood Sword	ブ{wrap:01}ラッド{wrap:01}ソード	SLPS_026.37	15D47	20	rel:132FC
-EXE_15D5F	catalog		剣{wrap:01}ランク２０：戦闘中最大ＨＰが下{wrap:01}降。{nl}技：セ{wrap:01}カンドス{wrap:01}ター・バス{wrap:01}ターダ{wrap:01}ウン{nl}{wrap:01}ガードブレイク	SLPS_026.37	15D5F	109	rel:13300
+EXE_15D5F	catalog	Sword Rank 20: Maximum HP falls in battle.[n]Arts: Second Star, Buster Down, Guard Break	剣{wrap:01}ランク２０：戦闘中最大ＨＰが下{wrap:01}降。{nl}技：セ{wrap:01}カンドス{wrap:01}ター・バス{wrap:01}ターダ{wrap:01}ウン{nl}{wrap:01}ガードブレイク	SLPS_026.37	15D5F	109	rel:13300
 EXE_15E98	catalog	Iron Cutter	斬鉄剣	SLPS_026.37	15E98	6	rel:15DD4
-EXE_15EA2	catalog		曲刀{wrap:01}ランク１５：何でも斬る名{wrap:01}刀。{nl}技：{wrap:01}ジェノサイド・ミス{wrap:02}ティー{wrap:02}ムーン{nl}	SLPS_026.37	15EA2	85	rel:15DD8
+EXE_15EA2	catalog	Curved Sword Rank 15: A fine blade that cuts through anything.[n]Arts: Genocide, Misty Moon	曲刀{wrap:01}ランク１５：何でも斬る名{wrap:01}刀。{nl}技：{wrap:01}ジェノサイド・ミス{wrap:02}ティー{wrap:02}ムーン{nl}	SLPS_026.37	15EA2	85	rel:15DD8
 EXE_15EFB	catalog	Sacred Flame	聖火	SLPS_026.37	15EFB	4	rel:15DDC
-EXE_15F03	catalog		棍棒{wrap:01}ランク１５：聖なる炎で大打{wrap:01}撃。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}ガス	SLPS_026.37	15F03	90	rel:15DE0
+EXE_15F03	catalog	Club Rank 15: Deals massive damage with its holy flame.[n]Arts: Attack, Heat Slash, Gas	棍棒{wrap:01}ランク１５：聖なる炎で大打{wrap:01}撃。{nl}技：ア{wrap:01}タック・{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ{nl}ガス	SLPS_026.37	15F03	90	rel:15DE0
 EXE_15F61	catalog	Horse Slayer	斬馬刀	SLPS_026.37	15F61	6	rel:15DE4
-EXE_15F6B	catalog		曲刀{wrap:01}ランク１９：馬をも斬る両手{wrap:01}剣。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}幽霊船	SLPS_026.37	15F6B	87	rel:15DE8
+EXE_15F6B	catalog	Curved Sword Rank 19: A two-handed blade that can cut down even a horse.[n]Arts: Attack, Misty Moon, Ghost Ship	曲刀{wrap:01}ランク１９：馬をも斬る両手{wrap:01}剣。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}幽霊船	SLPS_026.37	15F6B	87	rel:15DE8
 EXE_15FC6	catalog	Megaphone	メガ{wrap:01}ホン	SLPS_026.37	15FC6	11	rel:15DEC
-EXE_15FD5	catalog		棍棒{wrap:01}ランク１４：拡声する道{wrap:01}具。{nl}技：{wrap:01}ハード{wrap:02}ショット・怒号{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	15FD5	95	rel:15DF0
+EXE_15FD5	catalog	Club Rank 14: A tool that makes your voice louder.[n]Arts: Hard Shot, War Cry, Heat Slash	棍棒{wrap:01}ランク１４：拡声する道{wrap:01}具。{nl}技：{wrap:01}ハード{wrap:02}ショット・怒号{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	15FD5	95	rel:15DF0
 EXE_16038	catalog	Chain Sickle	鎖鎌	SLPS_026.37	16038	4	rel:15DF4
-EXE_16040	catalog		鎌／斧{wrap:01}ランク１２：鎌に鎖を付けたも{wrap:01}の。{nl}技：ア{wrap:01}タック・{wrap:02}ファング{nl}カ{wrap:01}ウン{wrap:01}ター・セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	16040	114	rel:15DF8
+EXE_16040	catalog	Scythe/Axe Rank 12: A sickle with a chain attached.[n]Arts: Attack, Fang, Counter, Second Star	鎌／斧{wrap:01}ランク１２：鎌に鎖を付けたも{wrap:01}の。{nl}技：ア{wrap:01}タック・{wrap:02}ファング{nl}カ{wrap:01}ウン{wrap:01}ター・セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	16040	114	rel:15DF8
 EXE_160B6	catalog	Dragon Soul	ドラ{wrap:01}ゴンソウル	SLPS_026.37	160B6	17	rel:15DFC
-EXE_160CB	catalog		弓{wrap:01}ランク１５：戦闘中ＨＰの上限が上{wrap:01}昇。{nl}技：ア{wrap:01}タック・海竜{nl}海峡横断・後ろに隠れる	SLPS_026.37	160CB	91	rel:15E00
+EXE_160CB	catalog	Bow Rank 15: Maximum HP rises in battle.[n]Arts: Attack, Sea Dragon, Strait Crossing, Hide Behind	弓{wrap:01}ランク１５：戦闘中ＨＰの上限が上{wrap:01}昇。{nl}技：ア{wrap:01}タック・海竜{nl}海峡横断・後ろに隠れる	SLPS_026.37	160CB	91	rel:15E00
 EXE_1612A	catalog	Pole Pruner	高枝きりバサミ	SLPS_026.37	1612A	14	rel:15E04
-EXE_1613C	catalog		その他{wrap:01}ランク１５：３ｍまで伸縮自{wrap:01}在。{nl}技：ア{wrap:01}タック・{wrap:01}ルー{wrap:01}レット{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1613C	99	rel:15E08
+EXE_1613C	catalog	Other Rank 15: Extends and retracts freely up to 3 meters.[n]Arts: Attack, Roulette, Death Flicker	その他{wrap:01}ランク１５：３ｍまで伸縮自{wrap:01}在。{nl}技：ア{wrap:01}タック・{wrap:01}ルー{wrap:01}レット{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1613C	99	rel:15E08
 EXE_161A3	catalog	Kaiser Sword	カイ{wrap:01}ザー{wrap:01}ソード	SLPS_026.37	161A3	20	rel:15E0C
-EXE_161BB	catalog		剣{wrap:01}ランク２２：戦闘中最大ＥＰが上{wrap:01}昇。{nl}技：バス{wrap:01}ターダ{wrap:01}ウン・{wrap:01}ルーサ{wrap:02}ファー{nl}{wrap:01}ガードブレイク・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	161BB	134	rel:15E10
+EXE_161BB	catalog	Sword Rank 22: Maximum EP rises in battle.[n]Arts: Buster Down, Lucifer, Guard Break, Meditation	剣{wrap:01}ランク２２：戦闘中最大ＥＰが上{wrap:01}昇。{nl}技：バス{wrap:01}ターダ{wrap:01}ウン・{wrap:01}ルーサ{wrap:02}ファー{nl}{wrap:01}ガードブレイク・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	161BB	134	rel:15E10
 EXE_16245	catalog	Shuriken	手裏剣	SLPS_026.37	16245	6	rel:15E14
-EXE_1624F	catalog		投擲{wrap:01}ランク１７：忍者用の飛び道{wrap:01}具。{nl}技：ア{wrap:01}タック・{wrap:01}ルーサ{wrap:02}ファー{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1624F	99	rel:15E18
+EXE_1624F	catalog	Thrown Rank 17: A throwing weapon made for ninja.[n]Arts: Attack, Lucifer, Death Flicker	投擲{wrap:01}ランク１７：忍者用の飛び道{wrap:01}具。{nl}技：ア{wrap:01}タック・{wrap:01}ルーサ{wrap:02}ファー{nl}デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1624F	99	rel:15E18
 EXE_162B6	catalog	Hair Clippers	バリ{wrap:01}カン	SLPS_026.37	162B6	11	rel:15E1C
-EXE_162C5	catalog		その他{wrap:01}ランク１２：何でも刈る武{wrap:01}器。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}カ{wrap:01}ウン{wrap:01}ター	SLPS_026.37	162C5	97	rel:15E20
+EXE_162C5	catalog	Other Rank 12: A weapon that shears anything and everything.[n]Arts: Attack, Second Star, Counter	その他{wrap:01}ランク１２：何でも刈る武{wrap:01}器。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}カ{wrap:01}ウン{wrap:01}ター	SLPS_026.37	162C5	97	rel:15E20
 EXE_1632A	catalog	Charm Sword	{wrap:02}チャーム{wrap:01}ソード	SLPS_026.37	1632A	20	rel:15E24
-EXE_16342	catalog		剣{wrap:01}ランク２１：魅了する魔法{wrap:01}剣。{nl}技：時化の出港・幽霊船{nl}セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	16342	82	rel:15E28
+EXE_16342	catalog	Sword Rank 21: A magic sword that charms.[n]Arts: Stormy Departure, Ghost Ship, Second Star	剣{wrap:01}ランク２１：魅了する魔法{wrap:01}剣。{nl}技：時化の出港・幽霊船{nl}セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	16342	82	rel:15E28
 EXE_16398	catalog	Excalibur	エクスカリ{wrap:01}バー	SLPS_026.37	16398	17	rel:15E2C
-EXE_163AD	catalog		剣{wrap:01}ランク２３：戦闘中Ｈ{wrap:01}Ｐ、ＥＰが上{wrap:01}昇。{nl}技：ア{wrap:01}タック・ドラ{wrap:01}ゴンロア{nl}海竜・幽霊船	SLPS_026.37	163AD	95	rel:15E30
+EXE_163AD	catalog	Sword Rank 23: HP and EP rise in battle.[n]Arts: Attack, Dragon Roar, Sea Dragon, Ghost Ship	剣{wrap:01}ランク２３：戦闘中Ｈ{wrap:01}Ｐ、ＥＰが上{wrap:01}昇。{nl}技：ア{wrap:01}タック・ドラ{wrap:01}ゴンロア{nl}海竜・幽霊船	SLPS_026.37	163AD	95	rel:15E30
 EXE_16410	catalog	Frozen Tuna	冷凍マグロ	SLPS_026.37	16410	10	rel:15E34
-EXE_1641E	catalog		漁具{wrap:01}ランク８：でかい{wrap:01}魚。両手{wrap:01}用。{nl}技：ア{wrap:01}タック・イルカの祝福{nl}海峡横断・ア{wrap:01}ヴォイ{wrap:02}ディング	SLPS_026.37	1641E	106	rel:15E38
+EXE_1641E	catalog	Fishing Gear Rank 8: Big two-handed fish.[n]Arts: Attack, Dolphin's Blessing, Strait Crossing, Avoiding	漁具{wrap:01}ランク８：でかい{wrap:01}魚。両手{wrap:01}用。{nl}技：ア{wrap:01}タック・イルカの祝福{nl}海峡横断・ア{wrap:01}ヴォイ{wrap:02}ディング	SLPS_026.37	1641E	106	rel:15E38
 EXE_1648C	catalog	Magic Wand	魔法のス{wrap:01}テッキ	SLPS_026.37	1648C	17	rel:15E3C
-EXE_164A1	catalog		杖{wrap:01}ランク１４：はあぷ{wrap:02}ちゃんも愛{wrap:01}用。{nl}技：ア{wrap:01}タック・夢の島{nl}幽霊船・{wrap:01}ルー{wrap:01}レット	SLPS_026.37	164A1	94	rel:15E40
+EXE_164A1	catalog	Staff Rank 14: Harp-chan's favorite too.[n]Arts: Attack, Isle of Dreams, Ghost Ship, Roulette	杖{wrap:01}ランク１４：はあぷ{wrap:02}ちゃんも愛{wrap:01}用。{nl}技：ア{wrap:01}タック・夢の島{nl}幽霊船・{wrap:01}ルー{wrap:01}レット	SLPS_026.37	164A1	94	rel:15E40
 EXE_16503	catalog	Wind God Bag	風神の袋	SLPS_026.37	16503	8	rel:15E44
-EXE_1650F	catalog		その他{wrap:01}ランク１６：竜巻を起こす{wrap:01}袋。{nl}技：{wrap:01}ガード・ガス{nl}デスフ{wrap:01}リッ{wrap:01}カー・{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	1650F	105	rel:15E48
+EXE_1650F	catalog	Other Rank 16: A bag that whips up tornadoes.[n]Arts: Guard, Gas, Death Flicker, Hard Shot	その他{wrap:01}ランク１６：竜巻を起こす{wrap:01}袋。{nl}技：{wrap:01}ガード・ガス{nl}デスフ{wrap:01}リッ{wrap:01}カー・{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	1650F	105	rel:15E48
 EXE_1657C	catalog	Thunder God Drum	雷神の太鼓	SLPS_026.37	1657C	10	rel:15E4C
-EXE_1658A	catalog		その他{wrap:01}ランク１４：両手持ちの魔太{wrap:01}鼓。{nl}技：{wrap:02}ファング・怒号{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	1658A	87	rel:15E50
+EXE_1658A	catalog	Other Rank 14: A magic drum that takes both hands.[n]Arts: Fang, War Cry, Triple Stab	その他{wrap:01}ランク１４：両手持ちの魔太{wrap:01}鼓。{nl}技：{wrap:02}ファング・怒号{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	1658A	87	rel:15E50
 EXE_165E5	catalog	Top Chef's Knife	名{wrap:01}シェフの包丁	SLPS_026.37	165E5	17	rel:15E54
-EXE_165FA	catalog		短剣{wrap:01}ランク１８：凄い切れ味の包{wrap:01}丁。{nl}技：ア{wrap:01}タック・幽霊船{nl}海竜	SLPS_026.37	165FA	71	rel:15E58
+EXE_165FA	catalog	Dagger Rank 18: A kitchen knife with an incredible edge.[n]Arts: Attack, Ghost Ship, Sea Dragon	短剣{wrap:01}ランク１８：凄い切れ味の包{wrap:01}丁。{nl}技：ア{wrap:01}タック・幽霊船{nl}海竜	SLPS_026.37	165FA	71	rel:15E58
 EXE_16645	catalog	War God's Spear	闘神の槍	SLPS_026.37	16645	8	rel:15E5C
-EXE_16651	catalog		槍{wrap:01}ランク１８：敵全てを貫く両手{wrap:01}槍。{nl}技：{wrap:02}ファング・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ガードブレイク・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	16651	125	rel:15E60
+EXE_16651	catalog	Spear Rank 18: Pierces all. Two-handed.[n]Arts: Fang, Triple Stab, Guard Break, Meditation	槍{wrap:01}ランク１８：敵全てを貫く両手{wrap:01}槍。{nl}技：{wrap:02}ファング・ス{wrap:01}リース{wrap:01}タッブ{nl}{wrap:01}ガードブレイク・メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	16651	125	rel:15E60
 EXE_166D2	catalog	Big Axe	{wrap:01}ビック{wrap:01}アックス	SLPS_026.37	166D2	20	rel:15E64
-EXE_166EA	catalog		鎌／斧{wrap:01}ランク１７：両手用の破壊戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}幽霊船	SLPS_026.37	166EA	85	rel:15E68
+EXE_166EA	catalog	Scythe/Axe Rank 17: A two-handed war axe built for destruction.[n]Arts: Attack, Counter, Ghost Ship	鎌／斧{wrap:01}ランク１７：両手用の破壊戦{wrap:01}斧。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}幽霊船	SLPS_026.37	166EA	85	rel:15E68
 EXE_16743	catalog	Cannon	大砲	SLPS_026.37	16743	4	rel:15E6C
-EXE_1674B	catalog		投擲{wrap:01}ランク１３：両手用で矢を連{wrap:01}射。{nl}技：{wrap:01}ハード{wrap:02}ショット・怒号{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	1674B	92	rel:15E70
+EXE_1674B	catalog	Thrown Rank 13: Two-handed. Fires arrows in rapid succession.[n]Arts: Hard Shot, War Cry, Lucifer	投擲{wrap:01}ランク１３：両手用で矢を連{wrap:01}射。{nl}技：{wrap:01}ハード{wrap:02}ショット・怒号{nl}{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	1674B	92	rel:15E70
 EXE_167AB	catalog	Dominatrix's Whip	女王様のムチ	SLPS_026.37	167AB	12	rel:15E74
-EXE_167BB	catalog		鞭{wrap:01}ランク１５：女王様愛用のム{wrap:01}チ。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ・怒号	SLPS_026.37	167BB	110	rel:15E78
+EXE_167BB	catalog	Whip Rank 15: Every dominatrix's favorite.[n]Arts: Attack, Second Star, Heat Slash, War Cry	鞭{wrap:01}ランク１５：女王様愛用のム{wrap:01}チ。{nl}技：ア{wrap:01}タック・セ{wrap:01}カンドス{wrap:01}ター{nl}{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ・怒号	SLPS_026.37	167BB	110	rel:15E78
 EXE_1682D	catalog	Bear Slayer	熊殺し	SLPS_026.37	1682D	6	rel:15E7C
-EXE_16837	catalog		篭手{wrap:01}ランク２０：破壊的威力の{wrap:01}爪。{nl}技：{wrap:01}エッジス{wrap:01}タッブ・怒号{nl}後ろに隠れる・{wrap:02}ファング	SLPS_026.37	16837	97	rel:15E80
+EXE_16837	catalog	Gauntlet Rank 20: Claws of ruinous power.[n]Arts: Edge Stab, War Cry, Hide Behind, Fang	篭手{wrap:01}ランク２０：破壊的威力の{wrap:01}爪。{nl}技：{wrap:01}エッジス{wrap:01}タッブ・怒号{nl}後ろに隠れる・{wrap:02}ファング	SLPS_026.37	16837	97	rel:15E80
 EXE_1689C	catalog	Earth Dragon Fang	地竜の牙	SLPS_026.37	1689C	8	rel:15E84
-EXE_168A8	catalog		剣{wrap:01}ランクなし：地竜の歯でできた{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}ジェノサイド{nl}ドラ{wrap:01}ゴンロア	SLPS_026.37	168A8	91	rel:15E88
+EXE_168A8	catalog	Sword, No Rank: A sword made from the tooth of an Earth Dragon.[n]Arts: Attack, Genocide, Dragon Roar	剣{wrap:01}ランクなし：地竜の歯でできた{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}ジェノサイド{nl}ドラ{wrap:01}ゴンロア	SLPS_026.37	168A8	91	rel:15E88
 EXE_16907	catalog	Fine Blade Aoi	名刀・葵	SLPS_026.37	16907	8	rel:15E8C
-EXE_16913	catalog		曲刀{wrap:01}ランクなし：美しく光る名{wrap:01}刀。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	16913	99	rel:15E90
+EXE_16913	catalog	Curved Sword, No Rank: A fine blade that gleams beautifully.[n]Arts: Attack, Misty Moon, Triple Stab	曲刀{wrap:01}ランクなし：美しく光る名{wrap:01}刀。{nl}技：ア{wrap:01}タック・ミス{wrap:01}ティ{wrap:02}ムーン{nl}ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	16913	99	rel:15E90
 EXE_16A5C	catalog	Small Shield	ス{wrap:01}モール{wrap:01}シールド	SLPS_026.37	16A5C	22	rel:16980
-EXE_16A76	catalog		盾{wrap:01}ランク１：軽量な小型の{wrap:01}盾。{nl}技：{wrap:01}ガード{nl}	SLPS_026.37	16A76	51	rel:16984
+EXE_16A76	catalog	Shield Rank 1: A small, lightweight shield.[n]Arts: Guard	盾{wrap:01}ランク１：軽量な小型の{wrap:01}盾。{nl}技：{wrap:01}ガード{nl}	SLPS_026.37	16A76	51	rel:16984
 EXE_16AAD	catalog	Buckler	{wrap:01}バック{wrap:01}ラー	SLPS_026.37	16AAD	16	rel:16988
-EXE_16AC1	catalog		盾{wrap:01}ランク１：木製の小型の{wrap:01}盾。{nl}技：{wrap:01}ガード{nl}	SLPS_026.37	16AC1	51	rel:1698C
+EXE_16AC1	catalog	Shield Rank 1: A small wooden shield.[n]Arts: Guard	盾{wrap:01}ランク１：木製の小型の{wrap:01}盾。{nl}技：{wrap:01}ガード{nl}	SLPS_026.37	16AC1	51	rel:1698C
 EXE_16AF8	catalog	Round Shield	ラ{wrap:01}ウンド{wrap:01}シールド	SLPS_026.37	16AF8	22	rel:16990
-EXE_16B12	catalog		盾{wrap:01}ランク２：籐製の{wrap:01}盾。衝撃を吸{wrap:01}収。{nl}技：{wrap:01}ガード{nl}	SLPS_026.37	16B12	60	rel:16994
+EXE_16B12	catalog	Shield Rank 2: A rattan shield. Absorbs impact.[n]Arts: Guard	盾{wrap:01}ランク２：籐製の{wrap:01}盾。衝撃を吸{wrap:01}収。{nl}技：{wrap:01}ガード{nl}	SLPS_026.37	16B12	60	rel:16994
 EXE_16B52	catalog	Kite Shield	カイト{wrap:01}シールド	SLPS_026.37	16B52	17	rel:16998
-EXE_16B67	catalog		盾{wrap:01}ランク２：逆三角形の鉄製{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	16B67	73	rel:1699C
+EXE_16B67	catalog	Shield Rank 2: An iron shield shaped like an upside-down triangle.[n]Arts: Guard, Hard Guard	盾{wrap:01}ランク２：逆三角形の鉄製{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	16B67	73	rel:1699C
 EXE_16BB4	catalog	Tower Shield	タ{wrap:01}ワー{wrap:01}シールド	SLPS_026.37	16BB4	20	rel:169A0
-EXE_16BCC	catalog		盾{wrap:01}ランク２：長方形の大{wrap:01}盾。{nl}技：{wrap:01}ガード・ペイ{wrap:02}シャンス{nl}	SLPS_026.37	16BCC	66	rel:169A4
+EXE_16BCC	catalog	Shield Rank 2: A large rectangular shield.[n]Arts: Guard, Patience	盾{wrap:01}ランク２：長方形の大{wrap:01}盾。{nl}技：{wrap:01}ガード・ペイ{wrap:02}シャンス{nl}	SLPS_026.37	16BCC	66	rel:169A4
 EXE_16C12	catalog	Heater Shield	{wrap:01}ヒー{wrap:01}ター{wrap:01}シールド	SLPS_026.37	16C12	25	rel:169A8
-EXE_16C2F	catalog		盾{wrap:01}ランク１：騎士専用の小型{wrap:01}盾。{nl}技：{wrap:01}ガード・後ろに隠れる{nl}	SLPS_026.37	16C2F	67	rel:169AC
+EXE_16C2F	catalog	Shield Rank 1: A small shield made just for knights.[n]Arts: Guard, Hide Behind	盾{wrap:01}ランク１：騎士専用の小型{wrap:01}盾。{nl}技：{wrap:01}ガード・後ろに隠れる{nl}	SLPS_026.37	16C2F	67	rel:169AC
 EXE_16C76	catalog	Dragon Shield	ドラ{wrap:01}ゴン{wrap:01}シールド	SLPS_026.37	16C76	22	rel:169B0
-EXE_16C90	catalog		盾{wrap:01}ランク７：戦闘中最大ＨＰが上{wrap:01}昇。{nl}技：{wrap:01}ハード{wrap:01}ガード・マ{wrap:01}ジック{wrap:01}ガード{nl}セルダム	SLPS_026.37	16C90	96	rel:169B4
+EXE_16C90	catalog	Shield Rank 7: Maximum HP rises in battle.[n]Arts: Hard Guard, Magic Guard, Seldom	盾{wrap:01}ランク７：戦闘中最大ＨＰが上{wrap:01}昇。{nl}技：{wrap:01}ハード{wrap:01}ガード・マ{wrap:01}ジック{wrap:01}ガード{nl}セルダム	SLPS_026.37	16C90	96	rel:169B4
 EXE_16CF4	catalog	Shell Shield	甲羅の盾	SLPS_026.37	16CF4	8	rel:169B8
-EXE_16D00	catalog		盾{wrap:01}ランク２：甲羅を材料にした{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}ペイ{wrap:02}シャンス	SLPS_026.37	16D00	95	rel:169BC
+EXE_16D00	catalog	Shield Rank 2: A shield made out of shell.[n]Arts: Guard, Shine Guard, Patience	盾{wrap:01}ランク２：甲羅を材料にした{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}ペイ{wrap:02}シャンス	SLPS_026.37	16D00	95	rel:169BC
 EXE_16D63	catalog	Crest Shield	紋章の盾	SLPS_026.37	16D63	8	rel:169C0
-EXE_16D6F	catalog		盾{wrap:01}ランク６：神の紋章を記した{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}{wrap:01}ハード{wrap:01}ガード・後ろに隠れる	SLPS_026.37	16D6F	119	rel:169C4
+EXE_16D6F	catalog	Shield Rank 6: Marked with a divine crest.[n]Arts: Counter, Shine Guard, Hard Guard, Hide Behind	盾{wrap:01}ランク６：神の紋章を記した{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}{wrap:01}ハード{wrap:01}ガード・後ろに隠れる	SLPS_026.37	16D6F	119	rel:169C4
 EXE_16DEA	catalog	Gold Shield	{wrap:01}ゴールド{wrap:01}シールド	SLPS_026.37	16DEA	22	rel:169C8
-EXE_16E04	catalog		盾{wrap:01}ランク３：貴族が金で作らせた{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	16E04	77	rel:169CC
+EXE_16E04	catalog	Shield Rank 3: A shield that nobles had made out of gold.[n]Arts: Guard, Hard Guard	盾{wrap:01}ランク３：貴族が金で作らせた{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	16E04	77	rel:169CC
 EXE_16E55	catalog	Battle Umbrella	バトル{wrap:01}アンブレラ	SLPS_026.37	16E55	19	rel:169D0
-EXE_16E6C	catalog		盾{wrap:01}ランク３：水に耐性を持つ戦闘{wrap:01}傘。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	16E6C	97	rel:169D4
+EXE_16E6C	catalog	Shield Rank 3: A combat umbrella that resists water.[n]Arts: Attack, Counter, Edge Stab	盾{wrap:01}ランク３：水に耐性を持つ戦闘{wrap:01}傘。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	16E6C	97	rel:169D4
 EXE_16ED1	catalog	Mirror Shield	ミ{wrap:01}ラー{wrap:01}シールド	SLPS_026.37	16ED1	20	rel:169D8
-EXE_16EE9	catalog		盾{wrap:01}ランク３：魔法を跳ね返す鏡の{wrap:01}盾。{nl}技：{wrap:01}ガード・ナイト{wrap:01}ヴィ{wrap:02}ジョン{nl}マ{wrap:01}ジック{wrap:01}ガード	SLPS_026.37	16EE9	101	rel:169DC
+EXE_16EE9	catalog	Shield Rank 3: A mirrored shield that reflects magic.[n]Arts: Guard, Night Vision, Magic Guard	盾{wrap:01}ランク３：魔法を跳ね返す鏡の{wrap:01}盾。{nl}技：{wrap:01}ガード・ナイト{wrap:01}ヴィ{wrap:02}ジョン{nl}マ{wrap:01}ジック{wrap:01}ガード	SLPS_026.37	16EE9	101	rel:169DC
 EXE_16F52	catalog	Crystal Shield	水晶の盾	SLPS_026.37	16F52	8	rel:169E0
-EXE_16F5E	catalog		盾{wrap:01}ランク６：戦闘中最大ＥＰが上{wrap:01}昇。{nl}技：カ{wrap:01}ウン{wrap:01}ター・マ{wrap:01}ジック{wrap:01}ガード{nl}セルダム・ナイト{wrap:01}ヴィ{wrap:02}ジョン	SLPS_026.37	16F5E	118	rel:169E4
+EXE_16F5E	catalog	Shield Rank 6: Maximum EP rises in battle.[n]Arts: Counter, Magic Guard, Seldom, Night Vision	盾{wrap:01}ランク６：戦闘中最大ＥＰが上{wrap:01}昇。{nl}技：カ{wrap:01}ウン{wrap:01}ター・マ{wrap:01}ジック{wrap:01}ガード{nl}セルダム・ナイト{wrap:01}ヴィ{wrap:02}ジョン	SLPS_026.37	16F5E	118	rel:169E4
 EXE_16FD8	catalog	Horn Shield	{wrap:02}ホーン{wrap:01}シールド	SLPS_026.37	16FD8	20	rel:169E8
-EXE_16FF0	catalog		盾{wrap:01}ランク４：動物の角を用いた{wrap:01}盾。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}	SLPS_026.37	16FF0	75	rel:169EC
+EXE_16FF0	catalog	Shield Rank 4: A shield made with animal horns.[n]Arts: Attack, Counter	盾{wrap:01}ランク４：動物の角を用いた{wrap:01}盾。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}	SLPS_026.37	16FF0	75	rel:169EC
 EXE_1703F	catalog	Stone Shield	ス{wrap:02}トーン{wrap:01}シールド	SLPS_026.37	1703F	22	rel:169F0
-EXE_17059	catalog		盾{wrap:01}ランク５：地に耐性を持つ重い{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	17059	77	rel:169F4
+EXE_17059	catalog	Shield Rank 5: A heavy shield that resists earth.[n]Arts: Guard, Hard Guard	盾{wrap:01}ランク５：地に耐性を持つ重い{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	17059	77	rel:169F4
 EXE_170AA	catalog	Oily Shield	オイ{wrap:01}リー{wrap:01}シールド	SLPS_026.37	170AA	22	rel:169F8
-EXE_170C4	catalog		盾{wrap:01}ランク３：油で攻撃を受け流す{wrap:01}盾。{nl}技：{wrap:01}ガード・ナイト{wrap:01}ヴィ{wrap:02}ジョン{nl}後ろに隠れる	SLPS_026.37	170C4	93	rel:169FC
+EXE_170C4	catalog	Shield Rank 3: A shield whose oil makes attacks slide right off.[n]Arts: Guard, Night Vision, Hide Behind	盾{wrap:01}ランク３：油で攻撃を受け流す{wrap:01}盾。{nl}技：{wrap:01}ガード・ナイト{wrap:01}ヴィ{wrap:02}ジョン{nl}後ろに隠れる	SLPS_026.37	170C4	93	rel:169FC
 EXE_17125	catalog	Matador's Muleta	闘牛士のムレタ	SLPS_026.37	17125	14	rel:16A00
-EXE_17137	catalog		盾{wrap:01}ランク３：火に耐性を持つ布製の{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・ア{wrap:01}ヴォイ{wrap:02}ディング{nl}{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	17137	110	rel:16A04
+EXE_17137	catalog	Shield Rank 3: A cloth shield that resists fire.[n]Arts: Counter, Avoiding, Edge Stab	盾{wrap:01}ランク３：火に耐性を持つ布製の{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・ア{wrap:01}ヴォイ{wrap:02}ディング{nl}{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	17137	110	rel:16A04
 EXE_171A9	catalog	Shoulder Shield	{wrap:01}ショルダ{wrap:01}シールド	SLPS_026.37	171A9	22	rel:16A08
-EXE_171C3	catalog		盾{wrap:01}ランク２：肩当てと合体させた{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・ア{wrap:01}ヴォイ{wrap:02}ディング{nl}夢の島	SLPS_026.37	171C3	94	rel:16A0C
+EXE_171C3	catalog	Shield Rank 2: A shield and shoulder guard rolled into one.[n]Arts: Counter, Avoiding, Isle of Dreams	盾{wrap:01}ランク２：肩当てと合体させた{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・ア{wrap:01}ヴォイ{wrap:02}ディング{nl}夢の島	SLPS_026.37	171C3	94	rel:16A0C
 EXE_17225	catalog	Dustpan	ダスト{wrap:01}パン	SLPS_026.37	17225	13	rel:16A10
-EXE_17236	catalog		盾{wrap:01}ランク１：鉄製のちりと{wrap:01}り。{nl}技：{wrap:01}ガード・カ{wrap:01}ウン{wrap:01}ター{nl}後ろに隠れる	SLPS_026.37	17236	81	rel:16A14
+EXE_17236	catalog	Shield Rank 1: An iron dustpan.[n]Arts: Guard, Counter, Hide Behind	盾{wrap:01}ランク１：鉄製のちりと{wrap:01}り。{nl}技：{wrap:01}ガード・カ{wrap:01}ウン{wrap:01}ター{nl}後ろに隠れる	SLPS_026.37	17236	81	rel:16A14
 EXE_1728B	catalog	Frying Pan	フライ{wrap:01}パン	SLPS_026.37	1728B	13	rel:16A18
-EXE_1729C	catalog		盾{wrap:01}ランク１：火に耐性を持つ調理用{wrap:01}具。{nl}技：{wrap:01}ガード・ペイ{wrap:02}シャンス{nl}	SLPS_026.37	1729C	76	rel:16A1C
+EXE_1729C	catalog	Shield Rank 1: A cooking utensil that resists fire.[n]Arts: Guard, Patience	盾{wrap:01}ランク１：火に耐性を持つ調理用{wrap:01}具。{nl}技：{wrap:01}ガード・ペイ{wrap:02}シャンス{nl}	SLPS_026.37	1729C	76	rel:16A1C
 EXE_172EC	catalog	Hoplon	ホプ{wrap:01}ロン	SLPS_026.37	172EC	11	rel:16A20
-EXE_172FB	catalog		盾{wrap:01}ランク３：木製の大きな丸い{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	172FB	75	rel:16A24
+EXE_172FB	catalog	Shield Rank 3: A big, round wooden shield.[n]Arts: Guard, Hard Guard	盾{wrap:01}ランク３：木製の大きな丸い{wrap:01}盾。{nl}技：{wrap:01}ガード・{wrap:01}ハード{wrap:01}ガード{nl}	SLPS_026.37	172FB	75	rel:16A24
 EXE_1734A	catalog	Wheel Shield	ホ{wrap:01}イール{wrap:01}シールド	SLPS_026.37	1734A	22	rel:16A28
-EXE_17364	catalog		盾{wrap:01}ランク３：馬車の車輪でできた{wrap:01}盾。{nl}技：{wrap:01}ガード・セルダム{nl}後ろに隠れる	SLPS_026.37	17364	79	rel:16A2C
+EXE_17364	catalog	Shield Rank 3: A shield made from a carriage wheel.[n]Arts: Guard, Seldom, Hide Behind	盾{wrap:01}ランク３：馬車の車輪でできた{wrap:01}盾。{nl}技：{wrap:01}ガード・セルダム{nl}後ろに隠れる	SLPS_026.37	17364	79	rel:16A2C
 EXE_173B7	catalog	Mask Shield	マスク{wrap:01}シールド	SLPS_026.37	173B7	17	rel:16A30
-EXE_173CC	catalog		盾{wrap:01}ランク６：特殊攻撃を回{wrap:01}避。{nl}技：{wrap:01}ガード・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}	SLPS_026.37	173CC	76	rel:16A34
+EXE_173CC	catalog	Shield Rank 6: Evades special attacks.[n]Arts: Guard, Shine Guard	盾{wrap:01}ランク６：特殊攻撃を回{wrap:01}避。{nl}技：{wrap:01}ガード・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}	SLPS_026.37	173CC	76	rel:16A34
 EXE_1741C	catalog	Lion Head	ライ{wrap:01}オン{wrap:01}ヘッド	SLPS_026.37	1741C	20	rel:16A38
-EXE_17434	catalog		盾{wrap:01}ランク６：麻痺耐性を持つ獅子顔の{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}{wrap:02}ファング	SLPS_026.37	17434	104	rel:16A3C
+EXE_17434	catalog	Shield Rank 6: A lion-faced shield that resists paralysis.[n]Arts: Counter, Shine Guard, Fang	盾{wrap:01}ランク６：麻痺耐性を持つ獅子顔の{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・{wrap:01}シャ{wrap:01}イン{wrap:01}ガード{nl}{wrap:02}ファング	SLPS_026.37	17434	104	rel:16A3C
 EXE_174A0	catalog	Big Yo-Yo	{wrap:01}ビッグ{wrap:01}ヨー{wrap:01}ヨー	SLPS_026.37	174A0	23	rel:16A40
-EXE_174BB	catalog		盾{wrap:01}ランク３：攻撃にも最適な円形{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・ペイ{wrap:02}シャンス{nl}{wrap:01}ハード{wrap:02}ショット・デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	174BB	123	rel:16A44
+EXE_174BB	catalog	Shield Rank 3: A disc fit for offense too.[n]Arts: Counter, Patience, Hard Shot, Death Flicker	盾{wrap:01}ランク３：攻撃にも最適な円形{wrap:01}盾。{nl}技：カ{wrap:01}ウン{wrap:01}ター・ペイ{wrap:02}シャンス{nl}{wrap:01}ハード{wrap:02}ショット・デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	174BB	123	rel:16A44
 EXE_1753A	catalog	Metal Washtub	金ダライ	SLPS_026.37	1753A	8	rel:16A48
-EXE_17546	catalog		盾{wrap:01}ランク５：眠{wrap:01}り、混乱に耐性を持{wrap:01}つ。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}	SLPS_026.37	17546	82	rel:16A4C
+EXE_17546	catalog	Shield Rank 5: Resists sleep and confusion.[n]Arts: Attack, Counter	盾{wrap:01}ランク５：眠{wrap:01}り、混乱に耐性を持{wrap:01}つ。{nl}技：ア{wrap:01}タック・カ{wrap:01}ウン{wrap:01}ター{nl}	SLPS_026.37	17546	82	rel:16A4C
 EXE_1759C	catalog	Heavy Shield	ヘ{wrap:01}ビー{wrap:01}シールド	SLPS_026.37	1759C	20	rel:16A50
-EXE_175B4	catalog		盾{wrap:01}ランク６：防御重視の鉄塊の{wrap:01}盾。{nl}技：{wrap:01}ガード・マ{wrap:01}ジック{wrap:01}ガード{nl}{wrap:01}ワン{wrap:02}フォー{wrap:01}オール・ペイ{wrap:02}シャンス	SLPS_026.37	175B4	119	rel:16A54
+EXE_175B4	catalog	Shield Rank 6: Solid iron, all defense.[n]Arts: Guard, Magic Guard, One for All, Patience	盾{wrap:01}ランク６：防御重視の鉄塊の{wrap:01}盾。{nl}技：{wrap:01}ガード・マ{wrap:01}ジック{wrap:01}ガード{nl}{wrap:01}ワン{wrap:02}フォー{wrap:01}オール・ペイ{wrap:02}シャンス	SLPS_026.37	175B4	119	rel:16A54
 EXE_177A8	catalog	Leather Armor	レ{wrap:01}ザー{wrap:01}アー{wrap:01}マー	SLPS_026.37	177A8	23	rel:17634
-EXE_177C3	catalog		皮の{wrap:01}鎧。薄いので胴の動きを制限しないが防御効果は低{wrap:01}い。	SLPS_026.37	177C3	60	rel:17638
+EXE_177C3	catalog	Leather armor. It is thin, so it doesn't restrict your movement, but it offers little protection.	皮の{wrap:01}鎧。薄いので胴の動きを制限しないが防御効果は低{wrap:01}い。	SLPS_026.37	177C3	60	rel:17638
 EXE_17803	catalog	Clothes	服	SLPS_026.37	17803	2	rel:1763C
-EXE_17809	catalog		人々が日常生活で着用している{wrap:01}服。	SLPS_026.37	17809	35	rel:17640
+EXE_17809	catalog	The clothes people wear in everyday life.	人々が日常生活で着用している{wrap:01}服。	SLPS_026.37	17809	35	rel:17640
 EXE_17830	catalog	Gold Hairpin	金の髪飾り	SLPS_026.37	17830	10	rel:17644
-EXE_1783E	catalog		女性が髪を飾るための{wrap:01}物。火に耐性を持{wrap:01}つ。	SLPS_026.37	1783E	46	rel:17648
+EXE_1783E	catalog	An ornament for a woman's hair. Resists fire.	女性が髪を飾るための{wrap:01}物。火に耐性を持{wrap:01}つ。	SLPS_026.37	1783E	46	rel:17648
 EXE_17870	catalog	Cooking Pot	鍋	SLPS_026.37	17870	2	rel:1764C
-EXE_17876	catalog		調理道具だ{wrap:01}が、頭にかぶることもでき{wrap:01}る？　火と混乱に耐性を持{wrap:01}つ。	SLPS_026.37	17876	71	rel:17650
+EXE_17876	catalog	It's a cooking tool, but maybe you can wear it on your head, too? Resists fire and confusion.	調理道具だ{wrap:01}が、頭にかぶることもでき{wrap:01}る？　火と混乱に耐性を持{wrap:01}つ。	SLPS_026.37	17876	71	rel:17650
 EXE_178C1	catalog	Headband	額あて	SLPS_026.37	178C1	6	rel:17654
-EXE_178CB	catalog		額だけを{wrap:01}ガードす{wrap:01}る、お粗末な防{wrap:01}具。	SLPS_026.37	178CB	43	rel:17658
+EXE_178CB	catalog	Shoddy armor that protects nothing but the forehead.	額だけを{wrap:01}ガードす{wrap:01}る、お粗末な防{wrap:01}具。	SLPS_026.37	178CB	43	rel:17658
 EXE_178FA	catalog	Great Headband	グ{wrap:01}レートな額あて	SLPS_026.37	178FA	19	rel:1765C
-EXE_17911	catalog		額あてを豪華にした{wrap:01}物。防御力は期待できない{wrap:01}が、地の攻撃を無効化す{wrap:01}る。	SLPS_026.37	17911	77	rel:17660
+EXE_17911	catalog	A fancier headband. Don't expect much Defense, but it nullifies earth attacks.	額あてを豪華にした{wrap:01}物。防御力は期待できない{wrap:01}が、地の攻撃を無効化す{wrap:01}る。	SLPS_026.37	17911	77	rel:17660
 EXE_17962	catalog	Power of White	白の力	SLPS_026.37	17962	6	rel:17664
-EXE_1796C	catalog		白く神秘的な彫刻が施された腕{wrap:01}輪。戦闘中最大ＥＰが上昇{wrap:01}し、毎{wrap:02}ターンＨＰが回復す{wrap:01}る。	SLPS_026.37	1796C	92	rel:17668
+EXE_1796C	catalog	A white bracelet with mystic carvings. Maximum EP rises in battle, and HP recovers every turn.	白く神秘的な彫刻が施された腕{wrap:01}輪。戦闘中最大ＥＰが上昇{wrap:01}し、毎{wrap:02}ターンＨＰが回復す{wrap:01}る。	SLPS_026.37	1796C	92	rel:17668
 EXE_179CC	catalog	Wood Armor	{wrap:01}ウッド{wrap:01}アー{wrap:01}マー	SLPS_026.37	179CC	23	rel:1766C
-EXE_179E7	catalog		木を材質に{wrap:01}作った{wrap:01}鎧。防御はあまり期待できな{wrap:01}い。地に耐性を持つ{wrap:01}が、火に弱{wrap:01}い。	SLPS_026.37	179E7	89	rel:17670
+EXE_179E7	catalog	Armor made of wood. Don't expect much protection. Resists earth, but weak to fire.	木を材質に{wrap:01}作った{wrap:01}鎧。防御はあまり期待できな{wrap:01}い。地に耐性を持つ{wrap:01}が、火に弱{wrap:01}い。	SLPS_026.37	179E7	89	rel:17670
 EXE_17A44	catalog	Stone Armor	ス{wrap:02}トーン{wrap:01}アー{wrap:01}マー	SLPS_026.37	17A44	25	rel:17674
-EXE_17A61	catalog		石を材質に{wrap:01}作った{wrap:01}鎧。結構重く動きづら{wrap:01}い。地に耐性を持つ{wrap:01}が、風に弱{wrap:01}い。	SLPS_026.37	17A61	83	rel:17678
+EXE_17A61	catalog	Armor made of stone. Pretty heavy and hard to move in. Resists earth, but weak to wind.	石を材質に{wrap:01}作った{wrap:01}鎧。結構重く動きづら{wrap:01}い。地に耐性を持つ{wrap:01}が、風に弱{wrap:01}い。	SLPS_026.37	17A61	83	rel:17678
 EXE_17AB8	catalog	Naked King	ネイ{wrap:01}キッド{wrap:01}キング	SLPS_026.37	17AB8	22	rel:1767C
-EXE_17AD2	catalog		馬鹿には見えないといわれる{wrap:01}服。	SLPS_026.37	17AD2	33	rel:17680
+EXE_17AD2	catalog	They say fools cannot see these clothes.	馬鹿には見えないといわれる{wrap:01}服。	SLPS_026.37	17AD2	33	rel:17680
 EXE_17AF7	catalog	Samurai Armor	武者鎧	SLPS_026.37	17AF7	6	rel:17684
-EXE_17B01	catalog		東洋の島国の兵士が身につける{wrap:01}鎧。戦闘中最大ＨＰが上{wrap:01}昇。	SLPS_026.37	17B01	60	rel:17688
+EXE_17B01	catalog	Armor worn by the soldiers of an island nation in the East. Maximum HP rises in battle.	東洋の島国の兵士が身につける{wrap:01}鎧。戦闘中最大ＨＰが上{wrap:01}昇。	SLPS_026.37	17B01	60	rel:17688
 EXE_17B41	catalog	Chain Mail	{wrap:01}チェ{wrap:01}インメイル	SLPS_026.37	17B41	20	rel:1768C
-EXE_17B59	catalog		動きやすく使いやすい鎖の{wrap:01}鎧。	SLPS_026.37	17B59	31	rel:17690
+EXE_17B59	catalog	Chain armor that is easy to move in and easy to use.	動きやすく使いやすい鎖の{wrap:01}鎧。	SLPS_026.37	17B59	31	rel:17690
 EXE_17B7C	catalog	Plate Armor	プ{wrap:01}レート{wrap:01}アー{wrap:01}マー	SLPS_026.37	17B7C	25	rel:17694
-EXE_17B99	catalog		金属板で{wrap:01}すっぽりと体を{wrap:01}覆った{wrap:01}鎧。	SLPS_026.37	17B99	41	rel:17698
+EXE_17B99	catalog	Armor that covers the entire body in metal plates.	金属板で{wrap:01}すっぽりと体を{wrap:01}覆った{wrap:01}鎧。	SLPS_026.37	17B99	41	rel:17698
 EXE_17BC6	catalog	Scale Armor	スケイル{wrap:01}アー{wrap:01}マー	SLPS_026.37	17BC6	22	rel:1769C
-EXE_17BE0	catalog		硬い材料を板にしてつなぎ合せた{wrap:01}鎧。見た目{wrap:01}は、鱗のように見え{wrap:01}る。	SLPS_026.37	17BE0	71	rel:176A0
+EXE_17BE0	catalog	Armor made by linking plates of hard material together. It looks just like scales.	硬い材料を板にしてつなぎ合せた{wrap:01}鎧。見た目{wrap:01}は、鱗のように見え{wrap:01}る。	SLPS_026.37	17BE0	71	rel:176A0
 EXE_17C2B	catalog	Great Tree Armor	大樹の鎧	SLPS_026.37	17C2B	8	rel:176A4
-EXE_17C37	catalog		魔法の文様が彫り込まれた木の{wrap:01}鎧。魔法を跳ね返すことができ{wrap:01}る。	SLPS_026.37	17C37	66	rel:176A8
+EXE_17C37	catalog	Wooden armor carved with magic patterns. It can reflect magic.	魔法の文様が彫り込まれた木の{wrap:01}鎧。魔法を跳ね返すことができ{wrap:01}る。	SLPS_026.37	17C37	66	rel:176A8
 EXE_17C7D	catalog	Dragon Armor	ドラ{wrap:01}ゴン{wrap:01}アー{wrap:01}マー	SLPS_026.37	17C7D	25	rel:176AC
-EXE_17C9A	catalog		ドラ{wrap:01}ゴンの鱗から作り出した{wrap:01}鎧。戦闘中ＨＰの上限が上昇{wrap:01}し、全ての属性に耐性を持{wrap:01}つ。	SLPS_026.37	17C9A	92	rel:176B0
+EXE_17C9A	catalog	Armor made from dragon scales. Maximum HP rises in battle, and it resists every element.	ドラ{wrap:01}ゴンの鱗から作り出した{wrap:01}鎧。戦闘中ＨＰの上限が上昇{wrap:01}し、全ての属性に耐性を持{wrap:01}つ。	SLPS_026.37	17C9A	92	rel:176B0
 EXE_17CFA	catalog	Bone Armor	{wrap:02}ボーン{wrap:01}アー{wrap:01}マー	SLPS_026.37	17CFA	23	rel:176B4
-EXE_17D15	catalog		獣の骨から作り出した{wrap:01}鎧。{wrap:01}毒、地に耐性を持ち火に弱{wrap:01}い。	SLPS_026.37	17D15	61	rel:176B8
+EXE_17D15	catalog	Armor made from animal bones. Resists poison and earth, but weak to fire.	獣の骨から作り出した{wrap:01}鎧。{wrap:01}毒、地に耐性を持ち火に弱{wrap:01}い。	SLPS_026.37	17D15	61	rel:176B8
 EXE_17D56	catalog	Demon Mail	{wrap:01}デー{wrap:01}モンメイル	SLPS_026.37	17D56	20	rel:176BC
-EXE_17D6E	catalog		悪魔の加護が憑いた{wrap:01}鎧。戦闘中毒の効果を受ける{wrap:01}が、物理的効果以外は受け付けな{wrap:01}い。	SLPS_026.37	17D6E	87	rel:176C0
+EXE_17D6E	catalog	Armor with a demon's blessing. You are poisoned in battle, but immune to everything except physical effects.	悪魔の加護が憑いた{wrap:01}鎧。戦闘中毒の効果を受ける{wrap:01}が、物理的効果以外は受け付けな{wrap:01}い。	SLPS_026.37	17D6E	87	rel:176C0
 EXE_17DC9	catalog	Gold Mail	{wrap:01}ゴールドメイル	SLPS_026.37	17DC9	17	rel:176C4
 EXE_17DDE	catalog	Armor a noble had crafted from solid gold.	貴族が金を元に{wrap:01}作った黄金の{wrap:01}鎧。	SLPS_026.37	17DDE	36	rel:176C8
 EXE_17E06	catalog	Heavy Armor	ヘ{wrap:01}ビー{wrap:01}アー{wrap:01}マー	SLPS_026.37	17E06	23	rel:176CC
-EXE_17E21	catalog		防御力しか考慮していない{wrap:01}鎧。かなり重{wrap:01}い。	SLPS_026.37	17E21	46	rel:176D0
+EXE_17E21	catalog	Armor designed for Defense and nothing else. Quite heavy.	防御力しか考慮していない{wrap:01}鎧。かなり重{wrap:01}い。	SLPS_026.37	17E21	46	rel:176D0
 EXE_17E53	catalog	Angel Armor	天使の鎧	SLPS_026.37	17E53	8	rel:176D4
-EXE_17E5F	catalog		背中に翼が付いたように錯覚してしまう軽い{wrap:01}鎧。	SLPS_026.37	17E5F	47	rel:176D8
+EXE_17E5F	catalog	Armor so light, you would swear you had wings on your back.	背中に翼が付いたように錯覚してしまう軽い{wrap:01}鎧。	SLPS_026.37	17E5F	47	rel:176D8
 EXE_17E92	catalog	Star Armor	ス{wrap:01}ター{wrap:01}アー{wrap:01}マー	SLPS_026.37	17E92	23	rel:176DC
-EXE_17EAD	catalog		天空より落ちてきた謎の鉱物を加工{wrap:01}し、鎧に仕立て上げたも{wrap:01}の。状態異常に耐性を持{wrap:01}つ。	SLPS_026.37	17EAD	89	rel:176E0
+EXE_17EAD	catalog	Armor forged from a mysterious mineral that fell from the sky. Resists status ailments.	天空より落ちてきた謎の鉱物を加工{wrap:01}し、鎧に仕立て上げたも{wrap:01}の。状態異常に耐性を持{wrap:01}つ。	SLPS_026.37	17EAD	89	rel:176E0
 EXE_17F0A	catalog	Flame Mail	フレイムメイル	SLPS_026.37	17F0A	14	rel:176E4
-EXE_17F1C	catalog		火の神が宿る魔法の{wrap:01}鎧。火属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F1C	56	rel:176E8
+EXE_17F1C	catalog	Magic armor, home to the god of fire. Immune to fire attacks.	火の神が宿る魔法の{wrap:01}鎧。火属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F1C	56	rel:176E8
 EXE_17F58	catalog	Ice Mail	アイスメイル	SLPS_026.37	17F58	12	rel:176EC
-EXE_17F68	catalog		水の神が宿る氷魔法の{wrap:01}鎧。水属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F68	58	rel:176F0
+EXE_17F68	catalog	Armor of ice magic, home to the god of water. Immune to water attacks.	水の神が宿る氷魔法の{wrap:01}鎧。水属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17F68	58	rel:176F0
 EXE_17FA6	catalog	Wind Armor	{wrap:02}ウィンド{wrap:01}アー{wrap:01}マー	SLPS_026.37	17FA6	25	rel:176F4
-EXE_17FC3	catalog		鎧の周りを常に風が取り巻く魔法の{wrap:01}鎧。風属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17FC3	70	rel:176F8
+EXE_17FC3	catalog	Magic armor always wrapped in swirling wind. Immune to wind attacks.	鎧の周りを常に風が取り巻く魔法の{wrap:01}鎧。風属性の攻撃を受け付けな{wrap:01}い。	SLPS_026.37	17FC3	70	rel:176F8
 EXE_1800D	catalog	Cuirassier	{wrap:01}キュイ{wrap:01}ラッ{wrap:01}サー	SLPS_026.37	1800D	23	rel:176FC
-EXE_18028	catalog		ヘ{wrap:01}ビー{wrap:01}アー{wrap:01}マーの防御力を残しつつ軽量化した{wrap:01}鎧。	SLPS_026.37	18028	58	rel:17700
+EXE_18028	catalog	Armor with the Defense of Heavy Armor, but made lighter.	ヘ{wrap:01}ビー{wrap:01}アー{wrap:01}マーの防御力を残しつつ軽量化した{wrap:01}鎧。	SLPS_026.37	18028	58	rel:17700
 EXE_18066	catalog	Shell Armor	甲羅の鎧	SLPS_026.37	18066	8	rel:17704
-EXE_18072	catalog		動物たちの甲羅を用いた{wrap:01}鎧。水に耐性を持ち火に弱{wrap:01}い。	SLPS_026.37	18072	56	rel:17708
+EXE_18072	catalog	Armor made from animal shells. Resists water, but weak to fire.	動物たちの甲羅を用いた{wrap:01}鎧。水に耐性を持ち火に弱{wrap:01}い。	SLPS_026.37	18072	56	rel:17708
 EXE_180AE	catalog	Silver Mail	シル{wrap:01}バーメイル	SLPS_026.37	180AE	17	rel:1770C
-EXE_180C3	catalog		銀を素材に{wrap:01}作った{wrap:01}鎧。強度はかなりのも{wrap:01}の。	SLPS_026.37	180C3	49	rel:17710
+EXE_180C3	catalog	Armor made of silver. It is remarkably strong.	銀を素材に{wrap:01}作った{wrap:01}鎧。強度はかなりのも{wrap:01}の。	SLPS_026.37	180C3	49	rel:17710
 EXE_180F8	catalog	Hero's Cloak	英雄の{wrap:01}マント	SLPS_026.37	180F8	15	rel:17714
-EXE_1810B	catalog		伝説の英雄が使用した{wrap:01}マン{wrap:01}ト。たまに相手の攻撃を見切{wrap:01}る。	SLPS_026.37	1810B	63	rel:17718
+EXE_1810B	catalog	The cloak of a legendary hero. Sometimes sees right through an enemy's attack.	伝説の英雄が使用した{wrap:01}マン{wrap:01}ト。たまに相手の攻撃を見切{wrap:01}る。	SLPS_026.37	1810B	63	rel:17718
 EXE_1814E	catalog	Ancient Armor	太古の鎧	SLPS_026.37	1814E	8	rel:1771C
-EXE_1815A	catalog		遺跡から出土した{wrap:01}鎧。太古の力でＨＰが回復す{wrap:01}る。	SLPS_026.37	1815A	52	rel:17720
+EXE_1815A	catalog	Armor unearthed from some ruins. Its ancient power restores HP.	遺跡から出土した{wrap:01}鎧。太古の力でＨＰが回復す{wrap:01}る。	SLPS_026.37	1815A	52	rel:17720
 EXE_18192	catalog	Knight Armor	ナイト{wrap:01}アー{wrap:01}マー	SLPS_026.37	18192	20	rel:17724
-EXE_181AA	catalog		ナイトが使用しやすいように考慮してある{wrap:01}鎧。	SLPS_026.37	181AA	45	rel:17728
+EXE_181AA	catalog	Armor designed to be easy for knights to use.	ナイトが使用しやすいように考慮してある{wrap:01}鎧。	SLPS_026.37	181AA	45	rel:17728
 EXE_181DB	catalog	Cinderella Dress	{wrap:01}シンデレラドレス	SLPS_026.37	181DB	19	rel:1772C
-EXE_181F2	catalog		魔法のドレ{wrap:01}ス。その時に{wrap:01}よって防御力が変わ{wrap:01}る。	SLPS_026.37	181F2	53	rel:17730
+EXE_181F2	catalog	A magic dress. Its Defense changes from one moment to the next.	魔法のドレ{wrap:01}ス。その時に{wrap:01}よって防御力が変わ{wrap:01}る。	SLPS_026.37	181F2	53	rel:17730
 EXE_1822B	catalog	Burlap Sack	麻の袋	SLPS_026.37	1822B	6	rel:17734
-EXE_18235	catalog		袋{wrap:01}に、頭と両腕が出るように穴を開けたも{wrap:01}の。	SLPS_026.37	18235	48	rel:17738
+EXE_18235	catalog	A sack with holes cut in it for the head and both arms.	袋{wrap:01}に、頭と両腕が出るように穴を開けたも{wrap:01}の。	SLPS_026.37	18235	48	rel:17738
 EXE_18269	catalog	Bamboo Armor	{wrap:01}バン{wrap:01}ブー{wrap:01}アー{wrap:01}マー	SLPS_026.37	18269	28	rel:1773C
-EXE_18289	catalog		竹を材質に{wrap:01}使った{wrap:01}鎧。	SLPS_026.37	18289	26	rel:17740
+EXE_18289	catalog	Armor made of bamboo.	竹を材質に{wrap:01}使った{wrap:01}鎧。	SLPS_026.37	18289	26	rel:17740
 EXE_182A7	catalog	Needle Armor	{wrap:01}ニードル{wrap:01}アー{wrap:01}マー	SLPS_026.37	182A7	25	rel:17744
-EXE_182C4	catalog		鉄の鎧{wrap:01}に、鋭いトゲを付けたも{wrap:01}の。物理攻撃で受けたダ{wrap:01}メージの１／３を返{wrap:01}す。	SLPS_026.37	182C4	84	rel:17748
+EXE_182C4	catalog	Iron armor fitted with sharp spikes. Returns 1/3 of the damage taken from physical attacks.	鉄の鎧{wrap:01}に、鋭いトゲを付けたも{wrap:01}の。物理攻撃で受けたダ{wrap:01}メージの１／３を返{wrap:01}す。	SLPS_026.37	182C4	84	rel:17748
 EXE_1831C	catalog	Fur Armor	{wrap:02}ファー{wrap:01}アー{wrap:01}マー	SLPS_026.37	1831C	23	rel:1774C
-EXE_18337	catalog		動物の毛皮{wrap:01}を、重ねて{wrap:01}作った{wrap:01}鎧。	SLPS_026.37	18337	39	rel:17750
+EXE_18337	catalog	Armor made from layers of animal fur.	動物の毛皮{wrap:01}を、重ねて{wrap:01}作った{wrap:01}鎧。	SLPS_026.37	18337	39	rel:17750
 EXE_18362	catalog	Cloak	{wrap:01}マント	SLPS_026.37	18362	9	rel:17754
-EXE_1836F	catalog		旅人{wrap:01}が、寒さをしのぐために着用した{wrap:01}物。	SLPS_026.37	1836F	44	rel:17758
+EXE_1836F	catalog	Worn by travelers to keep out the cold.	旅人{wrap:01}が、寒さをしのぐために着用した{wrap:01}物。	SLPS_026.37	1836F	44	rel:17758
 EXE_1839F	catalog	Hero-Brand Cloak	勇者印の{wrap:01}マント	SLPS_026.37	1839F	17	rel:1775C
-EXE_183B4	catalog		勇者達{wrap:01}が、{wrap:01}好んで着用する{wrap:01}マン{wrap:01}ト。見た目はいい{wrap:01}が、防御力は{wrap:01}…。	SLPS_026.37	183B4	78	rel:17760
+EXE_183B4	catalog	A cloak that heroes love to wear. It looks good, but as for its Defense...	勇者達{wrap:01}が、{wrap:01}好んで着用する{wrap:01}マン{wrap:01}ト。見た目はいい{wrap:01}が、防御力は{wrap:01}…。	SLPS_026.37	183B4	78	rel:17760
 EXE_18406	catalog	Apron	エプ{wrap:01}ロン	SLPS_026.37	18406	11	rel:17764
-EXE_18415	catalog		主{wrap:01}に、女性が衣服を汚さないために着用する{wrap:01}物。火・水属性攻撃を無効化す{wrap:01}る。	SLPS_026.37	18415	81	rel:17768
+EXE_18415	catalog	Worn mainly by women to keep their clothes clean. Nullifies fire and water attacks.	主{wrap:01}に、女性が衣服を汚さないために着用する{wrap:01}物。火・水属性攻撃を無効化す{wrap:01}る。	SLPS_026.37	18415	81	rel:17768
 EXE_1846A	catalog	Robe	{wrap:01}ローブ	SLPS_026.37	1846A	9	rel:1776C
-EXE_18477	catalog		僧侶が着用する衣{wrap:01}服。	SLPS_026.37	18477	23	rel:17770
+EXE_18477	catalog	Clothing worn by priests.	僧侶が着用する衣{wrap:01}服。	SLPS_026.37	18477	23	rel:17770
 EXE_18492	catalog	High Robe	ハイ{wrap:01}ローブ	SLPS_026.37	18492	13	rel:17774
-EXE_184A3	catalog		階級の高い僧侶が着用する{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	184A3	38	rel:17778
+EXE_184A3	catalog	A robe worn by high-ranking priests.	階級の高い僧侶が着用する{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	184A3	38	rel:17778
 EXE_184CD	catalog	Flame Robe	フレイム{wrap:01}ローブ	SLPS_026.37	184CD	17	rel:1777C
-EXE_184E2	catalog		対火属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	184E2	41	rel:17780
+EXE_184E2	catalog	A robe enchanted against the fire element.	対火属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	184E2	41	rel:17780
 EXE_1850F	catalog	Wind Robe	{wrap:02}ウィンド{wrap:01}ローブ	SLPS_026.37	1850F	20	rel:17784
-EXE_18527	catalog		対風属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	18527	41	rel:17788
+EXE_18527	catalog	A robe enchanted against the wind element.	対風属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	18527	41	rel:17788
 EXE_18554	catalog	Ice Robe	アイス{wrap:01}ローブ	SLPS_026.37	18554	15	rel:1778C
-EXE_18567	catalog		対水属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	18567	41	rel:17790
+EXE_18567	catalog	A robe enchanted against the water element.	対水属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	18567	41	rel:17790
 EXE_18594	catalog	Ground Robe	グ{wrap:01}ランド{wrap:01}ローブ	SLPS_026.37	18594	20	rel:17794
-EXE_185AC	catalog		対土属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	185AC	41	rel:17798
+EXE_185AC	catalog	A robe enchanted against the earth element.	対土属性の魔法が掛{wrap:01}かった{wrap:01}ロー{wrap:01}ブ。	SLPS_026.37	185AC	41	rel:17798
 EXE_185D9	catalog	God Robe	{wrap:01}ゴッド{wrap:01}ローブ	SLPS_026.37	185D9	18	rel:1779C
-EXE_185EF	catalog		神が着用したといわれる{wrap:01}ロー{wrap:01}ブ。戦闘中最大ＥＰが上{wrap:01}昇。地水火風に耐性を持{wrap:01}つ。	SLPS_026.37	185EF	86	rel:177A0
+EXE_185EF	catalog	A robe said to have been worn by a god. Maximum EP rises in battle. Resists earth, water, fire and wind.	神が着用したといわれる{wrap:01}ロー{wrap:01}ブ。戦闘中最大ＥＰが上{wrap:01}昇。地水火風に耐性を持{wrap:01}つ。	SLPS_026.37	185EF	86	rel:177A0
 EXE_186B4	catalog	Healing Herbs	薬草	SLPS_026.37	186B4	4	rel:18650
-EXE_186BC	catalog		体に良いとされる草を調合した{wrap:01}物。ＨＰが３０回{wrap:01}復。	SLPS_026.37	186BC	54	rel:18654
+EXE_186BC	catalog	A blend of herbs said to be good for the body. Restores 30 HP.	体に良いとされる草を調合した{wrap:01}物。ＨＰが３０回{wrap:01}復。	SLPS_026.37	186BC	54	rel:18654
 EXE_186F6	catalog	Rainbow Herbs	虹色薬草	SLPS_026.37	186F6	8	rel:18658
-EXE_18702	catalog		虹のように様々な色が混{wrap:01}ざった薬{wrap:01}草。ＨＰが１００回{wrap:01}復。	SLPS_026.37	18702	61	rel:1865C
+EXE_18702	catalog	Herbs in a mix of colors, just like a rainbow. Restores 100 HP.	虹のように様々な色が混{wrap:01}ざった薬{wrap:01}草。ＨＰが１００回{wrap:01}復。	SLPS_026.37	18702	61	rel:1865C
 EXE_18743	catalog	Water of Life	命の水	SLPS_026.37	18743	6	rel:18660
-EXE_1874D	catalog		魔力が込められた奇跡の聖{wrap:01}水。味方全員のＨＰが５０回{wrap:01}復。	SLPS_026.37	1874D	60	rel:18664
+EXE_1874D	catalog	Miraculous holy water infused with magic power. Restores 50 HP to all allies.	魔力が込められた奇跡の聖{wrap:01}水。味方全員のＨＰが５０回{wrap:01}復。	SLPS_026.37	1874D	60	rel:18664
 EXE_1878D	catalog	Herbal Medicine	漢方薬	SLPS_026.37	1878D	6	rel:18668
-EXE_18797	catalog		いろいろな薬草を調合した{wrap:01}物。ＥＰが３０回{wrap:01}復。	SLPS_026.37	18797	50	rel:1866C
+EXE_18797	catalog	A blend of various herbs. Restores 30 EP.	いろいろな薬草を調合した{wrap:01}物。ＥＰが３０回{wrap:01}復。	SLPS_026.37	18797	50	rel:1866C
 EXE_187CD	catalog	Magic Water	魔法水	SLPS_026.37	187CD	6	rel:18670
-EXE_187D7	catalog		魔道士が考案した魔力回復{wrap:01}薬。{nl}ＥＰが１００回{wrap:01}復。	SLPS_026.37	187D7	54	rel:18674
+EXE_187D7	catalog	A magic recovery potion devised by a mage.[n]Restores 100 EP.	魔道士が考案した魔力回復{wrap:01}薬。{nl}ＥＰが１００回{wrap:01}復。	SLPS_026.37	187D7	54	rel:18674
 EXE_18811	catalog	Healing Fruit	癒しの実	SLPS_026.37	18811	8	rel:18678
-EXE_1881D	catalog		Ｈ{wrap:01}Ｐ、ＥＰがともに完全回復す{wrap:01}る。ただしとても苦{wrap:01}く、食用には不{wrap:01}適。	SLPS_026.37	1881D	76	rel:1867C
+EXE_1881D	catalog	Fully restores both HP and EP. Too bad it's far too bitter to eat.	Ｈ{wrap:01}Ｐ、ＥＰがともに完全回復す{wrap:01}る。ただしとても苦{wrap:01}く、食用には不{wrap:01}適。	SLPS_026.37	1881D	76	rel:1867C
 EXE_1886D	catalog	Dragon's Teardrop	ドラ{wrap:01}ゴンの滴	SLPS_026.37	1886D	15	rel:18680
 EXE_18880	catalog	Holy water said to be the tears of a dragon.[n]Returns an ally to battle with 1 HP.	ドラ{wrap:01}ゴンが流した涙といわれる聖{wrap:01}水。ＨＰを１にし{wrap:01}て、戦闘復{wrap:01}帰。	SLPS_026.37	18880	72	rel:18684
 EXE_188CC	catalog	Millennium Herb	千年草の秘薬	SLPS_026.37	188CC	12	rel:18688
-EXE_188DC	catalog		どのような病気も治す秘{wrap:01}薬。すべての状態異常{pair}（マ{wrap:01}ヒ、眠{wrap:01}り、{wrap:01}毒、混{wrap:01}乱、沈{wrap:01}黙）を回{wrap:01}復。	SLPS_026.37	188DC	103	rel:1868C
+EXE_188DC	catalog	A secret medicine that cures any illness. Heals every ailment (paralysis, sleep, poison, confusion, silence).	どのような病気も治す秘{wrap:01}薬。すべての状態異常{pair}（マ{wrap:01}ヒ、眠{wrap:01}り、{wrap:01}毒、混{wrap:01}乱、沈{wrap:01}黙）を回{wrap:01}復。	SLPS_026.37	188DC	103	rel:1868C
 EXE_18947	catalog	Healing Orb	癒しの宝珠	SLPS_026.37	18947	10	rel:18690
-EXE_18955	catalog		宝珠の聖なる光りにより味方全員のＨＰ・ＥＰを完全回復させ{wrap:01}る。	SLPS_026.37	18955	63	rel:18694
+EXE_18955	catalog	The holy light of this orb fully restores HP and EP to all allies.	宝珠の聖なる光りにより味方全員のＨＰ・ＥＰを完全回復させ{wrap:01}る。	SLPS_026.37	18955	63	rel:18694
 EXE_18998	catalog	Homemade Lunch	手作りのお弁当	SLPS_026.37	18998	14	rel:18698
-EXE_189AA	catalog		{wrap:01}作った女性の心が伺えるかわいいお弁{wrap:01}当。食べるとＨＰが６０回{wrap:01}復。	SLPS_026.37	189AA	71	rel:1869C
+EXE_189AA	catalog	A cute boxed lunch that shows the heart of the woman who made it. Eat it to restore 60 HP.	{wrap:01}作った女性の心が伺えるかわいいお弁{wrap:01}当。食べるとＨＰが６０回{wrap:01}復。	SLPS_026.37	189AA	71	rel:1869C
 EXE_189F5	catalog	Strawberry Candy	イチゴ{wrap:02}キャン{wrap:01}ディ	SLPS_026.37	189F5	22	rel:186A0
-EXE_18A0F	catalog		包み紙がかわいいイチゴ味の{wrap:02}キャン{wrap:02}ディ。食べるとＨＰが５０回{wrap:01}復。	SLPS_026.37	18A0F	71	rel:186A4
+EXE_18A0F	catalog	A strawberry candy in a cute wrapper. Eat it to restore 50 HP.	包み紙がかわいいイチゴ味の{wrap:02}キャン{wrap:02}ディ。食べるとＨＰが５０回{wrap:01}復。	SLPS_026.37	18A0F	71	rel:186A4
 EXE_18A5A	catalog	Dragon Crystal	竜結晶	SLPS_026.37	18A5A	6	rel:186A8
-EXE_18A64	catalog		戦闘不能者に使用するとＨＰを最大にして戦闘復{wrap:01}帰。通常状態で使用するとＨＰ完全回{wrap:01}復。	SLPS_026.37	18A64	88	rel:186AC
+EXE_18A64	catalog	Use on a knocked-out ally to bring them back to the fight with full HP. Otherwise, fully restores HP.	戦闘不能者に使用するとＨＰを最大にして戦闘復{wrap:01}帰。通常状態で使用するとＨＰ完全回{wrap:01}復。	SLPS_026.37	18A64	88	rel:186AC
 EXE_18B28	catalog	Earth Ball	{wrap:01}アース{wrap:01}ボール	SLPS_026.37	18B28	18	rel:18AC4
-EXE_18B3E	catalog		{pair}『{indent}{wrap:01}アー{wrap:01}ロッ{wrap:01}ス』{outdent}を封じ込めた{wrap:01}玉。土の塊が敵１体を襲{wrap:01}う。	SLPS_026.37	18B3E	73	rel:18AC8
+EXE_18B3E	catalog	An orb with "Arloss" sealed inside. A clump of earth strikes one enemy.	{pair}『{indent}{wrap:01}アー{wrap:01}ロッ{wrap:01}ス』{outdent}を封じ込めた{wrap:01}玉。土の塊が敵１体を襲{wrap:01}う。	SLPS_026.37	18B3E	73	rel:18AC8
 EXE_18B8B	catalog	Water Ball	{wrap:02}ウォー{wrap:01}ター{wrap:01}ボール	SLPS_026.37	18B8B	25	rel:18ACC
-EXE_18BA8	catalog		{pair}『{indent}{wrap:02}ウォーレイ{wrap:02}ター』{outdent}を封じた{wrap:01}玉。氷の塊が敵１体を襲{wrap:01}う。	SLPS_026.37	18BA8	70	rel:18AD0
+EXE_18BA8	catalog	An orb with "Warlater" sealed inside. A block of ice strikes one enemy.	{pair}『{indent}{wrap:02}ウォーレイ{wrap:02}ター』{outdent}を封じた{wrap:01}玉。氷の塊が敵１体を襲{wrap:01}う。	SLPS_026.37	18BA8	70	rel:18AD0
 EXE_18BF2	catalog	Fire Ball	{wrap:01}ファイ{wrap:01}ヤー{wrap:01}ボール	SLPS_026.37	18BF2	25	rel:18AD4
-EXE_18C0F	catalog		{pair}『{indent}{wrap:01}サン{wrap:01}ファ{wrap:02}イン』{outdent}を封じ込めた{wrap:01}玉。火の玉が敵１体を襲{wrap:01}う。	SLPS_026.37	18C0F	75	rel:18AD8
+EXE_18C0F	catalog	An orb with "Sunfine" sealed inside. A fireball strikes one enemy.	{pair}『{indent}{wrap:01}サン{wrap:01}ファ{wrap:02}イン』{outdent}を封じ込めた{wrap:01}玉。火の玉が敵１体を襲{wrap:01}う。	SLPS_026.37	18C0F	75	rel:18AD8
 EXE_18C5E	catalog	Wind Ball	ウ{wrap:01}インド{wrap:01}ボール	SLPS_026.37	18C5E	20	rel:18ADC
-EXE_18C76	catalog	An orb with 'Wivacuum' sealed inside.[n]A tornado rips one enemy apart.	{pair}『{indent}{wrap:02}ウィーベ{wrap:01}キュア{wrap:01}ム』{outdent}を封じ込めた{wrap:01}玉。竜巻が敵１体を引き裂{wrap:01}く。	SLPS_026.37	18C76	81	rel:18AE0
+EXE_18C76	catalog	An orb with "Wivacuum" sealed inside.[n]A tornado rips one enemy apart.	{pair}『{indent}{wrap:02}ウィーベ{wrap:01}キュア{wrap:01}ム』{outdent}を封じ込めた{wrap:01}玉。竜巻が敵１体を引き裂{wrap:01}く。	SLPS_026.37	18C76	81	rel:18AE0
 EXE_18CCB	catalog	Water Horn	水の角笛	SLPS_026.37	18CCB	8	rel:18AE4
-EXE_18CD7	catalog		{pair}『{indent}{wrap:02}ウォーフ{wrap:01}ラッ{wrap:02}ター』{outdent}を呼び出{wrap:01}す。冷気が敵横１列を凍らせ{wrap:01}る。	SLPS_026.37	18CD7	79	rel:18AE8
+EXE_18CD7	catalog	Calls forth "Warflutter". Freezing air ices over one row of enemies.	{pair}『{indent}{wrap:02}ウォーフ{wrap:01}ラッ{wrap:02}ター』{outdent}を呼び出{wrap:01}す。冷気が敵横１列を凍らせ{wrap:01}る。	SLPS_026.37	18CD7	79	rel:18AE8
 EXE_18D2A	catalog	Flame Match	炎の{wrap:01}マッチ	SLPS_026.37	18D2A	13	rel:18AEC
-EXE_18D3B	catalog		{pair}『{indent}{wrap:01}サンヒ{wrap:02}トン』{outdent}を呼び出すことができ{wrap:01}る。火柱が敵横１列を襲{wrap:01}う。	SLPS_026.37	18D3B	78	rel:18AF0
+EXE_18D3B	catalog	Can call forth "Sunhiton". A pillar of fire strikes one row of enemies.	{pair}『{indent}{wrap:01}サンヒ{wrap:02}トン』{outdent}を呼び出すことができ{wrap:01}る。火柱が敵横１列を襲{wrap:01}う。	SLPS_026.37	18D3B	78	rel:18AF0
 EXE_18D8D	catalog	Wind Flute	風の笛	SLPS_026.37	18D8D	6	rel:18AF4
-EXE_18D97	catalog		{pair}『{indent}{wrap:02}ウィース{wrap:01}トー{wrap:01}ド』{outdent}を呼び出{wrap:01}す。電気を帯びた空気の固まりが敵横１列を襲{wrap:01}う。	SLPS_026.37	18D97	93	rel:18AF8
+EXE_18D97	catalog	Calls forth "Wistord". A mass of electrically charged air strikes one row of enemies.	{pair}『{indent}{wrap:02}ウィース{wrap:01}トー{wrap:01}ド』{outdent}を呼び出{wrap:01}す。電気を帯びた空気の固まりが敵横１列を襲{wrap:01}う。	SLPS_026.37	18D97	93	rel:18AF8
 EXE_18DF8	catalog	Meteorite	メテオライト	SLPS_026.37	18DF8	12	rel:18AFC
-EXE_18E08	catalog		{pair}『{indent}{wrap:01}アーク{wrap:01}ウェ{wrap:01}ス』{outdent}を呼び出{wrap:01}す。巨大な岩が敵全体をつぶ{wrap:01}す。	SLPS_026.37	18E08	75	rel:18B00
+EXE_18E08	catalog	Calls forth "Arquess". A giant rock crushes all enemies.	{pair}『{indent}{wrap:01}アーク{wrap:01}ウェ{wrap:01}ス』{outdent}を呼び出{wrap:01}す。巨大な岩が敵全体をつぶ{wrap:01}す。	SLPS_026.37	18E08	75	rel:18B00
 EXE_18E57	catalog	Water God's Wrath	水神の怒り	SLPS_026.37	18E57	10	rel:18B04
-EXE_18E65	catalog		{pair}『{indent}{wrap:02}ウォー{wrap:01}ディザス{wrap:02}ター』{outdent}を呼び出{wrap:01}す。猛吹雪が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	18E65	81	rel:18B08
+EXE_18E65	catalog	Calls forth "Wardisaster". A raging blizzard attacks all enemies.	{pair}『{indent}{wrap:02}ウォー{wrap:01}ディザス{wrap:02}ター』{outdent}を呼び出{wrap:01}す。猛吹雪が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	18E65	81	rel:18B08
 EXE_18EBA	catalog	Flame Bellows	炎のふいご	SLPS_026.37	18EBA	10	rel:18B0C
-EXE_18EC8	catalog	Can call forth 'Sunrame'.[n]Tremendous flames strike all enemies.	{pair}『{indent}{wrap:01}サンレイ{wrap:01}ム』{outdent}を呼び出すことができ{wrap:01}る。凄まじい炎が敵全体を襲{wrap:01}う。	SLPS_026.37	18EC8	82	rel:18B10
+EXE_18EC8	catalog	Can call forth "Sunrame".[n]Tremendous flames strike all enemies.	{pair}『{indent}{wrap:01}サンレイ{wrap:01}ム』{outdent}を呼び出すことができ{wrap:01}る。凄まじい炎が敵全体を襲{wrap:01}う。	SLPS_026.37	18EC8	82	rel:18B10
 EXE_18F1E	catalog	Wind Pinwheel	風の風車	SLPS_026.37	18F1E	8	rel:18B14
-EXE_18F2A	catalog		{pair}『{indent}{wrap:02}ウィーサ{wrap:01}イン{wrap:01}ド』{outdent}を呼び出すことができ{wrap:01}る。巨大な竜巻が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	18F2A	93	rel:18B18
+EXE_18F2A	catalog	Can call forth "Wisind". A giant tornado attacks all enemies.	{pair}『{indent}{wrap:02}ウィーサ{wrap:01}イン{wrap:01}ド』{outdent}を呼び出すことができ{wrap:01}る。巨大な竜巻が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	18F2A	93	rel:18B18
 EXE_18F8B	catalog	Oil	油	SLPS_026.37	18F8B	2	rel:18B1C
-EXE_18F91	catalog		つるつる{wrap:01}滑っ{wrap:01}て、命中率が落ち{wrap:01}る。	SLPS_026.37	18F91	41	rel:18B20
+EXE_18F91	catalog	So slick and slippery that it lowers accuracy.	つるつる{wrap:01}滑っ{wrap:01}て、命中率が落ち{wrap:01}る。	SLPS_026.37	18F91	41	rel:18B20
 EXE_19040	catalog	Attack Pepper	ア{wrap:01}タック{wrap:01}ペッ{wrap:01}パー	SLPS_026.37	19040	25	rel:18FC4
-EXE_1905D	catalog		ピリリと辛い木の{wrap:01}実。筋力を増{wrap:01}し、攻撃力を上げる効果があ{wrap:01}る。	SLPS_026.37	1905D	67	rel:18FC8
+EXE_1905D	catalog	A nut with a spicy kick. Builds muscle and raises Attack.	ピリリと辛い木の{wrap:01}実。筋力を増{wrap:01}し、攻撃力を上げる効果があ{wrap:01}る。	SLPS_026.37	1905D	67	rel:18FC8
 EXE_190A4	catalog	Guard Potion	{wrap:01}ガード{wrap:01}ポー{wrap:02}ション	SLPS_026.37	190A4	25	rel:18FCC
-EXE_190C1	catalog		防御力が上がる魔法の{wrap:01}薬。	SLPS_026.37	190C1	27	rel:18FD0
+EXE_190C1	catalog	A magic potion that raises Defense.	防御力が上がる魔法の{wrap:01}薬。	SLPS_026.37	190C1	27	rel:18FD0
 EXE_190E0	catalog	Angel Feather	天使の羽	SLPS_026.37	190E0	8	rel:18FD4
-EXE_190EC	catalog		{pair}『{indent}天使の{wrap:01}羽』{outdent}の形に似た不思議なキノ{wrap:01}コ。素早さが上が{wrap:01}る。	SLPS_026.37	190EC	69	rel:18FD8
+EXE_190EC	catalog	A curious mushroom shaped like an "Angel Feather". Raises Speed.	{pair}『{indent}天使の{wrap:01}羽』{outdent}の形に似た不思議なキノ{wrap:01}コ。素早さが上が{wrap:01}る。	SLPS_026.37	190EC	69	rel:18FD8
 EXE_19135	catalog	Lullaby Flute	子守りの笛	SLPS_026.37	19135	10	rel:18FDC
 EXE_19143	catalog	The sound of this flute makes eyelids heavy.[n]Can put enemies to sleep.	笛の音が瞼を重くす{wrap:01}る。敵を眠らせることができ{wrap:01}る。	SLPS_026.37	19143	54	rel:18FE0
 EXE_1917D	catalog	Binding Smoke	束縛の煙玉	SLPS_026.37	1917D	10	rel:18FE4
-EXE_1918B	catalog		よ{wrap:01}どんだ空気が思考を鈍ら{wrap:01}せ、動きを緩慢にす{wrap:01}る。	SLPS_026.37	1918B	55	rel:18FE8
+EXE_1918B	catalog	Stagnant air dulls the mind and slows movement.	よ{wrap:01}どんだ空気が思考を鈍ら{wrap:01}せ、動きを緩慢にす{wrap:01}る。	SLPS_026.37	1918B	55	rel:18FE8
 EXE_191C6	catalog	Silence Talisman	口封じの札	SLPS_026.37	191C6	10	rel:18FEC
 EXE_191D4	catalog	Shuts the opponent's mouth tight.	相手の口を固く閉ざ{wrap:01}す。	SLPS_026.37	191D4	25	rel:18FF0
 EXE_191F1	catalog	Idol of Deceit	まやかしの像	SLPS_026.37	191F1	12	rel:18FF4
@@ -458,123 +458,123 @@ EXE_19232	catalog	The dart is coated with poison.	矢に毒が{wrap:01}塗って
 EXE_19250	catalog	Galapages Dust	ガラパゲスの粉	SLPS_026.37	19250	14	rel:19004
 EXE_19262	catalog	Wing dust from an insect called the galapages.[n]Breathing it in causes paralysis.	ガラパゲスという昆虫の{wrap:01}リン{wrap:01}粉。吸い込むとマヒす{wrap:01}る。	SLPS_026.37	19262	59	rel:19008
 EXE_192A1	catalog	Napanapa Peel	ナパナパの皮	SLPS_026.37	192A1	12	rel:1900C
-EXE_192B1	catalog		踏むと{wrap:01}滑って転{wrap:01}ぶ。敵から逃げるときに便{wrap:01}利。	SLPS_026.37	192B1	51	rel:19010
+EXE_192B1	catalog	Step on it and you slip and fall. Handy when running from enemies.	踏むと{wrap:01}滑って転{wrap:01}ぶ。敵から逃げるときに便{wrap:01}利。	SLPS_026.37	192B1	51	rel:19010
 EXE_192E8	catalog	Dad Joke Book	オヤジ{wrap:01}ギャグ集	SLPS_026.37	192E8	17	rel:19014
-EXE_192FD	catalog		聞けば一瞬で凍るオヤジ{wrap:01}ギャグが満載の{wrap:01}本。敵全体を麻痺させ{wrap:01}る。	SLPS_026.37	192FD	69	rel:19018
+EXE_192FD	catalog	A book packed with dad jokes so bad, they freeze you on the spot. Paralyzes all enemies.	聞けば一瞬で凍るオヤジ{wrap:01}ギャグが満載の{wrap:01}本。敵全体を麻痺させ{wrap:01}る。	SLPS_026.37	192FD	69	rel:19018
 EXE_19346	catalog	Naughty Pinups	{wrap:01}エッチなグラビア	SLPS_026.37	19346	19	rel:1901C
-EXE_1935D	catalog		{wrap:01}エッチな写真集で敵が興奮し混乱す{wrap:01}る。敵全体を混乱させ{wrap:01}る。	SLPS_026.37	1935D	65	rel:19020
+EXE_1935D	catalog	A book of naughty photos that leaves enemies excited and bewildered. Confuses all enemies.	{wrap:01}エッチな写真集で敵が興奮し混乱す{wrap:01}る。敵全体を混乱させ{wrap:01}る。	SLPS_026.37	1935D	65	rel:19020
 EXE_193A2	catalog	Devilish Pinups	悪魔なグラビア	SLPS_026.37	193A2	14	rel:19024
-EXE_193B4	catalog		{wrap:01}ページを開くと瞬時に命を吸い取られる悪魔の{wrap:01}本。敵のＨＰを１／３減{wrap:01}少。	SLPS_026.37	193B4	77	rel:19028
+EXE_193B4	catalog	A devil's book that sucks out your life the moment you open it. Cuts enemy HP by 1/3.	{wrap:01}ページを開くと瞬時に命を吸い取られる悪魔の{wrap:01}本。敵のＨＰを１／３減{wrap:01}少。	SLPS_026.37	193B4	77	rel:19028
 EXE_19405	catalog	Mystic Chocolate	神秘の{wrap:01}チョコ	SLPS_026.37	19405	15	rel:1902C
-EXE_19418	catalog		食べると超人にな{wrap:01}る。戦闘中のみＨ{wrap:01}Ｐ、ＥＰが９９９にな{wrap:01}る。	SLPS_026.37	19418	65	rel:19030
+EXE_19418	catalog	Eat it and become superhuman! HP and EP go up to 999, but only during battle.	食べると超人にな{wrap:01}る。戦闘中のみＨ{wrap:01}Ｐ、ＥＰが９９９にな{wrap:01}る。	SLPS_026.37	19418	65	rel:19030
 EXE_1945D	catalog	Holy Candy	聖なる{wrap:02}キャン{wrap:01}ディ	SLPS_026.37	1945D	22	rel:19034
-EXE_19477	catalog		戦闘中になめる{wrap:01}と、あらゆるス{wrap:01}テータス攻撃を一切受けつけなくな{wrap:01}る。	SLPS_026.37	19477	73	rel:19038
+EXE_19477	catalog	Lick it in battle to become immune to each and every status attack.	戦闘中になめる{wrap:01}と、あらゆるス{wrap:01}テータス攻撃を一切受けつけなくな{wrap:01}る。	SLPS_026.37	19477	73	rel:19038
 EXE_1966C	catalog	Burning Blood	熱き血潮	SLPS_026.37	1966C	8	rel:194C8
-EXE_19678	catalog		いろいろな動物の生き血が混{wrap:01}ざったド{wrap:01}リン{wrap:01}ク。最大ＨＰが上{wrap:01}昇。	SLPS_026.37	19678	70	rel:194CC
+EXE_19678	catalog	A drink mixed from the fresh blood of various animals. Raises maximum HP.	いろいろな動物の生き血が混{wrap:01}ざったド{wrap:01}リン{wrap:01}ク。最大ＨＰが上{wrap:01}昇。	SLPS_026.37	19678	70	rel:194CC
 EXE_196C2	catalog	Witch's Aid	魔女の助け	SLPS_026.37	196C2	10	rel:194D0
-EXE_196D0	catalog		魔力の結晶を強く握る{wrap:01}と、最大ＥＰが上{wrap:01}昇。	SLPS_026.37	196D0	46	rel:194D4
+EXE_196D0	catalog	Grip this crystal of magic power tightly to raise maximum EP.	魔力の結晶を強く握る{wrap:01}と、最大ＥＰが上{wrap:01}昇。	SLPS_026.37	196D0	46	rel:194D4
 EXE_19702	catalog	Source of Power	力の源	SLPS_026.37	19702	6	rel:194D8
-EXE_1970C	catalog		飲む{wrap:01}と、体の底から力が湧く{wrap:01}薬。攻撃力が上{wrap:01}昇。	SLPS_026.37	1970C	53	rel:194DC
+EXE_1970C	catalog	A potion that makes strength well up from deep inside when you drink it. Raises Attack.	飲む{wrap:01}と、体の底から力が湧く{wrap:01}薬。攻撃力が上{wrap:01}昇。	SLPS_026.37	1970C	53	rel:194DC
 EXE_19745	catalog	Indomitable Soul	不屈の魂	SLPS_026.37	19745	8	rel:194E0
-EXE_19751	catalog		魂の結晶と言われるこの宝石を強く握る{wrap:01}と、防御力が上{wrap:01}昇。	SLPS_026.37	19751	60	rel:194E4
+EXE_19751	catalog	A gem said to be a crystallized soul. Grip it tightly to raise Defense.	魂の結晶と言われるこの宝石を強く握る{wrap:01}と、防御力が上{wrap:01}昇。	SLPS_026.37	19751	60	rel:194E4
 EXE_19791	catalog	Ancestors' Wisdom	先人の教え	SLPS_026.37	19791	10	rel:194E8
-EXE_1979F	catalog		ありがたいお言葉が書いてある{wrap:01}本。知力が上{wrap:01}昇。	SLPS_026.37	1979F	50	rel:194EC
+EXE_1979F	catalog	A book filled with precious words of wisdom. Raises Wisdom.	ありがたいお言葉が書いてある{wrap:01}本。知力が上{wrap:01}昇。	SLPS_026.37	1979F	50	rel:194EC
 EXE_197D5	catalog	Cacus Beak	カカスのくちばし	SLPS_026.37	197D5	16	rel:194F0
-EXE_197E9	catalog		カカスという動物のくちばしに似た{wrap:01}実。汁を塗ると素早さが上{wrap:01}昇。	SLPS_026.37	197E9	66	rel:194F4
+EXE_197E9	catalog	A nut shaped like the beak of an animal called the cacus. Rub on its juice to raise Speed.	カカスという動物のくちばしに似た{wrap:01}実。汁を塗ると素早さが上{wrap:01}昇。	SLPS_026.37	197E9	66	rel:194F4
 EXE_1982F	catalog	Growth Fruit	成長の実	SLPS_026.37	1982F	8	rel:194F8
 EXE_1983B	catalog	Eating this fruit makes you grow rapidly[n]and raises your level.	この実を食べると急激に成長{wrap:01}し、レベルが上が{wrap:01}る。	SLPS_026.37	1983B	52	rel:194FC
 EXE_19873	catalog	Mars Fruit	マルスの実	SLPS_026.37	19873	10	rel:19500
-EXE_19881	catalog		食べると急激に成長{wrap:01}し、３レベルも上が{wrap:01}る。	SLPS_026.37	19881	46	rel:19504
+EXE_19881	catalog	Eat it and you grow so fast, you go up a whole 3 levels.	食べると急激に成長{wrap:01}し、３レベルも上が{wrap:01}る。	SLPS_026.37	19881	46	rel:19504
 EXE_198B3	catalog	Diet Food	ダイ{wrap:01}エット{wrap:01}フード	SLPS_026.37	198B3	22	rel:19508
-EXE_198CD	catalog		最近太り気味で{wrap:01}困った人に{wrap:01}は、ありがたい健康食{wrap:01}品。素早さを上{wrap:01}昇。	SLPS_026.37	198CD	74	rel:1950C
+EXE_198CD	catalog	A welcome health food for anyone worried about recent weight gain. Raises Speed.	最近太り気味で{wrap:01}困った人に{wrap:01}は、ありがたい健康食{wrap:01}品。素早さを上{wrap:01}昇。	SLPS_026.37	198CD	74	rel:1950C
 EXE_1991B	catalog	Return Hoop	リ{wrap:02}ターン{wrap:01}フープ	SLPS_026.37	1991B	20	rel:19510
-EXE_19933	catalog		{wrap:01}輪っかをくぐると出口に繋がる不思議なアイテ{wrap:01}ム。	SLPS_026.37	19933	52	rel:19514
+EXE_19933	catalog	A mysterious item. Step through the hoop and you come out at the exit.	{wrap:01}輪っかをくぐると出口に繋がる不思議なアイテ{wrap:01}ム。	SLPS_026.37	19933	52	rel:19514
 EXE_1996B	catalog	Warding Incense	魔除けのお香	SLPS_026.37	1996B	12	rel:19518
-EXE_1997B	catalog		{wrap:01}モンス{wrap:01}ターの嫌がる匂いを漂わせるお{wrap:01}香。一定時{wrap:01}間、敵が出現しな{wrap:01}い。	SLPS_026.37	1997B	79	rel:1951C
+EXE_1997B	catalog	Incense with a scent that monsters hate. No enemies appear for a certain time.	{wrap:01}モンス{wrap:01}ターの嫌がる匂いを漂わせるお{wrap:01}香。一定時{wrap:01}間、敵が出現しな{wrap:01}い。	SLPS_026.37	1997B	79	rel:1951C
 EXE_199CE	catalog	Green Fruit	緑の果実	SLPS_026.37	199CE	8	rel:19520
-EXE_199DA	catalog		不思議な果{wrap:01}実。全てのパラ{wrap:01}メー{wrap:01}ターが上昇す{wrap:01}る。	SLPS_026.37	199DA	56	rel:19524
+EXE_199DA	catalog	A mysterious fruit. Raises every stat.	不思議な果{wrap:01}実。全てのパラ{wrap:01}メー{wrap:01}ターが上昇す{wrap:01}る。	SLPS_026.37	199DA	56	rel:19524
 EXE_19B4E	catalog	Withered Rose	しおれたバラ	SLPS_026.37	19B4E	12	rel:19660
-EXE_19B5E	catalog		不気味な３兄弟を召喚する悪魔のバ{wrap:01}ラ。勿論戦闘に突入す{wrap:01}る。	SLPS_026.37	19B5E	62	rel:19664
+EXE_19B5E	catalog	A devil's rose that summons three creepy brothers. And yes, that means a fight.	不気味な３兄弟を召喚する悪魔のバ{wrap:01}ラ。勿論戦闘に突入す{wrap:01}る。	SLPS_026.37	19B5E	62	rel:19664
 EXE_19D6C	catalog	Blue Pendant	青い石の首飾り	SLPS_026.37	19D6C	14	rel:19BA8
-EXE_19D7E	catalog		イ{wrap:01}リー{wrap:01}シャが首に掛けていた青い石の美しい{wrap:01}ペン{wrap:01}ダン{wrap:01}ト。	SLPS_026.37	19D7E	67	rel:19BAC
+EXE_19D7E	catalog	The beautiful blue stone pendant that Irisha wore around her neck.	イ{wrap:01}リー{wrap:01}シャが首に掛けていた青い石の美しい{wrap:01}ペン{wrap:01}ダン{wrap:01}ト。	SLPS_026.37	19D7E	67	rel:19BAC
 EXE_19DC5	catalog	Maiden's Tear	乙女の涙	SLPS_026.37	19DC5	8	rel:19BB0
-EXE_19DD1	catalog		をとめ像の封印を解くのに必要な宝{wrap:01}石。	SLPS_026.37	19DD1	39	rel:19BB4
+EXE_19DD1	catalog	A jewel needed to break the seal on the Statue of the Maiden.	をとめ像の封印を解くのに必要な宝{wrap:01}石。	SLPS_026.37	19DD1	39	rel:19BB4
 EXE_19DFC	catalog	Cavern Brooch	洞窟のブ{wrap:01}ローチ	SLPS_026.37	19DFC	17	rel:19BB8
-EXE_19E11	catalog		互いに見つめ合う男女が施された美しいブ{wrap:01}ロー{wrap:01}チ。	SLPS_026.37	19E11	52	rel:19BBC
+EXE_19E11	catalog	A beautiful brooch decorated with a man and a woman gazing at each other.	互いに見つめ合う男女が施された美しいブ{wrap:01}ロー{wrap:01}チ。	SLPS_026.37	19E11	52	rel:19BBC
 EXE_19E49	catalog	Brothers' Brooch	兄弟のブ{wrap:01}ローチ	SLPS_026.37	19E49	17	rel:19BC0
-EXE_19E5E	catalog		{pair}『{indent}地底湖のブ{wrap:01}ロー{wrap:01}チ』{outdent}と{nl}{pair}『{indent}洞窟のブ{wrap:01}ロー{wrap:01}チ』{outdent}を合わせてできた美しいブ{wrap:01}ロー{wrap:01}チ。	SLPS_026.37	19E5E	104	rel:19BC4
+EXE_19E5E	catalog	A beautiful brooch made by joining the "Cave Lake Brooch" and the "Cavern Brooch".	{pair}『{indent}地底湖のブ{wrap:01}ロー{wrap:01}チ』{outdent}と{nl}{pair}『{indent}洞窟のブ{wrap:01}ロー{wrap:01}チ』{outdent}を合わせてできた美しいブ{wrap:01}ロー{wrap:01}チ。	SLPS_026.37	19E5E	104	rel:19BC4
 EXE_19ECA	catalog	Silk Handkerchief	シルクの{wrap:01}ハンカチ	SLPS_026.37	19ECA	19	rel:19BC8
-EXE_19EE1	catalog		最高級の絹で織り上げられた{wrap:01}ハンカ{wrap:01}チ。	SLPS_026.37	19EE1	42	rel:19BCC
+EXE_19EE1	catalog	A handkerchief woven from the very finest silk.	最高級の絹で織り上げられた{wrap:01}ハンカ{wrap:01}チ。	SLPS_026.37	19EE1	42	rel:19BCC
 EXE_19F0F	catalog	Thales's Wallet	{wrap:01}ターレスの財布	SLPS_026.37	19F0F	17	rel:19BD0
-EXE_19F24	catalog		{wrap:01}ターレスがなくした財{wrap:01}布。中身はあまり{wrap:01}入っていないよう{wrap:01}だ。	SLPS_026.37	19F24	68	rel:19BD4
+EXE_19F24	catalog	The wallet that Thales lost. There doesn't seem to be much in it.	{wrap:01}ターレスがなくした財{wrap:01}布。中身はあまり{wrap:01}入っていないよう{wrap:01}だ。	SLPS_026.37	19F24	68	rel:19BD4
 EXE_19F6C	catalog	Dragon Scale	ドラ{wrap:01}ゴンのうろこ	SLPS_026.37	19F6C	19	rel:19BD8
-EXE_19F83	catalog		{name:05}からも{wrap:01}らった大きなウロ{wrap:01}コ。経験したことを彼女に送{wrap:01}る。	SLPS_026.37	19F83	64	rel:19BDC
+EXE_19F83	catalog	A big scale from [Prill]. It sends your experiences to her.	{name:05}からも{wrap:01}らった大きなウロ{wrap:01}コ。経験したことを彼女に送{wrap:01}る。	SLPS_026.37	19F83	64	rel:19BDC
 EXE_19FC7	catalog	Rosary	ロザリオ	SLPS_026.37	19FC7	8	rel:19BE0
-EXE_19FD3	catalog		セ{wrap:01}ティマ修道院の修道女が身に付けている十字架の{wrap:01}ペン{wrap:01}ダン{wrap:01}ト。	SLPS_026.37	19FD3	70	rel:19BE4
+EXE_19FD3	catalog	A cross pendant worn by the nuns of Setima Abbey.	セ{wrap:01}ティマ修道院の修道女が身に付けている十字架の{wrap:01}ペン{wrap:01}ダン{wrap:01}ト。	SLPS_026.37	19FD3	70	rel:19BE4
 EXE_1A01D	catalog	Unused	欠番	SLPS_026.37	1A01D	4	rel:19BE8
-EXE_1A025	catalog		{wrap:01}ふぅ～やれやれだ{wrap:01}よ。	SLPS_026.37	1A025	26	rel:19BEC
+EXE_1A025	catalog	Phew... Good grief.	{wrap:01}ふぅ～やれやれだ{wrap:01}よ。	SLPS_026.37	1A025	26	rel:19BEC
 EXE_1A043	catalog	Two Dresses	服２着	SLPS_026.37	1A043	6	rel:19BF0
-EXE_1A04D	catalog		女性用の普段{wrap:01}着。女装するために民家から命がけで{wrap:01}盗んだも{wrap:01}の。	SLPS_026.37	1A04D	67	rel:19BF4
+EXE_1A04D	catalog	Everyday clothes for women. Stolen from a house at the risk of life and limb, for dressing in drag.	女性用の普段{wrap:01}着。女装するために民家から命がけで{wrap:01}盗んだも{wrap:01}の。	SLPS_026.37	1A04D	67	rel:19BF4
 EXE_1A094	catalog	Leopard Key	豹の鍵	SLPS_026.37	1A094	6	rel:19BF8
-EXE_1A09E	catalog		{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。豹の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A09E	68	rel:19BFC
+EXE_1A09E	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a leopard.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。豹の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A09E	68	rel:19BFC
 EXE_1A0E6	catalog	Snake Key	蛇の鍵	SLPS_026.37	1A0E6	6	rel:19C00
-EXE_1A0F0	catalog		{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。蛇の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A0F0	68	rel:19C04
+EXE_1A0F0	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a snake.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。蛇の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A0F0	68	rel:19C04
 EXE_1A138	catalog	Hawk Key	鷹の鍵	SLPS_026.37	1A138	6	rel:19C08
-EXE_1A142	catalog		{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。鷹の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A142	68	rel:19C0C
+EXE_1A142	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a hawk.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。鷹の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A142	68	rel:19C0C
 EXE_1A18A	catalog	Spider Key	蜘蛛の鍵	SLPS_026.37	1A18A	8	rel:19C10
-EXE_1A196	catalog		{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。蜘蛛の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A196	70	rel:19C14
+EXE_1A196	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a spider.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。蜘蛛の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A196	70	rel:19C14
 EXE_1A1E0	catalog	Lion Key	獅子の鍵	SLPS_026.37	1A1E0	8	rel:19C18
-EXE_1A1EC	catalog		{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。獅子の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A1EC	70	rel:19C1C
+EXE_1A1EC	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a lion.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。獅子の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A1EC	70	rel:19C1C
 EXE_1A236	catalog	Wolf Key	狼の鍵	SLPS_026.37	1A236	6	rel:19C20
-EXE_1A240	catalog		{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。狼の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A240	68	rel:19C24
+EXE_1A240	catalog	A key that opens a door in Viktor's Mansion. It is engraved with a wolf.	{wrap:01}ヴィク{wrap:01}トール邸内の扉を開ける{wrap:01}鍵。狼の模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A240	68	rel:19C24
 EXE_1A288	catalog	Shogo's Key	省吾の鍵	SLPS_026.37	1A288	8	rel:19C28
-EXE_1A294	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。放蕩息子と刻まれてい{wrap:01}る。	SLPS_026.37	1A294	62	rel:19C2C
+EXE_1A294	catalog	One of the keys to the door of the sealed room. It is engraved with the words "Prodigal Son".	開かずの間の扉を開ける鍵の１{wrap:01}つ。放蕩息子と刻まれてい{wrap:01}る。	SLPS_026.37	1A294	62	rel:19C2C
 EXE_1A2D6	catalog	Maiko's Key	舞子の鍵	SLPS_026.37	1A2D6	8	rel:19C30
-EXE_1A2E2	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。スタイル抜群の女性の形状をした{wrap:01}鍵。	SLPS_026.37	1A2E2	72	rel:19C34
+EXE_1A2E2	catalog	One of the keys to the door of the sealed room. It is shaped like a woman with a fabulous figure.	開かずの間の扉を開ける鍵の１{wrap:01}つ。スタイル抜群の女性の形状をした{wrap:01}鍵。	SLPS_026.37	1A2E2	72	rel:19C34
 EXE_1A32E	catalog	Misa's Key	美沙の鍵	SLPS_026.37	1A32E	8	rel:19C38
-EXE_1A33A	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。持ち手部分が包帯で巻かれてい{wrap:01}る。	SLPS_026.37	1A33A	70	rel:19C3C
+EXE_1A33A	catalog	One of the keys to the door of the sealed room. Its handle is wrapped in bandages.	開かずの間の扉を開ける鍵の１{wrap:01}つ。持ち手部分が包帯で巻かれてい{wrap:01}る。	SLPS_026.37	1A33A	70	rel:19C3C
 EXE_1A384	catalog	Naoki's Key	直樹の鍵	SLPS_026.37	1A384	8	rel:19C40
-EXE_1A390	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。干からびたデザ{wrap:01}インの鍵{wrap:01}だ。	SLPS_026.37	1A390	67	rel:19C44
+EXE_1A390	catalog	One of the keys to the door of the sealed room. It has a dried-up look to it.	開かずの間の扉を開ける鍵の１{wrap:01}つ。干からびたデザ{wrap:01}インの鍵{wrap:01}だ。	SLPS_026.37	1A390	67	rel:19C44
 EXE_1A3D7	catalog	Koji's Key	浩二の鍵	SLPS_026.37	1A3D7	8	rel:19C48
-EXE_1A3E3	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。黒ぶちのメガネの模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A3E3	74	rel:19C4C
+EXE_1A3E3	catalog	One of the keys to the door of the sealed room. It is engraved with black-rimmed glasses.	開かずの間の扉を開ける鍵の１{wrap:01}つ。黒ぶちのメガネの模様が刻まれてい{wrap:01}る。	SLPS_026.37	1A3E3	74	rel:19C4C
 EXE_1A431	catalog	Kana's Key	可奈の鍵	SLPS_026.37	1A431	8	rel:19C50
-EXE_1A43D	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。緑色に塗られている奇妙な{wrap:01}鍵。	SLPS_026.37	1A43D	66	rel:19C54
+EXE_1A43D	catalog	One of the keys to the door of the sealed room. A strange key, painted green.	開かずの間の扉を開ける鍵の１{wrap:01}つ。緑色に塗られている奇妙な{wrap:01}鍵。	SLPS_026.37	1A43D	66	rel:19C54
 EXE_1A483	catalog	Aoi's Key	葵の鍵	SLPS_026.37	1A483	6	rel:19C58
-EXE_1A48D	catalog		開かずの間の扉を開ける鍵の１{wrap:01}つ。繊細で美しいデザ{wrap:01}インの{wrap:01}鍵。	SLPS_026.37	1A48D	67	rel:19C5C
+EXE_1A48D	catalog	One of the keys to the door of the sealed room. It has a delicate and beautiful design.	開かずの間の扉を開ける鍵の１{wrap:01}つ。繊細で美しいデザ{wrap:01}インの{wrap:01}鍵。	SLPS_026.37	1A48D	67	rel:19C5C
 EXE_1A4D4	catalog	Nordoca Salami	{wrap:01}ノードカサラミ	SLPS_026.37	1A4D4	17	rel:19C60
-EXE_1A4E9	catalog		{wrap:01}ノードカ地方で作られたサラミ{wrap:01}ソー{wrap:01}セー{wrap:01}ジ。かなり美味であ{wrap:01}る。	SLPS_026.37	1A4E9	73	rel:19C64
+EXE_1A4E9	catalog	A salami sausage made in the Nordoca region. It is really quite delicious.	{wrap:01}ノードカ地方で作られたサラミ{wrap:01}ソー{wrap:01}セー{wrap:01}ジ。かなり美味であ{wrap:01}る。	SLPS_026.37	1A4E9	73	rel:19C64
 EXE_1A536	catalog	Toy Crown	おも{wrap:01}ちゃの王冠	SLPS_026.37	1A536	17	rel:19C68
-EXE_1A54B	catalog		ガラス細工がちりばめられ{wrap:01}た、かわいらしい王{wrap:01}冠。	SLPS_026.37	1A54B	52	rel:19C6C
+EXE_1A54B	catalog	An adorable crown studded with glasswork.	ガラス細工がちりばめられ{wrap:01}た、かわいらしい王{wrap:01}冠。	SLPS_026.37	1A54B	52	rel:19C6C
 EXE_1A583	catalog	Golden Herb	金色の草	SLPS_026.37	1A583	8	rel:19C70
-EXE_1A58F	catalog		金色の薬{wrap:01}草。これを煎じて飲むと腹痛が治{wrap:01}る。	SLPS_026.37	1A58F	48	rel:19C74
+EXE_1A58F	catalog	A golden herb. Brew it and drink it to cure a stomachache.	金色の薬{wrap:01}草。これを煎じて飲むと腹痛が治{wrap:01}る。	SLPS_026.37	1A58F	48	rel:19C74
 EXE_1A5C3	catalog	Yellow Herb	黄色の草	SLPS_026.37	1A5C3	8	rel:19C78
-EXE_1A5CF	catalog		黄色の薬{wrap:01}草。これを煎じて飲むと頭痛が治{wrap:01}る。	SLPS_026.37	1A5CF	48	rel:19C7C
+EXE_1A5CF	catalog	A yellow herb. Brew it and drink it to cure a headache.	黄色の薬{wrap:01}草。これを煎じて飲むと頭痛が治{wrap:01}る。	SLPS_026.37	1A5CF	48	rel:19C7C
 EXE_1A603	catalog	Scarlet Herb	緋色の薬草	SLPS_026.37	1A603	10	rel:19C80
-EXE_1A611	catalog		緋色の薬{wrap:01}草。これを煎じて飲むとアリエルの様にセク{wrap:01}シーにな{wrap:01}る!?	SLPS_026.37	1A611	69	rel:19C84
+EXE_1A611	catalog	A scarlet herb. Brew it and drink it to become as sexy as Ariel!?	緋色の薬{wrap:01}草。これを煎じて飲むとアリエルの様にセク{wrap:01}シーにな{wrap:01}る!?	SLPS_026.37	1A611	69	rel:19C84
 EXE_1A65A	catalog	Bacorinho Brandy	銘酒・バコ{wrap:01}リー{wrap:01}ニョ	SLPS_026.37	1A65A	24	rel:19C88
-EXE_1A676	catalog		伝統と格式のあるブ{wrap:01}ラン{wrap:02}デー。しかし名前が{wrap:01}変。	SLPS_026.37	1A676	53	rel:19C8C
+EXE_1A676	catalog	A brandy of tradition and prestige. The name is weird, though.	伝統と格式のあるブ{wrap:01}ラン{wrap:02}デー。しかし名前が{wrap:01}変。	SLPS_026.37	1A676	53	rel:19C8C
 EXE_1A6AF	catalog	Sweet Sigh Sake	大吟醸といき	SLPS_026.37	1A6AF	12	rel:19C90
-EXE_1A6BF	catalog		とても気になる名前のお{wrap:01}酒。{wrap:01}まったりとした味がたまらな{wrap:01}い。	SLPS_026.37	1A6BF	65	rel:19C94
+EXE_1A6BF	catalog	A drink with a very intriguing name. Its mellow taste is irresistible.	とても気になる名前のお{wrap:01}酒。{wrap:01}まったりとした味がたまらな{wrap:01}い。	SLPS_026.37	1A6BF	65	rel:19C94
 EXE_1A704	catalog	Golden Pig	金色のブタ	SLPS_026.37	1A704	10	rel:19C98
-EXE_1A712	catalog		右手に札束・左手に宝石を持ちながら下品に笑う金のブタの{wrap:01}像。	SLPS_026.37	1A712	61	rel:19C9C
+EXE_1A712	catalog	A statue of a golden pig laughing crudely with a wad of cash in its right hand and jewels in its left.	右手に札束・左手に宝石を持ちながら下品に笑う金のブタの{wrap:01}像。	SLPS_026.37	1A712	61	rel:19C9C
 EXE_1A753	catalog	Yellow Pig	黄色のブタ	SLPS_026.37	1A753	10	rel:19CA0
-EXE_1A761	catalog		手に{wrap:01}持っている参考書に読みふけ{wrap:01}る、厚底メガネをかけた黄色のブタの{wrap:01}像。	SLPS_026.37	1A761	77	rel:19CA4
+EXE_1A761	catalog	A statue of a yellow pig in thick glasses, engrossed in the study guide in its hands.	手に{wrap:01}持っている参考書に読みふけ{wrap:01}る、厚底メガネをかけた黄色のブタの{wrap:01}像。	SLPS_026.37	1A761	77	rel:19CA4
 EXE_1A7B2	catalog	Scarlet Pig	緋色のブタ	SLPS_026.37	1A7B2	10	rel:19CA8
-EXE_1A7C0	catalog		どことなくアリエルに似た緋色のセク{wrap:01}シーなブタの{wrap:01}像。	SLPS_026.37	1A7C0	56	rel:19CAC
+EXE_1A7C0	catalog	A statue of a sexy scarlet pig that somehow looks a bit like Ariel.	どことなくアリエルに似た緋色のセク{wrap:01}シーなブタの{wrap:01}像。	SLPS_026.37	1A7C0	56	rel:19CAC
 EXE_1A7FC	catalog	Black-Haired Doll	黒髪の人形	SLPS_026.37	1A7FC	10	rel:19CB0
-EXE_1A80A	catalog		長い黒髪をした人{wrap:01}形。見開いた目が{wrap:01}なんとも不気味に感じ{wrap:01}る。	SLPS_026.37	1A80A	65	rel:19CB4
+EXE_1A80A	catalog	A doll with long black hair. Its wide-open eyes are downright creepy.	長い黒髪をした人{wrap:01}形。見開いた目が{wrap:01}なんとも不気味に感じ{wrap:01}る。	SLPS_026.37	1A80A	65	rel:19CB4
 EXE_1A84F	catalog	Blonde Doll	金髪の人形	SLPS_026.37	1A84F	10	rel:19CB8
-EXE_1A85D	catalog		美しい金髪と青い目をした少女の人{wrap:01}形。	SLPS_026.37	1A85D	39	rel:19CBC
+EXE_1A85D	catalog	A doll of a girl with beautiful blonde hair and blue eyes.	美しい金髪と青い目をした少女の人{wrap:01}形。	SLPS_026.37	1A85D	39	rel:19CBC
 EXE_1A888	catalog	Stuffed Dog	犬のぬいぐるみ	SLPS_026.37	1A888	14	rel:19CC0
-EXE_1A89A	catalog		マル{wrap:01}チーズをモ{wrap:01}チーフにしたかわいい犬のぬいぐる{wrap:01}み。	SLPS_026.37	1A89A	59	rel:19CC4
+EXE_1A89A	catalog	A cute stuffed dog modeled on a Maltese.	マル{wrap:01}チーズをモ{wrap:01}チーフにしたかわいい犬のぬいぐる{wrap:01}み。	SLPS_026.37	1A89A	59	rel:19CC4
 EXE_1A8D9	catalog	Cave Lake Brooch	地底湖のブ{wrap:01}ローチ	SLPS_026.37	1A8D9	19	rel:19CC8
 EXE_1A8F0	catalog	A brooch decorated with a man and a woman[n]gazing at each other.	互いに見つめあう男女の細工が施されたブ{wrap:01}ロー{wrap:01}チ。	SLPS_026.37	1A8F0	52	rel:19CCC
 EXE_1A928	catalog	Unused	欠番	SLPS_026.37	1A928	4	rel:19CD0
-EXE_1A930	catalog		さあ{wrap:01}みんなでスト{wrap:01}レッチ{wrap:01}だ！	SLPS_026.37	1A930	35	rel:19CD4
+EXE_1A930	catalog	Come on, everybody, let's stretch!	さあ{wrap:01}みんなでスト{wrap:01}レッチ{wrap:01}だ！	SLPS_026.37	1A930	35	rel:19CD4
 EXE_1A957	catalog	Mystery Ore	謎の鉱石	SLPS_026.37	1A957	8	rel:19CD8
-EXE_1A963	catalog		とても軽{wrap:01}い、不思議な鉱{wrap:01}石。	SLPS_026.37	1A963	32	rel:19CDC
+EXE_1A963	catalog	A very light mystery ore.	とても軽{wrap:01}い、不思議な鉱{wrap:01}石。	SLPS_026.37	1A963	32	rel:19CDC
 EXE_1A987	catalog	Unused	欠番	SLPS_026.37	1A987	4	rel:19CE0
-EXE_1A98F	catalog		血が付いた{wrap:01}ハンカチの切れ{wrap:01}端。	SLPS_026.37	1A98F	34	rel:19CE4
+EXE_1A98F	catalog	A handkerchief scrap stained with blood.	血が付いた{wrap:01}ハンカチの切れ{wrap:01}端。	SLPS_026.37	1A98F	34	rel:19CE4
 EXE_1A9B5	catalog	Snow Rabbit	雪のうさぎ	SLPS_026.37	1A9B5	10	rel:19CE8
 EXE_1A9C3	catalog	A beautiful little ornament made of glass.	ガラス細工の美しい小{wrap:01}物。	SLPS_026.37	1A9C3	27	rel:19CEC
 EXE_1A9E2	catalog	Seashell Ship	貝殻の船	SLPS_026.37	1A9E2	8	rel:19CF0
@@ -582,13 +582,13 @@ EXE_1A9EE	catalog	A palm-sized ship made of colorful seashells.	色とりどり�
 EXE_1AA26	catalog	Singing Butch Doll	歌う{wrap:01}ブッチ人形	SLPS_026.37	1AA26	17	rel:19CF8
 EXE_1AA3B	catalog	A sacred beast? A monster? A doll of[n]a mysterious animal in the middle of a song.	聖獣{wrap:01}か？　{wrap:01}モンス{wrap:01}ター{wrap:01}か？　謎の動物が{wrap:01}歌っている姿をかた{wrap:01}どった人{wrap:01}形。	SLPS_026.37	1AA3B	87	rel:19CFC
 EXE_1AA96	catalog	Exam Pass	受験証	SLPS_026.37	1AA96	6	rel:19D00
-EXE_1AAA0	catalog		ドラ{wrap:01}ゴンナイツの受験{wrap:01}票。{wrap:01}なんで{wrap:01}こんなものが{wrap:01}…？	SLPS_026.37	1AAA0	61	rel:19D04
+EXE_1AAA0	catalog	An Exam Pass for the Dragon Knights. What's something like this doing here...?	ドラ{wrap:01}ゴンナイツの受験{wrap:01}票。{wrap:01}なんで{wrap:01}こんなものが{wrap:01}…？	SLPS_026.37	1AAA0	61	rel:19D04
 EXE_1AAE1	catalog	Silver Skull	銀色のドクロ	SLPS_026.37	1AAE1	12	rel:19D08
 EXE_1AAF1	catalog	A skull ornament. It gleams silver.	ドクロの置{wrap:01}物。銀色に{wrap:01}光ってい{wrap:01}る。	SLPS_026.37	1AAF1	41	rel:19D0C
 EXE_1AB1E	catalog	Needle & Thread	針と糸	SLPS_026.37	1AB1E	6	rel:19D10
 EXE_1AB28	catalog	Surprisingly handy on a long journey.	長旅に{wrap:01}は、意外と重宝す{wrap:01}る。	SLPS_026.37	1AB28	32	rel:19D14
 EXE_1AB4C	catalog	Shangri-La Peach	桃源郷の桃	SLPS_026.37	1AB4C	10	rel:19D18
-EXE_1AB5A	catalog		究極の果{wrap:01}実。大食いやグルメが{wrap:01}好んで食べ{wrap:01}る。	SLPS_026.37	1AB5A	51	rel:19D1C
+EXE_1AB5A	catalog	The ultimate fruit. Big eaters and gourmets alike love it.	究極の果{wrap:01}実。大食いやグルメが{wrap:01}好んで食べ{wrap:01}る。	SLPS_026.37	1AB5A	51	rel:19D1C
 EXE_1AB91	catalog	Foot Flower	アシの花	SLPS_026.37	1AB91	8	rel:19D20
 EXE_1AB9D	catalog	An antidote ingredient. A pretty flower,[n]but it stinks like smelly feet.	解毒剤の原{wrap:01}料。きれいな花だ{wrap:01}が、足のにおいに似{wrap:01}た、臭い香りがす{wrap:01}る。	SLPS_026.37	1AB9D	76	rel:19D24
 EXE_1ABED	catalog	Hip Seed	コシの種	SLPS_026.37	1ABED	8	rel:19D28
@@ -598,206 +598,206 @@ EXE_1AC39	catalog	An antidote ingredient. Tastes awful.	解毒剤の原{wrap:01}
 EXE_1AC61	catalog	Shin Sprout	スネの芽	SLPS_026.37	1AC61	8	rel:19D38
 EXE_1AC6D	catalog	An antidote ingredient. A small, cute sprout.	解毒剤の原{wrap:01}料。小さくカワイイ{wrap:01}芽。	SLPS_026.37	1AC6D	38	rel:19D3C
 EXE_1AC97	catalog	White Knight Card	白騎士サ{wrap:01}イン色紙	SLPS_026.37	1AC97	19	rel:19D40
-EXE_1ACAE	catalog		{pair}『{indent}{name:00}{wrap:01}さん江　白騎{wrap:01}士』{outdent}と書かれたサ{wrap:02}イン。あまりうれしくない{wrap:01}…。	SLPS_026.37	1ACAE	79	rel:19D44
+EXE_1ACAE	catalog	An autograph that reads, "To [Alfred]-san, from the White Knight". Not much of a thrill...	{pair}『{indent}{name:00}{wrap:01}さん江　白騎{wrap:01}士』{outdent}と書かれたサ{wrap:02}イン。あまりうれしくない{wrap:01}…。	SLPS_026.37	1ACAE	79	rel:19D44
 EXE_1AD01	catalog	Lucky Charm	御守り	SLPS_026.37	1AD01	6	rel:19D48
-EXE_1AD0B	catalog		{wrap:01}ペン{wrap:01}ダント型のお守{wrap:01}り。	SLPS_026.37	1AD0B	31	rel:19D4C
+EXE_1AD0B	catalog	A lucky charm in the form of a pendant.	{wrap:01}ペン{wrap:01}ダント型のお守{wrap:01}り。	SLPS_026.37	1AD0B	31	rel:19D4C
 EXE_1AD2E	catalog	Withered Rose	しおれたバラ	SLPS_026.37	1AD2E	12	rel:19D50
-EXE_1AD3E	catalog		悲しくしおれた３本のバ{wrap:01}ラ。	SLPS_026.37	1AD3E	29	rel:19D54
+EXE_1AD3E	catalog	Three sadly withered roses.	悲しくしおれた３本のバ{wrap:01}ラ。	SLPS_026.37	1AD3E	29	rel:19D54
 EXE_1AD5F	catalog	Cherry Key	桜の鍵	SLPS_026.37	1AD5F	6	rel:19D58
-EXE_1AD69	catalog		桜の木で作られた古ぼけた{wrap:01}鍵。何に使うの{wrap:01}か？	SLPS_026.37	1AD69	48	rel:19D5C
+EXE_1AD69	catalog	A timeworn key made of cherry wood. What could it be for?	桜の木で作られた古ぼけた{wrap:01}鍵。何に使うの{wrap:01}か？	SLPS_026.37	1AD69	48	rel:19D5C
 EXE_1AD9D	catalog	Mysterious Note	謎の紙切れ	SLPS_026.37	1AD9D	10	rel:19D60
-EXE_1ADAB	catalog		{pair}「{indent}馬の位置を覚え{wrap:01}て、同じ位置に背向きの騎士がいる部屋を探しレ{wrap:01}バー操{wrap:01}作。失敗すると警備{wrap:01}兵」{outdent}とあ{wrap:01}る。	SLPS_026.37	1ADAB	117	rel:19D64
+EXE_1ADAB	catalog	"Note the horse's position. Find the room with a knight facing away in that spot and pull the lever. Fail and guards come."	{pair}「{indent}馬の位置を覚え{wrap:01}て、同じ位置に背向きの騎士がいる部屋を探しレ{wrap:01}バー操{wrap:01}作。失敗すると警備{wrap:01}兵」{outdent}とあ{wrap:01}る。	SLPS_026.37	1ADAB	117	rel:19D64
 EXE_1AF4C	catalog	Edge Stab	{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	1AF4C	20	rel:1AE60
-EXE_1AF64	catalog		{wrap:01}ダッ{wrap:01}シュから敵を突き刺す{wrap:01}技。命中率が高{wrap:01}い。	SLPS_026.37	1AF64	54	rel:1AE64
+EXE_1AF64	catalog	A stab at the enemy from a dash. High accuracy.	{wrap:01}ダッ{wrap:01}シュから敵を突き刺す{wrap:01}技。命中率が高{wrap:01}い。	SLPS_026.37	1AF64	54	rel:1AE64
 EXE_1AF9E	catalog	Air Strike	エアストライク	SLPS_026.37	1AF9E	14	rel:1AE68
-EXE_1AFB0	catalog		真空の刃で敵を攻撃する{wrap:01}技。風属{wrap:01}性。	SLPS_026.37	1AFB0	40	rel:1AE6C
+EXE_1AFB0	catalog	Attacks the enemy with a vacuum blade. Wind element.	真空の刃で敵を攻撃する{wrap:01}技。風属{wrap:01}性。	SLPS_026.37	1AFB0	40	rel:1AE6C
 EXE_1AFDC	catalog	Death Flicker	デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1AFDC	20	rel:1AE70
-EXE_1AFF4	catalog		光弾が敵を襲{wrap:01}う。風属{wrap:01}性。	SLPS_026.37	1AFF4	30	rel:1AE74
+EXE_1AFF4	catalog	Bolts of light strike the enemy. Wind element.	光弾が敵を襲{wrap:01}う。風属{wrap:01}性。	SLPS_026.37	1AFF4	30	rel:1AE74
 EXE_1B016	catalog	Triple Stab	ス{wrap:01}リース{wrap:01}タッブ	SLPS_026.37	1B016	20	rel:1AE78
-EXE_1B02E	catalog		東洋の剣豪があみだした突きの奥{wrap:01}義。敵をたまに沈黙させ{wrap:01}る。土属{wrap:01}性。	SLPS_026.37	1B02E	73	rel:1AE7C
+EXE_1B02E	catalog	A secret thrust devised by a swordmaster from the East. Sometimes silences the enemy. Earth element.	東洋の剣豪があみだした突きの奥{wrap:01}義。敵をたまに沈黙させ{wrap:01}る。土属{wrap:01}性。	SLPS_026.37	1B02E	73	rel:1AE7C
 EXE_1B07B	catalog	Dragon Roar	ドラ{wrap:01}ゴンロア	SLPS_026.37	1B07B	15	rel:1AE80
-EXE_1B08E	catalog		火の竜を召喚{wrap:01}し、敵を焼き払う最終奥{wrap:01}義。	SLPS_026.37	1B08E	44	rel:1AE84
+EXE_1B08E	catalog	The ultimate secret Art. Summons a fire dragon that burns enemies to ashes.	火の竜を召喚{wrap:01}し、敵を焼き払う最終奥{wrap:01}義。	SLPS_026.37	1B08E	44	rel:1AE84
 EXE_1B0BE	catalog	Heat Slash	{wrap:01}ヒートス{wrap:01}ラッ{wrap:01}シュ	SLPS_026.37	1B0BE	25	rel:1AE88
-EXE_1B0DB	catalog		敵横１列をなぎ払{wrap:01}う。火属{wrap:01}性。	SLPS_026.37	1B0DB	34	rel:1AE8C
+EXE_1B0DB	catalog	Mows down one row of enemies. Fire element.	敵横１列をなぎ払{wrap:01}う。火属{wrap:01}性。	SLPS_026.37	1B0DB	34	rel:1AE8C
 EXE_1B101	catalog	Genocide	{wrap:01}ジェノサイド	SLPS_026.37	1B101	15	rel:1AE90
-EXE_1B114	catalog		風の竜を召喚{wrap:01}し、敵全体を切り刻{wrap:01}む。風属{wrap:01}性。	SLPS_026.37	1B114	51	rel:1AE94
+EXE_1B114	catalog	Summons a wind dragon that cuts all enemies to ribbons. Wind element.	風の竜を召喚{wrap:01}し、敵全体を切り刻{wrap:01}む。風属{wrap:01}性。	SLPS_026.37	1B114	51	rel:1AE94
 EXE_1B14B	catalog	Stormy Departure	時化の出港	SLPS_026.37	1B14B	10	rel:1AE98
-EXE_1B159	catalog		目をつ{wrap:01}ぶっ{wrap:01}て、大きく振り下ろ{wrap:01}す。水属性でクリ{wrap:01}ティカル率が高{wrap:01}い。	SLPS_026.37	1B159	77	rel:1AE9C
+EXE_1B159	catalog	Close your eyes and take one big downward swing. Water element, with a high critical rate.	目をつ{wrap:01}ぶっ{wrap:01}て、大きく振り下ろ{wrap:01}す。水属性でクリ{wrap:01}ティカル率が高{wrap:01}い。	SLPS_026.37	1B159	77	rel:1AE9C
 EXE_1B1AA	catalog	Isle of Dreams	夢の島	SLPS_026.37	1B1AA	6	rel:1AEA0
-EXE_1B1B4	catalog		攻撃力を一時的に上{wrap:01}昇。	SLPS_026.37	1B1B4	25	rel:1AEA4
+EXE_1B1B4	catalog	Temporarily raises Attack.	攻撃力を一時的に上{wrap:01}昇。	SLPS_026.37	1B1B4	25	rel:1AEA4
 EXE_1B1D1	catalog	Strait Crossing	海峡横断	SLPS_026.37	1B1D1	8	rel:1AEA8
-EXE_1B1DD	catalog		武器を横に構え敵横１列を攻{wrap:01}撃。水属{wrap:01}性。	SLPS_026.37	1B1DD	44	rel:1AEAC
+EXE_1B1DD	catalog	Holds the weapon sideways to attack one row of enemies. Water element.	武器を横に構え敵横１列を攻{wrap:01}撃。水属{wrap:01}性。	SLPS_026.37	1B1DD	44	rel:1AEAC
 EXE_1B20D	catalog	Dolphin's Blessing	イルカの祝福	SLPS_026.37	1B20D	12	rel:1AEB0
-EXE_1B21D	catalog		味方１人のＨＰを回{wrap:01}復。たまに失敗す{wrap:01}る。	SLPS_026.37	1B21D	44	rel:1AEB4
+EXE_1B21D	catalog	Restores HP to one ally. Sometimes fails.	味方１人のＨＰを回{wrap:01}復。たまに失敗す{wrap:01}る。	SLPS_026.37	1B21D	44	rel:1AEB4
 EXE_1B24D	catalog	Ghost Ship	幽霊船	SLPS_026.37	1B24D	6	rel:1AEB8
-EXE_1B257	catalog		凍ら{wrap:01}せ、敵の動きを封{wrap:01}じ、雷を落と{wrap:01}す。水属{wrap:01}性。	SLPS_026.37	1B257	56	rel:1AEBC
+EXE_1B257	catalog	Freezes the enemy in place, then brings down a thunderbolt. Water element.	凍ら{wrap:01}せ、敵の動きを封{wrap:01}じ、雷を落と{wrap:01}す。水属{wrap:01}性。	SLPS_026.37	1B257	56	rel:1AEBC
 EXE_1B293	catalog	Sea Dragon	海竜	SLPS_026.37	1B293	4	rel:1AEC0
-EXE_1B29B	catalog		海竜の怒り{wrap:01}を、敵に叩き付け{wrap:01}る。水属{wrap:01}性。	SLPS_026.37	1B29B	47	rel:1AEC4
+EXE_1B29B	catalog	Slams the wrath of the Sea Dragon into the enemy. Water element.	海竜の怒り{wrap:01}を、敵に叩き付け{wrap:01}る。水属{wrap:01}性。	SLPS_026.37	1B29B	47	rel:1AEC4
 EXE_1B2CE	catalog	Second Star	セ{wrap:01}カンドス{wrap:01}ター	SLPS_026.37	1B2CE	20	rel:1AEC8
-EXE_1B2E6	catalog		敵を２回連続で斬りつけ{wrap:01}る。ＨＰ吸{wrap:01}収。	SLPS_026.37	1B2E6	42	rel:1AECC
+EXE_1B2E6	catalog	Slashes the enemy twice in a row. Absorbs HP.	敵を２回連続で斬りつけ{wrap:01}る。ＨＰ吸{wrap:01}収。	SLPS_026.37	1B2E6	42	rel:1AECC
 EXE_1B314	catalog	Misty Moon	ミス{wrap:01}ティ{wrap:02}ムーン	SLPS_026.37	1B314	20	rel:1AED0
-EXE_1B32C	catalog		月が動きを封{wrap:01}じ、２つの光弾が貫{wrap:01}く。一撃必殺だが命中率が低{wrap:01}い。	SLPS_026.37	1B32C	69	rel:1AED4
+EXE_1B32C	catalog	The moon binds the enemy and two bolts of light pierce through. Kills in one hit, but has low accuracy.	月が動きを封{wrap:01}じ、２つの光弾が貫{wrap:01}く。一撃必殺だが命中率が低{wrap:01}い。	SLPS_026.37	1B32C	69	rel:1AED4
 EXE_1B375	catalog	Lucifer	{wrap:01}ルーサ{wrap:02}ファー	SLPS_026.37	1B375	18	rel:1AED8
-EXE_1B38B	catalog		無数の光弾が敵全体を攻撃す{wrap:01}る。火属{wrap:01}性。	SLPS_026.37	1B38B	44	rel:1AEDC
+EXE_1B38B	catalog	Countless bolts of light attack all enemies. Fire element.	無数の光弾が敵全体を攻撃す{wrap:01}る。火属{wrap:01}性。	SLPS_026.37	1B38B	44	rel:1AEDC
 EXE_1B3BB	catalog	Meditation	メ{wrap:01}ディ{wrap:01}テー{wrap:02}ション	SLPS_026.37	1B3BB	25	rel:1AEE0
-EXE_1B3D8	catalog		集中{wrap:01}し、ＥＰを回{wrap:01}復。	SLPS_026.37	1B3D8	26	rel:1AEE4
+EXE_1B3D8	catalog	Concentrates to restore EP.	集中{wrap:01}し、ＥＰを回{wrap:01}復。	SLPS_026.37	1B3D8	26	rel:1AEE4
 EXE_1B3F6	catalog	Counter	カ{wrap:01}ウン{wrap:01}ター	SLPS_026.37	1B3F6	16	rel:1AEE8
-EXE_1B40A	catalog		相手の攻撃と同時{wrap:01}に、こちらも攻撃を仕掛け{wrap:01}る。	SLPS_026.37	1B40A	50	rel:1AEEC
+EXE_1B40A	catalog	Strikes back at the very moment the opponent attacks.	相手の攻撃と同時{wrap:01}に、こちらも攻撃を仕掛け{wrap:01}る。	SLPS_026.37	1B40A	50	rel:1AEEC
 EXE_1B440	catalog	Guard Break	{wrap:01}ガードブレイク	SLPS_026.37	1B440	17	rel:1AEF0
-EXE_1B455	catalog		相手の防御を崩し{wrap:01}て、防御力を低下させ{wrap:01}る。	SLPS_026.37	1B455	46	rel:1AEF4
+EXE_1B455	catalog	Breaks through the opponent's guard and lowers Defense.	相手の防御を崩し{wrap:01}て、防御力を低下させ{wrap:01}る。	SLPS_026.37	1B455	46	rel:1AEF4
 EXE_1B487	catalog	Attack	ア{wrap:01}タック	SLPS_026.37	1B487	11	rel:1AEF8
-EXE_1B496	catalog		敵を攻撃す{wrap:01}る。	SLPS_026.37	1B496	17	rel:1AEFC
+EXE_1B496	catalog	Attacks the enemy.	敵を攻撃す{wrap:01}る。	SLPS_026.37	1B496	17	rel:1AEFC
 EXE_1B4AB	catalog	Buster Down	バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	1B4AB	20	rel:1AF00
-EXE_1B4C3	catalog		敵横１列を薙ぎ払{wrap:01}う。	SLPS_026.37	1B4C3	23	rel:1AF04
+EXE_1B4C3	catalog	Mows down one row of enemies.	敵横１列を薙ぎ払{wrap:01}う。	SLPS_026.37	1B4C3	23	rel:1AF04
 EXE_1B4DE	catalog	Hard Shot	{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	1B4DE	20	rel:1AF08
-EXE_1B4F6	catalog		遠くの敵を攻撃でき{wrap:01}る。	SLPS_026.37	1B4F6	25	rel:1AF0C
+EXE_1B4F6	catalog	Can attack distant enemies.	遠くの敵を攻撃でき{wrap:01}る。	SLPS_026.37	1B4F6	25	rel:1AF0C
 EXE_1B513	catalog	Fang	{wrap:02}ファング	SLPS_026.37	1B513	11	rel:1AF10
-EXE_1B522	catalog		狼の咆哮{wrap:01}が、無数の光弾を呼び寄せ{wrap:01}る。風属{wrap:01}性。	SLPS_026.37	1B522	53	rel:1AF14
+EXE_1B522	catalog	The howl of a wolf calls up countless bolts of light. Wind element.	狼の咆哮{wrap:01}が、無数の光弾を呼び寄せ{wrap:01}る。風属{wrap:01}性。	SLPS_026.37	1B522	53	rel:1AF14
 EXE_1B55B	catalog	Gas	ガス	SLPS_026.37	1B55B	4	rel:1AF18
-EXE_1B563	catalog		いろいろな病原菌を散布す{wrap:01}る。	SLPS_026.37	1B563	31	rel:1AF1C
+EXE_1B563	catalog	Spreads all sorts of germs around.	いろいろな病原菌を散布す{wrap:01}る。	SLPS_026.37	1B563	31	rel:1AF1C
 EXE_1B586	catalog	War Cry	怒号	SLPS_026.37	1B586	4	rel:1AF20
-EXE_1B58E	catalog		凄まじい怒号で敵全体を威圧{wrap:01}し、攻撃力を低下させ{wrap:01}る。	SLPS_026.37	1B58E	56	rel:1AF24
+EXE_1B58E	catalog	Cows all enemies with a terrifying roar and lowers their Attack.	凄まじい怒号で敵全体を威圧{wrap:01}し、攻撃力を低下させ{wrap:01}る。	SLPS_026.37	1B58E	56	rel:1AF24
 EXE_1B5CA	catalog	Roulette	{wrap:01}ルー{wrap:01}レット	SLPS_026.37	1B5CA	16	rel:1AF28
-EXE_1B5DE	catalog		{wrap:01}技、魔法のどれかの効果が発生す{wrap:01}る。	SLPS_026.37	1B5DE	40	rel:1AF2C
+EXE_1B5DE	catalog	Triggers the effect of any one of the Arts or spells.	{wrap:01}技、魔法のどれかの効果が発生す{wrap:01}る。	SLPS_026.37	1B5DE	40	rel:1AF2C
 EXE_1B60A	catalog	Focus	精神集中	SLPS_026.37	1B60A	8	rel:1AF30
-EXE_1B616	catalog		ＥＰを少しだけ回{wrap:01}復。	SLPS_026.37	1B616	23	rel:1AF34
+EXE_1B616	catalog	Restores just a little EP.	ＥＰを少しだけ回{wrap:01}復。	SLPS_026.37	1B616	23	rel:1AF34
 EXE_1B631	catalog	Punch	殴る	SLPS_026.37	1B631	4	rel:1AF38
-EXE_1B639	catalog		そのものズバリ敵を殴{wrap:01}る。	SLPS_026.37	1B639	27	rel:1AF3C
+EXE_1B639	catalog	Exactly what it says: punches the enemy.	そのものズバリ敵を殴{wrap:01}る。	SLPS_026.37	1B639	27	rel:1AF3C
 EXE_1B690	catalog	Mint Dance	{wrap:01}ミント{wrap:01}ダンス	SLPS_026.37	1B690	18	rel:1B664
-EXE_1B6A6	catalog		{wrap:01}ミント{wrap:02}ちゃんが不思議な儀式を行{wrap:01}う。	SLPS_026.37	1B6A6	43	rel:1B668
+EXE_1B6A6	catalog	Mint-chan performs a mysterious ritual.	{wrap:01}ミント{wrap:02}ちゃんが不思議な儀式を行{wrap:01}う。	SLPS_026.37	1B6A6	43	rel:1B668
 EXE_1B6D5	catalog	Kiss of Passion	情熱の{wrap:01}ベーゼ	SLPS_026.37	1B6D5	15	rel:1B66C
-EXE_1B6E8	catalog		モアモアの情熱的な攻{wrap:01}撃。	SLPS_026.37	1B6E8	27	rel:1B670
+EXE_1B6E8	catalog	Moamoa's passionate attack.	モアモアの情熱的な攻{wrap:01}撃。	SLPS_026.37	1B6E8	27	rel:1B670
 EXE_1B707	catalog	Honey Punch	ハ{wrap:01}ニー{wrap:01}パンチ	SLPS_026.37	1B707	18	rel:1B674
-EXE_1B71D	catalog		ハ{wrap:01}ニーが駆け抜け{wrap:01}る。	SLPS_026.37	1B71D	26	rel:1B678
+EXE_1B71D	catalog	Honey goes racing through.	ハ{wrap:01}ニーが駆け抜け{wrap:01}る。	SLPS_026.37	1B71D	26	rel:1B678
 EXE_1B73B	catalog	Dogu Encounter	未知との{wrap:01}ソー{wrap:01}グー	SLPS_026.37	1B73B	22	rel:1B67C
-EXE_1B755	catalog		ド{wrap:01}グーが飛来す{wrap:01}る。	SLPS_026.37	1B755	24	rel:1B680
+EXE_1B755	catalog	Dogu comes flying in.	ド{wrap:01}グーが飛来す{wrap:01}る。	SLPS_026.37	1B755	24	rel:1B680
 EXE_1B7DC	catalog	Avoiding	ア{wrap:01}ヴォイ{wrap:02}ディング	SLPS_026.37	1B7DC	22	rel:1B780
-EXE_1B7F6	catalog		敵の物理攻撃を必ず避け{wrap:01}る。持続効果２{wrap:02}ターン	SLPS_026.37	1B7F6	48	rel:1B784
+EXE_1B7F6	catalog	Always dodges enemy physical attacks. Lasts 2 turns.	敵の物理攻撃を必ず避け{wrap:01}る。持続効果２{wrap:02}ターン	SLPS_026.37	1B7F6	48	rel:1B784
 EXE_1B82A	catalog	Hard Guard	{wrap:01}ハード{wrap:01}ガード	SLPS_026.37	1B82A	18	rel:1B788
-EXE_1B840	catalog		精神を集中すること{wrap:01}で、全てのダ{wrap:01}メージを最小限に抑え{wrap:01}る。持続効果２{wrap:02}ターン	SLPS_026.37	1B840	82	rel:1B78C
+EXE_1B840	catalog	Focuses the mind to keep all damage to a minimum. Lasts 2 turns.	精神を集中すること{wrap:01}で、全てのダ{wrap:01}メージを最小限に抑え{wrap:01}る。持続効果２{wrap:02}ターン	SLPS_026.37	1B840	82	rel:1B78C
 EXE_1B896	catalog	One for All	{wrap:01}ワン{wrap:02}フォー{wrap:01}オール	SLPS_026.37	1B896	25	rel:1B790
-EXE_1B8B3	catalog		仲間への攻撃をすべて使用者が受け止め{wrap:01}る。	SLPS_026.37	1B8B3	43	rel:1B794
+EXE_1B8B3	catalog	The user takes every attack aimed at an ally.	仲間への攻撃をすべて使用者が受け止め{wrap:01}る。	SLPS_026.37	1B8B3	43	rel:1B794
 EXE_1B8E2	catalog	Hide Behind	後ろに隠れる	SLPS_026.37	1B8E2	12	rel:1B798
-EXE_1B8F2	catalog		{wrap:01}パー{wrap:01}ティの誰かの背後に隠れて攻撃を回{wrap:01}避。１人きりのときは無{wrap:01}効。	SLPS_026.37	1B8F2	74	rel:1B79C
+EXE_1B8F2	catalog	Hides behind someone in the party to dodge attacks. No effect when alone.	{wrap:01}パー{wrap:01}ティの誰かの背後に隠れて攻撃を回{wrap:01}避。１人きりのときは無{wrap:01}効。	SLPS_026.37	1B8F2	74	rel:1B79C
 EXE_1B940	catalog	Patience	ペイ{wrap:02}シャンス	SLPS_026.37	1B940	15	rel:1B7A0
-EXE_1B953	catalog		物理攻撃を無効化{wrap:01}し、魔法攻撃ダ{wrap:01}メージを減{wrap:01}少。持続効果２{wrap:02}ターン	SLPS_026.37	1B953	72	rel:1B7A4
+EXE_1B953	catalog	Nullifies physical attacks and reduces damage from magic attacks. Lasts 2 turns.	物理攻撃を無効化{wrap:01}し、魔法攻撃ダ{wrap:01}メージを減{wrap:01}少。持続効果２{wrap:02}ターン	SLPS_026.37	1B953	72	rel:1B7A4
 EXE_1B99F	catalog	Night Vision	ナイト{wrap:01}ヴィ{wrap:02}ジョン	SLPS_026.37	1B99F	22	rel:1B7A8
-EXE_1B9B9	catalog		素早い動きで攻撃を回{wrap:01}避。全ての攻撃を無効{wrap:01}化。	SLPS_026.37	1B9B9	50	rel:1B7AC
+EXE_1B9B9	catalog	Dodges attacks with swift movements. Nullifies all attacks.	素早い動きで攻撃を回{wrap:01}避。全ての攻撃を無効{wrap:01}化。	SLPS_026.37	1B9B9	50	rel:1B7AC
 EXE_1B9EF	catalog	Shine Guard	{wrap:01}シャ{wrap:01}イン{wrap:01}ガード	SLPS_026.37	1B9EF	23	rel:1B7B0
-EXE_1BA0A	catalog		光の壁{wrap:01}が、魔法攻撃の威力を和らげ{wrap:01}る。持続効果３{wrap:02}ターン	SLPS_026.37	1BA0A	61	rel:1B7B4
+EXE_1BA0A	catalog	A wall of light softens the power of magic attacks. Lasts 3 turns.	光の壁{wrap:01}が、魔法攻撃の威力を和らげ{wrap:01}る。持続効果３{wrap:02}ターン	SLPS_026.37	1BA0A	61	rel:1B7B4
 EXE_1BA4B	catalog	Seldom	セルダム	SLPS_026.37	1BA4B	8	rel:1B7B8
-EXE_1BA57	catalog		全ての攻撃を防{wrap:01}ぐ。持続効果２{wrap:02}ターン	SLPS_026.37	1BA57	40	rel:1B7BC
+EXE_1BA57	catalog	Blocks all attacks. Lasts 2 turns.	全ての攻撃を防{wrap:01}ぐ。持続効果２{wrap:02}ターン	SLPS_026.37	1BA57	40	rel:1B7BC
 EXE_1BA83	catalog	Magic Guard	マ{wrap:01}ジック{wrap:01}ガード	SLPS_026.37	1BA83	20	rel:1B7C0
-EXE_1BA9B	catalog		魔法攻撃が効かなくな{wrap:01}る。持続効果２{wrap:02}ターン	SLPS_026.37	1BA9B	46	rel:1B7C4
+EXE_1BA9B	catalog	Magic attacks have no effect. Lasts 2 turns.	魔法攻撃が効かなくな{wrap:01}る。持続効果２{wrap:02}ターン	SLPS_026.37	1BA9B	46	rel:1B7C4
 EXE_1BACD	catalog	Guard	{wrap:01}ガード	SLPS_026.37	1BACD	9	rel:1B7C8
-EXE_1BADA	catalog		敵の攻撃を最小限に食い止め{wrap:01}る。物理攻撃ダ{wrap:01}メージを減{wrap:01}少。	SLPS_026.37	1BADA	63	rel:1B7CC
+EXE_1BADA	catalog	Holds enemy attacks to a bare minimum. Reduces damage from physical attacks.	敵の攻撃を最小限に食い止め{wrap:01}る。物理攻撃ダ{wrap:01}メージを減{wrap:01}少。	SLPS_026.37	1BADA	63	rel:1B7CC
 EXE_1BB80	catalog	Flower Moon	花月	SLPS_026.37	1BB80	4	rel:1BB3C
-EXE_1BB88	catalog		有名な剣術家が編み出した秘{wrap:01}剣。	SLPS_026.37	1BB88	33	rel:1BB40
+EXE_1BB88	catalog	A secret sword technique devised by a famous swordsman.	有名な剣術家が編み出した秘{wrap:01}剣。	SLPS_026.37	1BB88	33	rel:1BB40
 EXE_1BBAD	catalog	Meteor	流星	SLPS_026.37	1BBAD	4	rel:1BB44
-EXE_1BBB5	catalog		無数の光弾が敵全体を襲{wrap:01}う。	SLPS_026.37	1BBB5	29	rel:1BB48
+EXE_1BBB5	catalog	Countless bolts of light strike all enemies.	無数の光弾が敵全体を襲{wrap:01}う。	SLPS_026.37	1BBB5	29	rel:1BB48
 EXE_1BBD6	catalog	Giant Washtub	大タライ	SLPS_026.37	1BBD6	8	rel:1BB4C
-EXE_1BBE2	catalog		大きなタライが敵全体を圧死させ{wrap:01}る。	SLPS_026.37	1BBE2	37	rel:1BB50
+EXE_1BBE2	catalog	A great big washtub crushes all enemies to death.	大きなタライが敵全体を圧死させ{wrap:01}る。	SLPS_026.37	1BBE2	37	rel:1BB50
 EXE_1BC0B	catalog	Hell	ヘル	SLPS_026.37	1BC0B	4	rel:1BB54
-EXE_1BC13	catalog		魔法陣で{wrap:01}包んだもの全てを破壊す{wrap:01}る。	SLPS_026.37	1BC13	40	rel:1BB58
+EXE_1BC13	catalog	Destroys everything wrapped in its magic circle.	魔法陣で{wrap:01}包んだもの全てを破壊す{wrap:01}る。	SLPS_026.37	1BC13	40	rel:1BB58
 EXE_1BC3F	catalog	Intense	{wrap:01}イン{wrap:01}テンス	SLPS_026.37	1BC3F	16	rel:1BB5C
-EXE_1BC53	catalog		２匹の竜が現れる幻の{wrap:01}技。	SLPS_026.37	1BC53	27	rel:1BB60
+EXE_1BC53	catalog	A legendary Art in which two dragons appear.	２匹の竜が現れる幻の{wrap:01}技。	SLPS_026.37	1BC53	27	rel:1BB60
 EXE_1BC9C	catalog	Arloss	{wrap:01}アー{wrap:01}ロッス	SLPS_026.37	1BC9C	16	rel:1BC78
-EXE_1BCB0	catalog		土の塊が敵１体を襲{wrap:01}う。	SLPS_026.37	1BCB0	25	rel:1BC7C
+EXE_1BCB0	catalog	A clump of earth strikes one enemy.	土の塊が敵１体を襲{wrap:01}う。	SLPS_026.37	1BCB0	25	rel:1BC7C
 EXE_1BCCD	catalog	Arjess	{wrap:01}アー{wrap:01}ジェス	SLPS_026.37	1BCCD	16	rel:1BC80
-EXE_1BCE1	catalog		巨大な岩が敵横１列の上に落下してく{wrap:01}る。	SLPS_026.37	1BCE1	41	rel:1BC84
+EXE_1BCE1	catalog	A giant rock falls on one row of enemies.	巨大な岩が敵横１列の上に落下してく{wrap:01}る。	SLPS_026.37	1BCE1	41	rel:1BC84
 EXE_1BD0E	catalog	Arquess	{wrap:01}アーク{wrap:01}ウェス	SLPS_026.37	1BD0E	18	rel:1BC88
 EXE_1BD24	catalog	Giant rocks crush all enemies.	巨大な岩が敵全体をつぶ{wrap:01}す。	SLPS_026.37	1BD24	29	rel:1BC8C
 EXE_1BD45	catalog	Raging Gaia	{wrap:01}レー{wrap:01}ジングガイア	SLPS_026.37	1BD45	22	rel:1BC90
-EXE_1BD5F	catalog		地面が抜{wrap:01}け、敵を異次元に誘{wrap:01}う。	SLPS_026.37	1BD5F	36	rel:1BC94
+EXE_1BD5F	catalog	The ground gives way, sending the enemy off to another dimension.	地面が抜{wrap:01}け、敵を異次元に誘{wrap:01}う。	SLPS_026.37	1BD5F	36	rel:1BC94
 EXE_1BDB0	catalog	Warlater	{wrap:02}ウォーレイ{wrap:01}ター	SLPS_026.37	1BDB0	20	rel:1BD8C
 EXE_1BDC8	catalog	A block of ice strikes one enemy.	氷塊が敵１体を襲{wrap:01}う。	SLPS_026.37	1BDC8	23	rel:1BD90
 EXE_1BDE3	catalog	Warflutter	{wrap:02}ウォーフ{wrap:01}ラッ{wrap:01}ター	SLPS_026.37	1BDE3	25	rel:1BD94
-EXE_1BE00	catalog		冷気が敵横１列を凍らせ{wrap:01}る。	SLPS_026.37	1BE00	29	rel:1BD98
+EXE_1BE00	catalog	Freezing air ices over one row of enemies.	冷気が敵横１列を凍らせ{wrap:01}る。	SLPS_026.37	1BE00	29	rel:1BD98
 EXE_1BE21	catalog	Wardisaster	{wrap:02}ウォー{wrap:01}ディザス{wrap:01}ター	SLPS_026.37	1BE21	27	rel:1BD9C
-EXE_1BE40	catalog		猛吹雪が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	1BE40	29	rel:1BDA0
+EXE_1BE40	catalog	A raging blizzard attacks all enemies.	猛吹雪が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	1BE40	29	rel:1BDA0
 EXE_1BE61	catalog	Anger	{wrap:01}アン{wrap:01}ガー	SLPS_026.37	1BE61	14	rel:1BDA4
-EXE_1BE73	catalog		あらゆる水害が起き{wrap:01}る。	SLPS_026.37	1BE73	25	rel:1BDA8
+EXE_1BE73	catalog	Brings on every kind of water disaster there is.	あらゆる水害が起き{wrap:01}る。	SLPS_026.37	1BE73	25	rel:1BDA8
 EXE_1BEB8	catalog	Sunfine	{wrap:01}サン{wrap:01}ファ{wrap:01}イン	SLPS_026.37	1BEB8	21	rel:1BE94
 EXE_1BED1	catalog	A fireball strikes one enemy.	敵１体を火の玉が襲{wrap:01}う。	SLPS_026.37	1BED1	25	rel:1BE98
 EXE_1BEEE	catalog	Sunhiton	{wrap:01}サンヒ{wrap:01}トン	SLPS_026.37	1BEEE	16	rel:1BE9C
-EXE_1BF02	catalog		敵横１列を火柱が襲{wrap:01}う。	SLPS_026.37	1BF02	25	rel:1BEA0
+EXE_1BF02	catalog	A pillar of fire strikes one row of enemies.	敵横１列を火柱が襲{wrap:01}う。	SLPS_026.37	1BF02	25	rel:1BEA0
 EXE_1BF1F	catalog	Sunrame	{wrap:01}サンレイム	SLPS_026.37	1BF1F	13	rel:1BEA4
 EXE_1BF30	catalog	Tremendous flames strike all enemies.	凄まじい炎が敵全体を襲{wrap:01}う。	SLPS_026.37	1BF30	29	rel:1BEA8
 EXE_1BF51	catalog	Explosion	イクスプ{wrap:01}ロー{wrap:02}ジョン	SLPS_026.37	1BF51	24	rel:1BEAC
-EXE_1BF6D	catalog		熱エネル{wrap:01}ギーが大爆発す{wrap:01}る。	SLPS_026.37	1BF6D	32	rel:1BEB0
+EXE_1BF6D	catalog	Heat energy goes off in a massive explosion.	熱エネル{wrap:01}ギーが大爆発す{wrap:01}る。	SLPS_026.37	1BF6D	32	rel:1BEB0
 EXE_1BFBC	catalog	Wivacuum	{wrap:02}ウィーベ{wrap:01}キュアム	SLPS_026.37	1BFBC	22	rel:1BF98
 EXE_1BFD6	catalog	A tornado forms and rips one enemy apart.	竜巻が発生{wrap:01}し、敵１体を引き裂{wrap:01}く。	SLPS_026.37	1BFD6	38	rel:1BF9C
 EXE_1C000	catalog	Wistord	{wrap:02}ウィース{wrap:01}トード	SLPS_026.37	1C000	20	rel:1BFA0
-EXE_1C018	catalog		電気を帯びた空気の固まりが敵横１列を襲{wrap:01}う。	SLPS_026.37	1C018	45	rel:1BFA4
+EXE_1C018	catalog	A mass of electrically charged air strikes one row of enemies.	電気を帯びた空気の固まりが敵横１列を襲{wrap:01}う。	SLPS_026.37	1C018	45	rel:1BFA4
 EXE_1C049	catalog	Wisind	{wrap:02}ウィーサ{wrap:01}インド	SLPS_026.37	1C049	20	rel:1BFA8
-EXE_1C061	catalog		巨大な竜巻が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	1C061	33	rel:1BFAC
+EXE_1C061	catalog	A giant tornado attacks all enemies.	巨大な竜巻が敵全体を攻撃す{wrap:01}る。	SLPS_026.37	1C061	33	rel:1BFAC
 EXE_1C086	catalog	Death Breath	デスブレス	SLPS_026.37	1C086	10	rel:1BFB0
-EXE_1C094	catalog		死神の吐息が敵全体を襲{wrap:01}う。	SLPS_026.37	1C094	29	rel:1BFB4
+EXE_1C094	catalog	The breath of the Grim Reaper strikes all enemies.	死神の吐息が敵全体を襲{wrap:01}う。	SLPS_026.37	1C094	29	rel:1BFB4
 EXE_1C0E8	catalog	Recure	リ{wrap:01}キュ{wrap:01}アー	SLPS_026.37	1C0E8	16	rel:1C0BC
 EXE_1C0FC	catalog	An angel's small blessing[n]restores one ally's HP.	天使の小さな祝福によ{wrap:01}り、１人のＨＰを回復させ{wrap:01}る。	SLPS_026.37	1C0FC	54	rel:1C0C0
 EXE_1C136	catalog	Savebody	セイバ{wrap:01}ディ	SLPS_026.37	1C136	13	rel:1C0C4
-EXE_1C147	catalog		天使達の歌声によ{wrap:01}り、味方全員のＨＰを回復させ{wrap:01}る。	SLPS_026.37	1C147	54	rel:1C0C8
+EXE_1C147	catalog	The singing of angels restores HP to all allies.	天使達の歌声によ{wrap:01}り、味方全員のＨＰを回復させ{wrap:01}る。	SLPS_026.37	1C147	54	rel:1C0C8
 EXE_1C181	catalog	Toarl	ト{wrap:01}アール	SLPS_026.37	1C181	11	rel:1C0CC
-EXE_1C190	catalog		女神の祝福によ{wrap:01}り、味方１人の状態異常{pair}（マ{wrap:01}ヒ、眠{wrap:01}り、{wrap:01}毒、混{wrap:01}乱、沈{wrap:01}黙）を回{wrap:01}復。	SLPS_026.37	1C190	97	rel:1C0D0
+EXE_1C190	catalog	A goddess's blessing heals one ally's ailments (paralysis, sleep, poison, confusion, silence).	女神の祝福によ{wrap:01}り、味方１人の状態異常{pair}（マ{wrap:01}ヒ、眠{wrap:01}り、{wrap:01}毒、混{wrap:01}乱、沈{wrap:01}黙）を回{wrap:01}復。	SLPS_026.37	1C190	97	rel:1C0D0
 EXE_1C1F5	catalog	Again	アゲ{wrap:01}イン	SLPS_026.37	1C1F5	11	rel:1C0D4
-EXE_1C204	catalog		神の小さな祝福によ{wrap:01}り、ＨＰ１で仲間を復活させ{wrap:01}る。	SLPS_026.37	1C204	54	rel:1C0D8
+EXE_1C204	catalog	A small divine blessing revives an ally with 1 HP.	神の小さな祝福によ{wrap:01}り、ＨＰ１で仲間を復活させ{wrap:01}る。	SLPS_026.37	1C204	54	rel:1C0D8
 EXE_1C23E	catalog	Effection	イ{wrap:01}フェク{wrap:02}ション	SLPS_026.37	1C23E	20	rel:1C0DC
-EXE_1C256	catalog		神の祈りを仲間に与{wrap:01}え、ＨＰを最大の状態で復活させ{wrap:01}る。	SLPS_026.37	1C256	58	rel:1C0E0
+EXE_1C256	catalog	Grants a divine prayer to an ally, reviving them with full HP.	神の祈りを仲間に与{wrap:01}え、ＨＰを最大の状態で復活させ{wrap:01}る。	SLPS_026.37	1C256	58	rel:1C0E0
 EXE_1C2CC	catalog	Fall Asleep	{wrap:02}フォールアス{wrap:01}リープ	SLPS_026.37	1C2CC	24	rel:1C298
-EXE_1C2E8	catalog		暖かな空気が流{wrap:01}れ、敵全体をとても深い眠りが襲{wrap:01}う。	SLPS_026.37	1C2E8	54	rel:1C29C
+EXE_1C2E8	catalog	Warm air drifts in, and a very deep sleep falls on all enemies.	暖かな空気が流{wrap:01}れ、敵全体をとても深い眠りが襲{wrap:01}う。	SLPS_026.37	1C2E8	54	rel:1C29C
 EXE_1C322	catalog	Layfia	レイ{wrap:01}フィア	SLPS_026.37	1C322	13	rel:1C2A0
-EXE_1C333	catalog		敵横１列を怠惰な空気が包{wrap:01}み、動きを遅くす{wrap:01}る。	SLPS_026.37	1C333	50	rel:1C2A4
+EXE_1C333	catalog	An aura of lethargy surrounds one row of enemies, slowing their movements.	敵横１列を怠惰な空気が包{wrap:01}み、動きを遅くす{wrap:01}る。	SLPS_026.37	1C333	50	rel:1C2A4
 EXE_1C369	catalog	Quiet	ク{wrap:01}ウィ{wrap:01}エット	SLPS_026.37	1C369	18	rel:1C2A8
-EXE_1C37F	catalog		口を硬直さ{wrap:01}せ、敵横１列を沈黙させ{wrap:01}る。	SLPS_026.37	1C37F	42	rel:1C2AC
+EXE_1C37F	catalog	Locks the jaws of one row of enemies, silencing them.	口を硬直さ{wrap:01}せ、敵横１列を沈黙させ{wrap:01}る。	SLPS_026.37	1C37F	42	rel:1C2AC
 EXE_1C3AD	catalog	Laughlusion	ラフ{wrap:02}リュー{wrap:02}ジョン	SLPS_026.37	1C3AD	22	rel:1C2B0
-EXE_1C3C7	catalog		敵横１列に悪魔がささや{wrap:01}き、混乱に陥れ{wrap:01}る。	SLPS_026.37	1C3C7	46	rel:1C2B4
+EXE_1C3C7	catalog	A devil whispers to one row of enemies, throwing them into confusion.	敵横１列に悪魔がささや{wrap:01}き、混乱に陥れ{wrap:01}る。	SLPS_026.37	1C3C7	46	rel:1C2B4
 EXE_1C3F9	catalog	Pains	ペ{wrap:01}インズ	SLPS_026.37	1C3F9	11	rel:1C2B8
-EXE_1C408	catalog		毒のガスが敵横１列を包{wrap:01}み、毒を与え{wrap:01}る。	SLPS_026.37	1C408	44	rel:1C2BC
+EXE_1C408	catalog	Toxic gas surrounds one row of enemies, poisoning them.	毒のガスが敵横１列を包{wrap:01}み、毒を与え{wrap:01}る。	SLPS_026.37	1C408	44	rel:1C2BC
 EXE_1C438	catalog	Paraleap	パラ{wrap:01}リープ	SLPS_026.37	1C438	13	rel:1C2C0
-EXE_1C449	catalog		謎のガスが敵１体を包{wrap:01}み、敵の神経を麻痺させ{wrap:01}る。	SLPS_026.37	1C449	52	rel:1C2C4
+EXE_1C449	catalog	A mysterious gas surrounds one enemy, paralyzing its nerves.	謎のガスが敵１体を包{wrap:01}み、敵の神経を麻痺させ{wrap:01}る。	SLPS_026.37	1C449	52	rel:1C2C4
 EXE_1C4D4	catalog	Fast Break	{wrap:01}ファストブレイク	SLPS_026.37	1C4D4	19	rel:1C488
-EXE_1C4EB	catalog		味方１人を風が包{wrap:01}み、素早さが上が{wrap:01}る。	SLPS_026.37	1C4EB	42	rel:1C48C
+EXE_1C4EB	catalog	Wind surrounds one ally and raises Speed.	味方１人を風が包{wrap:01}み、素早さが上が{wrap:01}る。	SLPS_026.37	1C4EB	42	rel:1C48C
 EXE_1C519	catalog	Agrent	アグ{wrap:01}レント	SLPS_026.37	1C519	13	rel:1C490
 EXE_1C52A	catalog	Swells one ally's muscles to raise Attack.	味方１人の筋肉を膨張さ{wrap:01}せ、攻撃力を上げ{wrap:01}る。	SLPS_026.37	1C52A	48	rel:1C494
 EXE_1C55E	catalog	Battlet	バト{wrap:01}レット	SLPS_026.37	1C55E	13	rel:1C498
-EXE_1C56F	catalog		術者のＥＰを攻撃力に変換{wrap:01}し、味方全員に与え{wrap:01}る。	SLPS_026.37	1C56F	52	rel:1C49C
+EXE_1C56F	catalog	Converts the caster's EP into Attack and gives it to all allies.	術者のＥＰを攻撃力に変換{wrap:01}し、味方全員に与え{wrap:01}る。	SLPS_026.37	1C56F	52	rel:1C49C
 EXE_1C5A7	catalog	Abtightly	アブタイト{wrap:01}リー	SLPS_026.37	1C5A7	17	rel:1C4A0
-EXE_1C5BC	catalog		仲間１人を不思議な光が包{wrap:01}み、防御力を上げ{wrap:01}る。	SLPS_026.37	1C5BC	50	rel:1C4A4
+EXE_1C5BC	catalog	A mysterious light surrounds one ally and raises Defense.	仲間１人を不思議な光が包{wrap:01}み、防御力を上げ{wrap:01}る。	SLPS_026.37	1C5BC	50	rel:1C4A4
 EXE_1C5F2	catalog	Turn Magic	{wrap:02}ターンマ{wrap:01}ジック	SLPS_026.37	1C5F2	20	rel:1C4A8
-EXE_1C60A	catalog		魔法を跳ね返す光のバリアが仲間１人を包{wrap:01}む。	SLPS_026.37	1C60A	45	rel:1C4AC
+EXE_1C60A	catalog	A barrier of light that reflects magic surrounds one ally.	魔法を跳ね返す光のバリアが仲間１人を包{wrap:01}む。	SLPS_026.37	1C60A	45	rel:1C4AC
 EXE_1C63B	catalog	Mental Energy	{wrap:01}メンタルエナ{wrap:01}ジー	SLPS_026.37	1C63B	22	rel:1C4B0
-EXE_1C655	catalog		自分の気を仲間に与{wrap:01}え、ＥＰを回復させ{wrap:01}る。	SLPS_026.37	1C655	46	rel:1C4B4
+EXE_1C655	catalog	Gives the user's own energy to an ally, restoring EP.	自分の気を仲間に与{wrap:01}え、ＥＰを回復させ{wrap:01}る。	SLPS_026.37	1C655	46	rel:1C4B4
 EXE_1C687	catalog	Mind Up	マ{wrap:01}インド{wrap:01}アップ	SLPS_026.37	1C687	20	rel:1C4B8
-EXE_1C69F	catalog		味方１人の集中力を高{wrap:01}め、知力を増大させ{wrap:01}る。	SLPS_026.37	1C69F	48	rel:1C4BC
+EXE_1C69F	catalog	Heightens one ally's concentration, boosting Wisdom.	味方１人の集中力を高{wrap:01}め、知力を増大させ{wrap:01}る。	SLPS_026.37	1C69F	48	rel:1C4BC
 EXE_1C6D3	catalog	Cheer	チア	SLPS_026.37	1C6D3	4	rel:1C4C0
-EXE_1C6DB	catalog		仲間１人の自然治癒能力を高{wrap:01}め、ＨＰを回復させ{wrap:01}る。	SLPS_026.37	1C6DB	54	rel:1C4C4
+EXE_1C6DB	catalog	Heightens one ally's natural healing ability, restoring HP.	仲間１人の自然治癒能力を高{wrap:01}め、ＨＰを回復させ{wrap:01}る。	SLPS_026.37	1C6DB	54	rel:1C4C4
 EXE_1C715	catalog	Absolute	アブソ{wrap:01}ルート	SLPS_026.37	1C715	15	rel:1C4C8
-EXE_1C728	catalog		不思議な光{wrap:01}が、対象者の限界を引き出してくれ{wrap:01}る。	SLPS_026.37	1C728	52	rel:1C4CC
+EXE_1C728	catalog	A mysterious light brings out the target's full potential.	不思議な光{wrap:01}が、対象者の限界を引き出してくれ{wrap:01}る。	SLPS_026.37	1C728	52	rel:1C4CC
 EXE_1C7D8	catalog	Run Away and Win	逃げるが勝ち	SLPS_026.37	1C7D8	12	rel:1C76C
-EXE_1C7E8	catalog		逃走しても経験値と金が入ることがあ{wrap:01}る。{nl}捨てゼリフは{pair}『{indent}{wrap:02}フッ！　命拾いした{wrap:02}な！』{outdent}	SLPS_026.37	1C7E8	93	rel:1C770
+EXE_1C7E8	catalog	You may gain experience and money even if you run away. The parting shot:[n]"Hmph! Count yourself lucky!"	逃走しても経験値と金が入ることがあ{wrap:01}る。{nl}捨てゼリフは{pair}『{indent}{wrap:02}フッ！　命拾いした{wrap:02}な！』{outdent}	SLPS_026.37	1C7E8	93	rel:1C770
 EXE_1C849	catalog	Made You Look	アホが見る	SLPS_026.37	1C849	10	rel:1C774
-EXE_1C857	catalog		{pair}『{indent}{wrap:01}あ！あれは何{wrap:02}だ？』{outdent}と叫{wrap:01}ぶ。{nl}たまに{wrap:01}ひっか{wrap:01}かって先制攻撃されるヤツがい{wrap:01}る。	SLPS_026.37	1C857	98	rel:1C778
+EXE_1C857	catalog	Shouts, "Hey! What's that!?"[n]Now and then, someone falls for it and eats a first strike.	{pair}『{indent}{wrap:01}あ！あれは何{wrap:02}だ？』{outdent}と叫{wrap:01}ぶ。{nl}たまに{wrap:01}ひっか{wrap:01}かって先制攻撃されるヤツがい{wrap:01}る。	SLPS_026.37	1C857	98	rel:1C778
 EXE_1C8BD	catalog	First Strike Wins	先手必勝	SLPS_026.37	1C8BD	8	rel:1C77C
-EXE_1C8C9	catalog		体調が万全だ{wrap:01}と、１戦闘に１回だけ確実にクリ{wrap:01}ティカルを出せ{wrap:01}る。{nl}{pair}『{indent}いく{wrap:01}ぜ、絶好調～{wrap:03}～ッ！』{outdent}	SLPS_026.37	1C8C9	109	rel:1C780
+EXE_1C8C9	catalog	When in perfect health, lands one guaranteed critical hit per battle.[n]"Here I go, on top form!!"	体調が万全だ{wrap:01}と、１戦闘に１回だけ確実にクリ{wrap:01}ティカルを出せ{wrap:01}る。{nl}{pair}『{indent}いく{wrap:01}ぜ、絶好調～{wrap:03}～ッ！』{outdent}	SLPS_026.37	1C8C9	109	rel:1C780
 EXE_1C93A	catalog	Natural Airhead	天然ボケ	SLPS_026.37	1C93A	8	rel:1C784
-EXE_1C946	catalog		状態変化攻撃がききにく{wrap:01}い。{nl}食{wrap:01}らったことに気づかないらし{wrap:01}い。	SLPS_026.37	1C946	69	rel:1C788
+EXE_1C946	catalog	Resists status attacks.[n]Apparently doesn't even notice being hit.	状態変化攻撃がききにく{wrap:01}い。{nl}食{wrap:01}らったことに気づかないらし{wrap:01}い。	SLPS_026.37	1C946	69	rel:1C788
 EXE_1C98F	catalog	Love Love My Hero	好き好き勇者様	SLPS_026.37	1C98F	14	rel:1C78C
-EXE_1C9A1	catalog		愛しの{name:00}が{wrap:01}ピンチになるほ{wrap:01}ど、魔法が冴え{wrap:01}る。	SLPS_026.37	1C9A1	52	rel:1C790
+EXE_1C9A1	catalog	The more danger her beloved [Alfred] is in, the sharper her magic gets.	愛しの{name:00}が{wrap:01}ピンチになるほ{wrap:01}ど、魔法が冴え{wrap:01}る。	SLPS_026.37	1C9A1	52	rel:1C790
 EXE_1C9D9	catalog	Zillion Megatons	１億メガ{wrap:01}トン	SLPS_026.37	1C9D9	15	rel:1C794
-EXE_1C9EC	catalog		{name:00}が戦闘不能になる{wrap:01}と、強力魔法が発動可能{wrap:01}に。でも{wrap:01}…。{nl}{pair}『{indent}よくも{dynamic:0022}{wrap:07}をーーーー！！』{outdent}	SLPS_026.37	1C9EC	101	rel:1C798
+EXE_1C9EC	catalog	Can unleash mighty magic when [Alfred] is knocked out. But...[n]"How dare you hurt [Al]!!"	{name:00}が戦闘不能になる{wrap:01}と、強力魔法が発動可能{wrap:01}に。でも{wrap:01}…。{nl}{pair}『{indent}よくも{dynamic:0022}{wrap:07}をーーーー！！』{outdent}	SLPS_026.37	1C9EC	101	rel:1C798
 EXE_1CA55	catalog	Brave Face	やせ我慢	SLPS_026.37	1CA55	8	rel:1C79C
-EXE_1CA61	catalog		１戦闘に１回だ{wrap:01}け、{wrap:02}ターン終了時に戦闘不能から復活でき{wrap:01}る。{nl}{pair}『{indent}な{wrap:01}…、{wrap:01}なんのこれし{wrap:02}き！』{outdent}	SLPS_026.37	1CA61	108	rel:1C7A0
+EXE_1CA61	catalog	Once per battle, can recover from being knocked out at the end of the turn.[n]"Th-this is nothing!"	１戦闘に１回だ{wrap:01}け、{wrap:02}ターン終了時に戦闘不能から復活でき{wrap:01}る。{nl}{pair}『{indent}な{wrap:01}…、{wrap:01}なんのこれし{wrap:02}き！』{outdent}	SLPS_026.37	1CA61	108	rel:1C7A0
 EXE_1CAD1	catalog	Meat Carpet	肉{wrap:01}じゅう{wrap:01}たん	SLPS_026.37	1CAD1	18	rel:1C7A4
-EXE_1CAE7	catalog		炎と水属性の攻撃がききにくくな{wrap:01}る。	SLPS_026.37	1CAE7	37	rel:1C7A8
+EXE_1CAE7	catalog	Makes fire and water attacks less effective.	炎と水属性の攻撃がききにくくな{wrap:01}る。	SLPS_026.37	1CAE7	37	rel:1C7A8
 EXE_1CB10	catalog	About Luv	あいについて	SLPS_026.37	1CB10	12	rel:1C7AC
-EXE_1CB20	catalog		イ{wrap:01}リー{wrap:01}シャのＨＰが１／４以下になる{wrap:01}と、攻撃力{wrap:01}アッ{wrap:01}プ！{nl}{pair}『{indent}イ{wrap:01}リー{wrap:02}シャ！　見ていてく{wrap:02}れ！』{outdent}	SLPS_026.37	1CB20	116	rel:1C7B0
+EXE_1CB20	catalog	When Irisha's HP falls to 1/4 or less, Attack goes up![n]"Irisha! Watch me!"	イ{wrap:01}リー{wrap:01}シャのＨＰが１／４以下になる{wrap:01}と、攻撃力{wrap:01}アッ{wrap:01}プ！{nl}{pair}『{indent}イ{wrap:01}リー{wrap:02}シャ！　見ていてく{wrap:02}れ！』{outdent}	SLPS_026.37	1CB20	116	rel:1C7B0
 EXE_1CB98	catalog	Pupil's Care	弟子の気配り	SLPS_026.37	1CB98	12	rel:1C7B4
-EXE_1CBA8	catalog		{wrap:01}ピンチの仲間{wrap:01}を、たまに回復させ{wrap:01}る。{nl}{pair}『{indent}{wrap:01}しっかりしてくださ{wrap:02}い！』{outdent}	SLPS_026.37	1CBA8	83	rel:1C7B8
+EXE_1CBA8	catalog	Sometimes heals an ally in danger.[n]"Please, hang in there!"	{wrap:01}ピンチの仲間{wrap:01}を、たまに回復させ{wrap:01}る。{nl}{pair}『{indent}{wrap:01}しっかりしてくださ{wrap:02}い！』{outdent}	SLPS_026.37	1CBA8	83	rel:1C7B8
 EXE_1CBFF	catalog	Pupil's Concern	弟子の気使い	SLPS_026.37	1CBFF	12	rel:1C7BC
-EXE_1CC0F	catalog		たまに魔法を弱めるバリアを張{wrap:01}る。{nl}{pair}『{indent}みな{wrap:02}さん、今が{wrap:02}チャンスで{wrap:02}す！』{outdent}	SLPS_026.37	1CC0F	84	rel:1C7C0
+EXE_1CC0F	catalog	Sometimes puts up a barrier that weakens magic.[n]"Everyone, now is our chance!"	たまに魔法を弱めるバリアを張{wrap:01}る。{nl}{pair}『{indent}みな{wrap:02}さん、今が{wrap:02}チャンスで{wrap:02}す！』{outdent}	SLPS_026.37	1CC0F	84	rel:1C7C0
 EXE_1CC67	catalog	Pupil's Groundwork	弟子の根回し	SLPS_026.37	1CC67	12	rel:1C7C4
-EXE_1CC77	catalog		魔法攻撃を受ける{wrap:01}と、その一部を自分のＥＰにしてしま{wrap:01}う。	SLPS_026.37	1CC77	60	rel:1C7C8
-EXE_00264	error		よめませんでした	SLPS_026.37	264	16	hi:42DC+42E4
+EXE_1CC77	catalog	When hit by a magic attack, turns part of it into EP.	魔法攻撃を受ける{wrap:01}と、その一部を自分のＥＰにしてしま{wrap:01}う。	SLPS_026.37	1CC77	60	rel:1C7C8
+EXE_00264	error	Could not be read.	よめませんでした	SLPS_026.37	264	16	hi:42DC+42E4
 EXE_01110	error	Failed to load overlay file	オーバーレイファイルの読み込み失敗	SLPS_026.37	1110	34	hi:38DCC+38DD4,hi:38DF4+38DFC
 EXE_00324	names	Lambardi	ランバルディ	SLPS_026.37	324	12	ptr:6685C,ptr:6692C
 EXE_00334	names	Arlia	アーリア	SLPS_026.37	334	8	ptr:66848,ptr:6684C,ptr:66918,ptr:6691C
@@ -986,7 +986,7 @@ EXE_76524	names	Count's Mansion	伯爵邸	SLPS_026.37	76524	6	ptr:66B8C
 EXE_11CC0	convert	Snow Rabbit	雪のうさぎ	SLPS_026.37	11CC0	10	ptr:11C54
 EXE_11CCB	convert	Seashell Ship	貝殻の船	SLPS_026.37	11CCB	8	ptr:11C5C
 EXE_11CD4	convert	Singing Butch Doll	歌うブッチ人形	SLPS_026.37	11CD4	14	ptr:11C64
-EXE_11CE3	convert		受験証	SLPS_026.37	11CE3	6	ptr:11C6C
+EXE_11CE3	convert	Exam Pass	受験証	SLPS_026.37	11CE3	6	ptr:11C6C
 EXE_11CEA	convert	Silver Skull	銀色のドクロ	SLPS_026.37	11CEA	12	ptr:11C74
 EXE_11CF7	convert	Needle & Thread	針と糸	SLPS_026.37	11CF7	6	ptr:11C7C
 EXE_11CFE	convert	Shangri-La Peach	桃源郷の桃	SLPS_026.37	11CFE	10	ptr:11C84
@@ -994,78 +994,78 @@ EXE_11D09	convert	Handkerchief Scrap	ハンカチの切れ端	SLPS_026.37	11D09	
 EXE_11D1A	convert	Cave Lake Brooch	地底湖のブローチ	SLPS_026.37	11D1A	16	ptr:11C98
 EXE_11D2B	convert	Hero's Staff	勇者の杖	SLPS_026.37	11D2B	8	ptr:11CA0
 EXE_11D34	convert	Cooking Pot	鍋	SLPS_026.37	11D34	2	ptr:11CA8
-EXE_11D37	convert		お守り	SLPS_026.37	11D37	6	ptr:11CB0
+EXE_11D37	convert	Lucky Charm	お守り	SLPS_026.37	11D37	6	ptr:11CB0
 EXE_11D3E	convert	Mystery Ore	謎の鉱石	SLPS_026.37	11D3E	8	ptr:11CB8
 EXE_11D47	convert		ＤＡＴＡ　ＥＸＩＳＴ	SLPS_026.37	11D47	20	hi:11A54+11A58,hi:11AEC+11AF0
-EXE_11D5C	convert		百物語：ＡＬＬ	SLPS_026.37	11D5C	14	hi:11A7C+11A80
-EXE_11D6B	convert		エキストラキャラの名前	SLPS_026.37	11D6B	22	hi:11BC8+11BCC
+EXE_11D5C	convert	Hyakumonogatari: ALL	百物語：ＡＬＬ	SLPS_026.37	11D5C	14	hi:11A7C+11A80
+EXE_11D6B	convert	Extra Characters' Names	エキストラキャラの名前	SLPS_026.37	11D6B	22	hi:11BC8+11BCC
 EXE_129E8	convert		ＣＯＮＶＥＲＴ	SLPS_026.37	129E8	14	hi:12090+12094
-EXE_129F7	convert		はい{nl}いいえ	SLPS_026.37	129F7	12	hi:12698+1269C
-EXE_12A04	convert		読む{nl}読まない	SLPS_026.37	12A04	14	hi:126A8+126AC
-EXE_12A13	convert		スロット１	SLPS_026.37	12A13	10	hi:123C0+123C4
-EXE_12A1E	convert		パンドラＭＡＸシリーズの{nl}データコンバートを行います{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12A1E	84	-
-EXE_12A73	convert		ＭＡＸシリーズのデータが入った{nl}メモリーカードをスロットに挿入して{nl}{color:04}○{color:07}ボタンを押してください。{nl}（{color:01}×{color:07}ボタンでキャンセルします）	SLPS_026.37	12A73	138	hi:11DDC+11DE0
-EXE_12AFE	convert		データコンバートを終了して{nl}ゲームを始めますか？	SLPS_026.37	12AFE	48	hi:11E08+11E0C
-EXE_12B2F	convert		スロット１のメモリーカードを検索中です	SLPS_026.37	12B2F	38	hi:11E74+11E78,hi:11F7C+11F80
-EXE_12B56	convert		スロット１にメモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12B56	70	hi:11F9C+11FA0
-EXE_12B9D	convert		スロット１のメモリーカードは{nl}フォーマットされていません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12B9D	88	hi:11FBC+11FC0
-EXE_12BF6	convert		スロット１のメモリーカードの{nl}データロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12BF6	88	hi:11FDC+11FE0
-EXE_12C4F	convert		スロット１のメモリーカードに{nl}変換可能なデータを見つけました{nl}データを変換します	SLPS_026.37	12C4F	80	hi:11F34+11F38
-EXE_12CA0	convert		スロット１のメモリーカードには{nl}変換可能なデータが見つかりません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12CA0	96	hi:12004+12008
-EXE_12D01	convert		データの変換を終了しました。{nl}ほかのデータをコンバートしますか？	SLPS_026.37	12D01	64	-
+EXE_129F7	convert	Yes[n]No	はい{nl}いいえ	SLPS_026.37	129F7	12	hi:12698+1269C
+EXE_12A04	convert	Read[n]Don't	読む{nl}読まない	SLPS_026.37	12A04	14	hi:126A8+126AC
+EXE_12A13	convert	Slot 1	スロット１	SLPS_026.37	12A13	10	hi:123C0+123C4
+EXE_12A1E	convert	This will convert data from the[n]Pandora Max Series.[n]Please press the [c4]○[c7] button.	パンドラＭＡＸシリーズの{nl}データコンバートを行います{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12A1E	84	-
+EXE_12A73	convert	Please insert a memory card containing[n]Max Series data into the slot and[n]press the [c4]○[c7] button.[n](Press the [c1]×[c7] button to cancel.)	ＭＡＸシリーズのデータが入った{nl}メモリーカードをスロットに挿入して{nl}{color:04}○{color:07}ボタンを押してください。{nl}（{color:01}×{color:07}ボタンでキャンセルします）	SLPS_026.37	12A73	138	hi:11DDC+11DE0
+EXE_12AFE	convert	Finish converting data[n]and start the game?	データコンバートを終了して{nl}ゲームを始めますか？	SLPS_026.37	12AFE	48	hi:11E08+11E0C
+EXE_12B2F	convert	Checking the memory card in slot 1.	スロット１のメモリーカードを検索中です	SLPS_026.37	12B2F	38	hi:11E74+11E78,hi:11F7C+11F80
+EXE_12B56	convert	There is no memory card in slot 1.[n]Please press the [c4]○[c7] button.	スロット１にメモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12B56	70	hi:11F9C+11FA0
+EXE_12B9D	convert	The memory card in slot 1[n]is not formatted.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードは{nl}フォーマットされていません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12B9D	88	hi:11FBC+11FC0
+EXE_12BF6	convert	Could not load data from[n]the memory card in slot 1.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードの{nl}データロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12BF6	88	hi:11FDC+11FE0
+EXE_12C4F	convert	Found data that can be converted[n]on the memory card in slot 1.[n]Converting the data.	スロット１のメモリーカードに{nl}変換可能なデータを見つけました{nl}データを変換します	SLPS_026.37	12C4F	80	hi:11F34+11F38
+EXE_12CA0	convert	There is no data that can be converted[n]on the memory card in slot 1.[n]Please press the [c4]○[c7] button.	スロット１のメモリーカードには{nl}変換可能なデータが見つかりません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12CA0	96	hi:12004+12008
+EXE_12D01	convert	Data conversion is complete.[n]Convert other data?	データの変換を終了しました。{nl}ほかのデータをコンバートしますか？	SLPS_026.37	12D01	64	-
 EXE_12D42	convert		{clear}{str}{xy:C800}{num:03}／{num:03}{nl}{str}	SLPS_026.37	12D42	20	hi:12898+1289C,hi:129AC+129B0
 EXE_12D57	convert		□□□□□□□□□□	SLPS_026.37	12D57	20	-
-EXE_12D6C	convert		コンバートを行います。{nl}説明を読みますか？	SLPS_026.37	12D6C	42	hi:11DBC+11DC0
-EXE_12D97	convert		過去のパンドラＭＡＸシリーズを遊んだ{nl}	SLPS_026.37	12D97	38	hi:12798+1279C
-EXE_12DBD	convert		パンドラＭＡＸシリーズでは、{nl}ゲームの「コンバート」が可能です。{nl}これは、過去にＭＡＸシリーズで{nl}遊んだデータがメモリーカードに{nl}ある場合、それを読み込んで、{nl}パラメータやアイテム、おまけを{nl}より充実させるシステムです。{nl}（元のデータには、影響を与えません）{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12DBD	290	hi:127A8+127AC
-EXE_5C0A8	disc		{clear}『{str}』{nl}のＤＩＳＣをいれてください	SLPS_026.37	5C0A8	36	ptr:5C0A0
-EXE_5C0CD	disc		{clear}ＤＩＳＣのチェックをしています	SLPS_026.37	5C0CD	32	ptr:5C0A4
-EXE_5C0EE	disc		{clear}『{str}』{nl}のＤＩＳＣではありません	SLPS_026.37	5C0EE	34	hi:8DDC+8DE0
-EXE_5C111	disc		{clear}キャンセルします	SLPS_026.37	5C111	18	hi:8D00+8D04
-EXE_5C124	disc		{clear}データをロードしています	SLPS_026.37	5C124	26	hi:8C58+8C5C
-EXE_5C2F4	disc		{clear}音楽ＣＤまたはＣＤ－ＲＯＭを入れて下さい	SLPS_026.37	5C2F4	42	hi:EB58+EB5C
-EXE_5C31F	disc		{clear}『{str}』{nl}のＤＩＳＣをいれてください	SLPS_026.37	5C31F	36	hi:EC18+EC1C,ptr:5C2EC
-EXE_5C344	disc		{clear}ＤＩＳＣのチェックをしています	SLPS_026.37	5C344	32	ptr:5C2F0
-EXE_5C365	disc		{clear}『{str}』{nl}のＤＩＳＣではありません	SLPS_026.37	5C365	34	hi:EC5C+EC60
-EXE_5C388	disc		{clear}キャンセルします	SLPS_026.37	5C388	18	-
-EXE_5C39B	disc		{clear}データをロードしています	SLPS_026.37	5C39B	26	-
+EXE_12D6C	convert	This will convert your data.[n]Read the explanation?	コンバートを行います。{nl}説明を読みますか？	SLPS_026.37	12D6C	42	hi:11DBC+11DC0
+EXE_12D97	convert	For Past Pandora Max Series Players	過去のパンドラＭＡＸシリーズを遊んだ{nl}	SLPS_026.37	12D97	38	hi:12798+1279C
+EXE_12DBD	convert	The Pandora Max Series lets you "convert" your games.[n]If you have data on your memory card from a Max Series game you played before, it is read in to give you better stats, items and extras.[n](Your original data is not affected.)[n]Please press the [c4]○[c7] button.	パンドラＭＡＸシリーズでは、{nl}ゲームの「コンバート」が可能です。{nl}これは、過去にＭＡＸシリーズで{nl}遊んだデータがメモリーカードに{nl}ある場合、それを読み込んで、{nl}パラメータやアイテム、おまけを{nl}より充実させるシステムです。{nl}（元のデータには、影響を与えません）{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	12DBD	290	hi:127A8+127AC
+EXE_5C0A8	disc	Please insert the disc for[n]"[str]".	{clear}『{str}』{nl}のＤＩＳＣをいれてください	SLPS_026.37	5C0A8	36	ptr:5C0A0
+EXE_5C0CD	disc	Checking the disc.	{clear}ＤＩＳＣのチェックをしています	SLPS_026.37	5C0CD	32	ptr:5C0A4
+EXE_5C0EE	disc	This is not the disc for[n]"[str]".	{clear}『{str}』{nl}のＤＩＳＣではありません	SLPS_026.37	5C0EE	34	hi:8DDC+8DE0
+EXE_5C111	disc	Canceling.	{clear}キャンセルします	SLPS_026.37	5C111	18	hi:8D00+8D04
+EXE_5C124	disc	Loading data.	{clear}データをロードしています	SLPS_026.37	5C124	26	hi:8C58+8C5C
+EXE_5C2F4	disc	Please insert a music CD or CD-ROM.	{clear}音楽ＣＤまたはＣＤ－ＲＯＭを入れて下さい	SLPS_026.37	5C2F4	42	hi:EB58+EB5C
+EXE_5C31F	disc	Please insert the disc for[n]"[str]".	{clear}『{str}』{nl}のＤＩＳＣをいれてください	SLPS_026.37	5C31F	36	hi:EC18+EC1C,ptr:5C2EC
+EXE_5C344	disc	Checking the disc.	{clear}ＤＩＳＣのチェックをしています	SLPS_026.37	5C344	32	ptr:5C2F0
+EXE_5C365	disc	This is not the disc for[n]"[str]".	{clear}『{str}』{nl}のＤＩＳＣではありません	SLPS_026.37	5C365	34	hi:EC5C+EC60
+EXE_5C388	disc	Canceling.	{clear}キャンセルします	SLPS_026.37	5C388	18	-
+EXE_5C39B	disc	Loading data.	{clear}データをロードしています	SLPS_026.37	5C39B	26	-
 EXE_5C3E0	save		ＳＡＶＥ	SLPS_026.37	5C3E0	8	hi:F920+F924
 EXE_5C3E9	save		ＬＯＡＤ	SLPS_026.37	5C3E9	8	hi:F65C+F660
 EXE_5C3F2	save		ＳＬＯＴ１{nl}ＳＬＯＴ２	SLPS_026.37	5C3F2	22	hi:FBB8+FBBC
-EXE_5C409	save		ロードするデータが入った{nl}メモリーカードを選択して下さい	SLPS_026.37	5C409	56	hi:F674+F678
-EXE_5C442	save		データを保存するメモリーカードを{nl}選択して下さい	SLPS_026.37	5C442	48	hi:F948+F94C
-EXE_5C473	save		メモリーカードをチェックしています	SLPS_026.37	5C473	34	hi:FD08+FD0C
-EXE_5C496	save		メモリーカードがフォーマットされていません{nl}フォーマットしますか？	SLPS_026.37	5C496	66	hi:F05C+F064,hi:F974+F97C
-EXE_5C4D9	save		メモリーカードがフォーマットされていません。{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C4D9	74	hi:EF2C+EF30,hi:F6A4+F6A8
-EXE_5C524	save		はい{nl}いいえ	SLPS_026.37	5C524	12	hi:10630+10634
-EXE_5C531	save		メモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C531	58	hi:EFBC+EFC0,hi:EFD4+EFD8,hi:F734+F738,hi:FAE4+FAE8,hi:FD34+FD38
-EXE_5C56C	save		メモリーカードが交換されました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C56C	62	hi:F1D0+F1D4,hi:FAFC+FB00
-EXE_5C5AB	save		メモリーカードをフォーマットしています	SLPS_026.37	5C5AB	38	hi:F090+F094,hi:F9AC+F9B0
-EXE_5C5D2	save		メモリーカードに空きブロックがありません{nl}１ブロック必要です。{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C5D2	92	hi:F1B8+F1BC,hi:FACC+FAD0
-EXE_5C62F	save		メモリーカードにセーブしています	SLPS_026.37	5C62F	32	hi:F144+F148,hi:FA60+FA64
-EXE_5C650	save		メモリーカードからロードしています	SLPS_026.37	5C650	34	hi:EF74+EF78,hi:F6EC+F6F0
-EXE_5C673	save		セーブに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C673	52	hi:F1A0+F1A4,hi:FAB4+FAB8
-EXE_5C6A8	save		ロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C6A8	52	hi:EFA4+EFA8,hi:F71C+F720
-EXE_5C6DD	save		セーブが終了しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C6DD	52	hi:F188+F18C,hi:FA9C+FAA0
-EXE_5C712	save		ロードしました{nl}このデータでよろしいですか？	SLPS_026.37	5C712	44	hi:F004+F008,hi:F75C+F760
-EXE_5C73F	save		既にデータが存在します{nl}上書きしてもよろしいですか？	SLPS_026.37	5C73F	52	hi:F0E4+F0EC,hi:FA00+FA08
-EXE_5C774	save		メモリーカードにデータがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C774	66	hi:EF5C+EF60,hi:F6D4+F6D8
-EXE_5C7B7	save		メモリーカードを抜かないで下さい	SLPS_026.37	5C7B7	32	hi:1042C+10430
-EXE_5C7D8	save		{str}{nl}{str}{xy:B010}レベル{num:02}{xy:A020}ＴＩＭＥ{num:03}：{num:02}：{num:02}	SLPS_026.37	5C7D8	44	hi:FF74+FF78
-EXE_5C805	save		{str}{nl}{str}{str}{xy:B010}ＴＩＭＥ{num:03}：{num:02}：{num:02}{xy:E800}{num:03}回目	SLPS_026.37	5C805	44	hi:10100+10104
-EXE_5C832	save		　このデータの続きを始める{nl}　タイトルに戻る	SLPS_026.37	5C832	44	hi:F804+F808
-EXE_5C85F	save		　不具合の修正{nl}　１００％にする	SLPS_026.37	5C85F	32	hi:F294+F298
-EXE_5C880	save		サポート	SLPS_026.37	5C880	8	hi:EEE4+EEE8
-EXE_5C889	save		『死者の呼ぶ館』のデータが入った{nl}メモリーカードを選択して下さい	SLPS_026.37	5C889	64	hi:EEFC+EF00
-EXE_5C8CA	save		修正したデータを保存する{nl}メモリーカードを選択して下さい	SLPS_026.37	5C8CA	56	hi:F02C+F030
-EXE_5C979	save		ラビッシュ　ブレイズン	SLPS_026.37	5C979	22	hi:8D18+8D1C,hi:EC28+EC2C
+EXE_5C409	save	Please select the memory card[n]with the data to load.	ロードするデータが入った{nl}メモリーカードを選択して下さい	SLPS_026.37	5C409	56	hi:F674+F678
+EXE_5C442	save	Please select the memory card[n]to save your data on.	データを保存するメモリーカードを{nl}選択して下さい	SLPS_026.37	5C442	48	hi:F948+F94C
+EXE_5C473	save	Checking the memory card.	メモリーカードをチェックしています	SLPS_026.37	5C473	34	hi:FD08+FD0C
+EXE_5C496	save	The memory card is not formatted.[n]Format it?	メモリーカードがフォーマットされていません{nl}フォーマットしますか？	SLPS_026.37	5C496	66	hi:F05C+F064,hi:F974+F97C
+EXE_5C4D9	save	The memory card is not formatted.[n]Please press the [c4]○[c7] button.	メモリーカードがフォーマットされていません。{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C4D9	74	hi:EF2C+EF30,hi:F6A4+F6A8
+EXE_5C524	save	Yes[n]No	はい{nl}いいえ	SLPS_026.37	5C524	12	hi:10630+10634
+EXE_5C531	save	There is no memory card.[n]Please press the [c4]○[c7] button.	メモリーカードがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C531	58	hi:EFBC+EFC0,hi:EFD4+EFD8,hi:F734+F738,hi:FAE4+FAE8,hi:FD34+FD38
+EXE_5C56C	save	The memory card has been changed.[n]Please press the [c4]○[c7] button.	メモリーカードが交換されました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C56C	62	hi:F1D0+F1D4,hi:FAFC+FB00
+EXE_5C5AB	save	Formatting the memory card.	メモリーカードをフォーマットしています	SLPS_026.37	5C5AB	38	hi:F090+F094,hi:F9AC+F9B0
+EXE_5C5D2	save	There are no free blocks on the memory card.[n]1 block is needed. Please press the [c4]○[c7] button.	メモリーカードに空きブロックがありません{nl}１ブロック必要です。{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C5D2	92	hi:F1B8+F1BC,hi:FACC+FAD0
+EXE_5C62F	save	Saving to the memory card.	メモリーカードにセーブしています	SLPS_026.37	5C62F	32	hi:F144+F148,hi:FA60+FA64
+EXE_5C650	save	Loading from the memory card.	メモリーカードからロードしています	SLPS_026.37	5C650	34	hi:EF74+EF78,hi:F6EC+F6F0
+EXE_5C673	save	Save failed.[n]Please press the [c4]○[c7] button.	セーブに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C673	52	hi:F1A0+F1A4,hi:FAB4+FAB8
+EXE_5C6A8	save	Load failed.[n]Please press the [c4]○[c7] button.	ロードに失敗しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C6A8	52	hi:EFA4+EFA8,hi:F71C+F720
+EXE_5C6DD	save	Save complete.[n]Please press the [c4]○[c7] button.	セーブが終了しました{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C6DD	52	hi:F188+F18C,hi:FA9C+FAA0
+EXE_5C712	save	Data loaded.[n]Is this the data you want?	ロードしました{nl}このデータでよろしいですか？	SLPS_026.37	5C712	44	hi:F004+F008,hi:F75C+F760
+EXE_5C73F	save	There is already data here.[n]Do you want to overwrite it?	既にデータが存在します{nl}上書きしてもよろしいですか？	SLPS_026.37	5C73F	52	hi:F0E4+F0EC,hi:FA00+FA08
+EXE_5C774	save	There is no data on the memory card.[n]Please press the [c4]○[c7] button.	メモリーカードにデータがありません{nl}{color:04}○{color:07}ボタンを押してください	SLPS_026.37	5C774	66	hi:EF5C+EF60,hi:F6D4+F6D8
+EXE_5C7B7	save	Please do not remove the memory card.	メモリーカードを抜かないで下さい	SLPS_026.37	5C7B7	32	hi:1042C+10430
+EXE_5C7D8	save	[str][n][str]{xy:B010}Level [num02]{xy:A020}TIME [num03]:[num02]:[num02]	{str}{nl}{str}{xy:B010}レベル{num:02}{xy:A020}ＴＩＭＥ{num:03}：{num:02}：{num:02}	SLPS_026.37	5C7D8	44	hi:FF74+FF78
+EXE_5C805	save	[str][n][str][str]{xy:B010}TIME [num03]:[num02]:[num02]{xy:E800}Game [num03]	{str}{nl}{str}{str}{xy:B010}ＴＩＭＥ{num:03}：{num:02}：{num:02}{xy:E800}{num:03}回目	SLPS_026.37	5C805	44	hi:10100+10104
+EXE_5C832	save	Continue from this data[n]  Return to the title screen	　このデータの続きを始める{nl}　タイトルに戻る	SLPS_026.37	5C832	44	hi:F804+F808
+EXE_5C85F	save	Fix the bug[n]  Set to 100%	　不具合の修正{nl}　１００％にする	SLPS_026.37	5C85F	32	hi:F294+F298
+EXE_5C880	save	Support	サポート	SLPS_026.37	5C880	8	hi:EEE4+EEE8
+EXE_5C889	save	Please select the memory card with[n]the "Shisha no Yobu Yakata" data.	『死者の呼ぶ館』のデータが入った{nl}メモリーカードを選択して下さい	SLPS_026.37	5C889	64	hi:EEFC+EF00
+EXE_5C8CA	save	Please select the memory card[n]to save the fixed data on.	修正したデータを保存する{nl}メモリーカードを選択して下さい	SLPS_026.37	5C8CA	56	hi:F02C+F030
+EXE_5C979	save	Rubbish Blazon	ラビッシュ　ブレイズン	SLPS_026.37	5C979	22	hi:8D18+8D1C,hi:EC28+EC2C
 EXE_5CEF4	card		ラビッシュ　ブレイズン　　　　　　　　　　　　	SLPS_026.37	5CEF4	46	-
-EXE_6674C	stats		{str}が{auto:00}あがった	SLPS_026.37	6674C	15	hi:10F18+10F1C
+EXE_6674C	stats	[str] rose by [aut00]	{str}が{auto:00}あがった	SLPS_026.37	6674C	15	hi:10F18+10F1C
 EXE_6675C	stats	Attack	攻撃力	SLPS_026.37	6675C	6	hi:111EC+111F0
 EXE_66764	stats	Defense	防御力	SLPS_026.37	66764	6	hi:1122C+11230
-EXE_6676C	stats		素早さ	SLPS_026.37	6676C	6	hi:1126C+11270
+EXE_6676C	stats	Speed	素早さ	SLPS_026.37	6676C	6	hi:1126C+11270
 EXE_66774	stats	Wisdom	知力	SLPS_026.37	66774	4	hi:112AC+112B0
 EXE_6677A	stats	Level	レベル	SLPS_026.37	6677A	6	hi:11390+11394
 EXE_66782	stats		ＨＰ	SLPS_026.37	66782	4	hi:113F4+113F8
 EXE_66788	stats		ＥＰ	SLPS_026.37	66788	4	hi:11454+11458
-EXE_6678E	stats		全てのステータス	SLPS_026.37	6678E	16	hi:1147C+11480
+EXE_6678E	stats	All stats	全てのステータス	SLPS_026.37	6678E	16	hi:1147C+11480

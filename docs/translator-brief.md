@@ -44,7 +44,8 @@ each other, so neighbouring rows may be alternatives.
 - `＠ ◇ ▽ ； ｜ ＿ ♪` in flowing text are little pictures: heart, sweat splash, sweat drop, sweat, anger vein, exasperated puff,
   note. Copy the same fullwidth character to the matching place in the English. Do not replace them with ASCII.
 Quotation marks at the very start or end of a spoken entry are added by the build when the input shows none.
-Where the input shows 「 」 or 『 』 write "...". （ ） thoughts become ( ).
+Inside a spoken line (the build adds the outer "...") write '...' for both 「 」 and 『 』; in narration, notices and
+descriptions write "...". （ ） thoughts become ( ).
 
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
 `id<TAB>English`, every input id once, same order. Plain ASCII: straight quotes, `...`, `--`, `~`; besides it only the

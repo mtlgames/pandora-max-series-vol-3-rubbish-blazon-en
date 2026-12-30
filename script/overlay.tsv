@@ -1,52 +1,52 @@
 id	box	en	jp	source	offset	size	refs
-OVERLAY_BATTLE_08CD0	battle		{nl}{str}の行動	OVERLAY.GRP/BATTLE.BIN	8CD0	10	ptr:8C04
-OVERLAY_BATTLE_08CDB	battle		{nl}{str}の反撃	OVERLAY.GRP/BATTLE.BIN	8CDB	10	ptr:8C08
-OVERLAY_BATTLE_08CE6	battle		{nl}しかし、ＥＰが足りない	OVERLAY.GRP/BATTLE.BIN	8CE6	24	ptr:8C0C
-OVERLAY_BATTLE_08CFF	battle		{nl}逃げ出した・・・	OVERLAY.GRP/BATTLE.BIN	8CFF	18	ptr:8C10
-OVERLAY_BATTLE_08D12	battle		{nl}逃げ切れなかった	OVERLAY.GRP/BATTLE.BIN	8D12	18	ptr:8C14
-OVERLAY_BATTLE_08D25	battle		{nl}しかし、沈黙している	OVERLAY.GRP/BATTLE.BIN	8D25	22	ptr:8C18
-OVERLAY_BATTLE_08D3C	battle		{nl}しかし、道具が存在しない	OVERLAY.GRP/BATTLE.BIN	8D3C	26	ptr:8C1C
-OVERLAY_BATTLE_08D57	battle		{nl}先制攻撃！！	OVERLAY.GRP/BATTLE.BIN	8D57	14	ptr:8C20
-OVERLAY_BATTLE_08D66	battle		{nl}敵の先制攻撃！！	OVERLAY.GRP/BATTLE.BIN	8D66	18	ptr:8C24
-OVERLAY_BATTLE_08D79	battle		{nl}『あ！　あれは何だ？』	OVERLAY.GRP/BATTLE.BIN	8D79	24	ptr:8C28
-OVERLAY_BATTLE_08D92	battle		{nl}『フッ！　命拾いしたな！』	OVERLAY.GRP/BATTLE.BIN	8D92	28	ptr:8C2C
-OVERLAY_BATTLE_08DAF	battle		{nl}『いくぜ、絶好調～～ッ！』	OVERLAY.GRP/BATTLE.BIN	8DAF	28	ptr:8C30
-OVERLAY_BATTLE_08DCC	battle		{nl}『よくも{dynamic:0022}をーーーー！！』	OVERLAY.GRP/BATTLE.BIN	8DCC	30	ptr:8C34
-OVERLAY_BATTLE_08DEB	battle		{nl}『な…、なんのこれしき！』	OVERLAY.GRP/BATTLE.BIN	8DEB	28	ptr:8C38
-OVERLAY_BATTLE_08E08	battle		{nl}『イリーシャ！　見ていてくれ！』	OVERLAY.GRP/BATTLE.BIN	8E08	34	ptr:8C3C
-OVERLAY_BATTLE_08E2B	battle		{nl}『みなさん、今がチャンスです！』	OVERLAY.GRP/BATTLE.BIN	8E2B	34	ptr:8C40
-OVERLAY_BATTLE_08E4E	battle		{nl}{str}は逃げ出した	OVERLAY.GRP/BATTLE.BIN	8E4E	16	ptr:8C44
-OVERLAY_BATTLE_08E5F	battle		{nl}{str}は仲間を呼んだ	OVERLAY.GRP/BATTLE.BIN	8E5F	18	ptr:8C48
-OVERLAY_BATTLE_08E72	battle		{nl}しかし、だれもこなかった。	OVERLAY.GRP/BATTLE.BIN	8E72	28	ptr:8C4C
-OVERLAY_BATTLE_08E8F	battle		{nl}{str}は混乱している	OVERLAY.GRP/BATTLE.BIN	8E8F	18	ptr:8C50
-OVERLAY_BATTLE_08EA2	battle		{nl}{str}のマネをはじめた	OVERLAY.GRP/BATTLE.BIN	8EA2	20	ptr:8C54
-OVERLAY_BATTLE_08EB7	battle		{nl}自爆！！	OVERLAY.GRP/BATTLE.BIN	8EB7	10	ptr:8C58
-OVERLAY_BATTLE_08EC2	battle		{nl}スキル発動：『アホが見る』	OVERLAY.GRP/BATTLE.BIN	8EC2	28	ptr:8C5C
-OVERLAY_BATTLE_08EDF	battle		{nl}スキル発動：『逃げるが勝ち』	OVERLAY.GRP/BATTLE.BIN	8EDF	30	ptr:8C60
-OVERLAY_BATTLE_08EFE	battle		{nl}スキル発動：『先手必勝』	OVERLAY.GRP/BATTLE.BIN	8EFE	26	ptr:8C64
-OVERLAY_BATTLE_08F19	battle		{nl}スキル発動：『やせ我慢』	OVERLAY.GRP/BATTLE.BIN	8F19	26	ptr:8C68
-OVERLAY_BATTLE_08F34	battle		{nl}スキル発動：『あいについて』	OVERLAY.GRP/BATTLE.BIN	8F34	30	ptr:8C6C
-OVERLAY_BATTLE_08F53	battle		{nl}スキル発動：『１億メガトン』	OVERLAY.GRP/BATTLE.BIN	8F53	30	ptr:8C70
-OVERLAY_BATTLE_08F72	battle		{nl}スキル発動：『弟子の気配り』	OVERLAY.GRP/BATTLE.BIN	8F72	30	ptr:8C74
-OVERLAY_BATTLE_08F91	battle		{nl}スキル発動：『弟子の気使い』	OVERLAY.GRP/BATTLE.BIN	8F91	30	ptr:8C78
-OVERLAY_BATTLE_08FB0	battle		{nl}『しっかりしてください！』	OVERLAY.GRP/BATTLE.BIN	8FB0	28	ptr:8C7C
-OVERLAY_BATTLE_08FCD	battle		{nl}連係攻撃！！	OVERLAY.GRP/BATTLE.BIN	8FCD	14	ptr:8C80
-OVERLAY_BATTLE_08FDC	battle		{nl}{name:05}が回復してくれた	OVERLAY.GRP/BATTLE.BIN	8FDC	21	ptr:8C84
-OVERLAY_BATTLE_08FF3	battle		{nl}連係技：{str}	OVERLAY.GRP/BATTLE.BIN	8FF3	12	ptr:8C88
-OVERLAY_BATTLE_09000	battle		{nl}{str}は身構えている	OVERLAY.GRP/BATTLE.BIN	9000	18	ptr:8C8C
-OVERLAY_BATTLE_09013	battle		{nl}{str}の毒が消えた	OVERLAY.GRP/BATTLE.BIN	9013	16	ptr:8C90
-OVERLAY_BATTLE_09024	battle		{nl}{str}の沈黙が解けた	OVERLAY.GRP/BATTLE.BIN	9024	18	ptr:8C94
-OVERLAY_BATTLE_09037	battle		{nl}{str}は正気に戻った	OVERLAY.GRP/BATTLE.BIN	9037	18	ptr:8C98
-OVERLAY_BATTLE_0904A	battle		{nl}{str}は目覚めた	OVERLAY.GRP/BATTLE.BIN	904A	14	ptr:8C9C
-OVERLAY_BATTLE_09059	battle		{nl}{str}のマヒが解けた	OVERLAY.GRP/BATTLE.BIN	9059	18	ptr:8CA0
-OVERLAY_BATTLE_0906C	battle		{nl}{str}の攻撃力が戻った	OVERLAY.GRP/BATTLE.BIN	906C	20	ptr:8CB0,ptr:8CC0
-OVERLAY_BATTLE_09081	battle		{nl}{str}の防御力が戻った	OVERLAY.GRP/BATTLE.BIN	9081	20	ptr:8CB4,ptr:8CC4
-OVERLAY_BATTLE_09096	battle		{nl}{str}の素早さが戻った	OVERLAY.GRP/BATTLE.BIN	9096	20	ptr:8CB8,ptr:8CC8
-OVERLAY_BATTLE_090AB	battle		{nl}{str}の知力が戻った	OVERLAY.GRP/BATTLE.BIN	90AB	18	ptr:8CBC,ptr:8CCC
-OVERLAY_BATTLE_090C4	battle		{clear}{str}＆ユカイな仲間達	OVERLAY.GRP/BATTLE.BIN	90C4	20	hi:8930+8934
-OVERLAY_BATTLE_0914B	battle		{speed:00}戦闘に勝利した！！{nl}{auto:05}の経験値と{nl}{auto:05}ダワを手に入れた{waitline}	OVERLAY.GRP/BATTLE.BIN	914B	59	hi:1484+1488
-OVERLAY_BATTLE_09187	battle		{name:00}は、レベルアップ！！{waitline}	OVERLAY.GRP/BATTLE.BIN	9187	25	hi:1598+159C
-OVERLAY_BATTLE_091A1	battle		ＨＰとＥＰが回復した{waitline}	OVERLAY.GRP/BATTLE.BIN	91A1	22	-
+OVERLAY_BATTLE_08CD0	battle	[str]'s turn	{nl}{str}の行動	OVERLAY.GRP/BATTLE.BIN	8CD0	10	ptr:8C04
+OVERLAY_BATTLE_08CDB	battle	[str] counters	{nl}{str}の反撃	OVERLAY.GRP/BATTLE.BIN	8CDB	10	ptr:8C08
+OVERLAY_BATTLE_08CE6	battle	But there isn't enough EP	{nl}しかし、ＥＰが足りない	OVERLAY.GRP/BATTLE.BIN	8CE6	24	ptr:8C0C
+OVERLAY_BATTLE_08CFF	battle	Ran away...	{nl}逃げ出した・・・	OVERLAY.GRP/BATTLE.BIN	8CFF	18	ptr:8C10
+OVERLAY_BATTLE_08D12	battle	Couldn't get away	{nl}逃げ切れなかった	OVERLAY.GRP/BATTLE.BIN	8D12	18	ptr:8C14
+OVERLAY_BATTLE_08D25	battle	But silence prevents it	{nl}しかし、沈黙している	OVERLAY.GRP/BATTLE.BIN	8D25	22	ptr:8C18
+OVERLAY_BATTLE_08D3C	battle	But the item is gone	{nl}しかし、道具が存在しない	OVERLAY.GRP/BATTLE.BIN	8D3C	26	ptr:8C1C
+OVERLAY_BATTLE_08D57	battle	First strike!!	{nl}先制攻撃！！	OVERLAY.GRP/BATTLE.BIN	8D57	14	ptr:8C20
+OVERLAY_BATTLE_08D66	battle	Enemy strikes first!!	{nl}敵の先制攻撃！！	OVERLAY.GRP/BATTLE.BIN	8D66	18	ptr:8C24
+OVERLAY_BATTLE_08D79	battle	"Hey! What's that!?"	{nl}『あ！　あれは何だ？』	OVERLAY.GRP/BATTLE.BIN	8D79	24	ptr:8C28
+OVERLAY_BATTLE_08D92	battle	"Hmph! Count yourself lucky!"	{nl}『フッ！　命拾いしたな！』	OVERLAY.GRP/BATTLE.BIN	8D92	28	ptr:8C2C
+OVERLAY_BATTLE_08DAF	battle	"Here I go, on top form!!"	{nl}『いくぜ、絶好調～～ッ！』	OVERLAY.GRP/BATTLE.BIN	8DAF	28	ptr:8C30
+OVERLAY_BATTLE_08DCC	battle	"How dare you hurt [Al]!!"	{nl}『よくも{dynamic:0022}をーーーー！！』	OVERLAY.GRP/BATTLE.BIN	8DCC	30	ptr:8C34
+OVERLAY_BATTLE_08DEB	battle	"Th-this is nothing!"	{nl}『な…、なんのこれしき！』	OVERLAY.GRP/BATTLE.BIN	8DEB	28	ptr:8C38
+OVERLAY_BATTLE_08E08	battle	"Irisha! Watch me!"	{nl}『イリーシャ！　見ていてくれ！』	OVERLAY.GRP/BATTLE.BIN	8E08	34	ptr:8C3C
+OVERLAY_BATTLE_08E2B	battle	"Everyone, now is our chance!"	{nl}『みなさん、今がチャンスです！』	OVERLAY.GRP/BATTLE.BIN	8E2B	34	ptr:8C40
+OVERLAY_BATTLE_08E4E	battle	[str] ran away	{nl}{str}は逃げ出した	OVERLAY.GRP/BATTLE.BIN	8E4E	16	ptr:8C44
+OVERLAY_BATTLE_08E5F	battle	[str] called for help	{nl}{str}は仲間を呼んだ	OVERLAY.GRP/BATTLE.BIN	8E5F	18	ptr:8C48
+OVERLAY_BATTLE_08E72	battle	But nobody came.	{nl}しかし、だれもこなかった。	OVERLAY.GRP/BATTLE.BIN	8E72	28	ptr:8C4C
+OVERLAY_BATTLE_08E8F	battle	[str] is confused	{nl}{str}は混乱している	OVERLAY.GRP/BATTLE.BIN	8E8F	18	ptr:8C50
+OVERLAY_BATTLE_08EA2	battle	Started mimicking [str]	{nl}{str}のマネをはじめた	OVERLAY.GRP/BATTLE.BIN	8EA2	20	ptr:8C54
+OVERLAY_BATTLE_08EB7	battle	Self-destruct!!	{nl}自爆！！	OVERLAY.GRP/BATTLE.BIN	8EB7	10	ptr:8C58
+OVERLAY_BATTLE_08EC2	battle	Skill used: "Made You Look"	{nl}スキル発動：『アホが見る』	OVERLAY.GRP/BATTLE.BIN	8EC2	28	ptr:8C5C
+OVERLAY_BATTLE_08EDF	battle	Skill used: "Run Away and Win"	{nl}スキル発動：『逃げるが勝ち』	OVERLAY.GRP/BATTLE.BIN	8EDF	30	ptr:8C60
+OVERLAY_BATTLE_08EFE	battle	Skill used: "First Strike Wins"	{nl}スキル発動：『先手必勝』	OVERLAY.GRP/BATTLE.BIN	8EFE	26	ptr:8C64
+OVERLAY_BATTLE_08F19	battle	Skill used: "Brave Face"	{nl}スキル発動：『やせ我慢』	OVERLAY.GRP/BATTLE.BIN	8F19	26	ptr:8C68
+OVERLAY_BATTLE_08F34	battle	Skill used: "About Luv"	{nl}スキル発動：『あいについて』	OVERLAY.GRP/BATTLE.BIN	8F34	30	ptr:8C6C
+OVERLAY_BATTLE_08F53	battle	Skill used: "Zillion Megatons"	{nl}スキル発動：『１億メガトン』	OVERLAY.GRP/BATTLE.BIN	8F53	30	ptr:8C70
+OVERLAY_BATTLE_08F72	battle	Skill used: "Pupil's Care"	{nl}スキル発動：『弟子の気配り』	OVERLAY.GRP/BATTLE.BIN	8F72	30	ptr:8C74
+OVERLAY_BATTLE_08F91	battle	Skill used: "Pupil's Concern"	{nl}スキル発動：『弟子の気使い』	OVERLAY.GRP/BATTLE.BIN	8F91	30	ptr:8C78
+OVERLAY_BATTLE_08FB0	battle	"Please, hang in there!"	{nl}『しっかりしてください！』	OVERLAY.GRP/BATTLE.BIN	8FB0	28	ptr:8C7C
+OVERLAY_BATTLE_08FCD	battle	Combo attack!!	{nl}連係攻撃！！	OVERLAY.GRP/BATTLE.BIN	8FCD	14	ptr:8C80
+OVERLAY_BATTLE_08FDC	battle	[Prill] healed you	{nl}{name:05}が回復してくれた	OVERLAY.GRP/BATTLE.BIN	8FDC	21	ptr:8C84
+OVERLAY_BATTLE_08FF3	battle	Combo Art: [str]	{nl}連係技：{str}	OVERLAY.GRP/BATTLE.BIN	8FF3	12	ptr:8C88
+OVERLAY_BATTLE_09000	battle	[str] is on guard	{nl}{str}は身構えている	OVERLAY.GRP/BATTLE.BIN	9000	18	ptr:8C8C
+OVERLAY_BATTLE_09013	battle	[str]'s poison is gone	{nl}{str}の毒が消えた	OVERLAY.GRP/BATTLE.BIN	9013	16	ptr:8C90
+OVERLAY_BATTLE_09024	battle	[str] can speak again	{nl}{str}の沈黙が解けた	OVERLAY.GRP/BATTLE.BIN	9024	18	ptr:8C94
+OVERLAY_BATTLE_09037	battle	[str] snapped out of it	{nl}{str}は正気に戻った	OVERLAY.GRP/BATTLE.BIN	9037	18	ptr:8C98
+OVERLAY_BATTLE_0904A	battle	[str] woke up	{nl}{str}は目覚めた	OVERLAY.GRP/BATTLE.BIN	904A	14	ptr:8C9C
+OVERLAY_BATTLE_09059	battle	[str] can move again	{nl}{str}のマヒが解けた	OVERLAY.GRP/BATTLE.BIN	9059	18	ptr:8CA0
+OVERLAY_BATTLE_0906C	battle	[str]'s Attack is normal	{nl}{str}の攻撃力が戻った	OVERLAY.GRP/BATTLE.BIN	906C	20	ptr:8CB0,ptr:8CC0
+OVERLAY_BATTLE_09081	battle	[str]'s Defense is normal	{nl}{str}の防御力が戻った	OVERLAY.GRP/BATTLE.BIN	9081	20	ptr:8CB4,ptr:8CC4
+OVERLAY_BATTLE_09096	battle	[str]'s Speed is normal	{nl}{str}の素早さが戻った	OVERLAY.GRP/BATTLE.BIN	9096	20	ptr:8CB8,ptr:8CC8
+OVERLAY_BATTLE_090AB	battle	[str]'s Wisdom is normal	{nl}{str}の知力が戻った	OVERLAY.GRP/BATTLE.BIN	90AB	18	ptr:8CBC,ptr:8CCC
+OVERLAY_BATTLE_090C4	battle	[str] & Merry Friends	{clear}{str}＆ユカイな仲間達	OVERLAY.GRP/BATTLE.BIN	90C4	20	hi:8930+8934
+OVERLAY_BATTLE_0914B	battle	You won the battle!![n]Gained [aut05] experience[n]and [aut05] dawa	{speed:00}戦闘に勝利した！！{nl}{auto:05}の経験値と{nl}{auto:05}ダワを手に入れた{waitline}	OVERLAY.GRP/BATTLE.BIN	914B	59	hi:1484+1488
+OVERLAY_BATTLE_09187	battle	[Alfred] leveled up!!	{name:00}は、レベルアップ！！{waitline}	OVERLAY.GRP/BATTLE.BIN	9187	25	hi:1598+159C
+OVERLAY_BATTLE_091A1	battle	HP and EP recovered	ＨＰとＥＰが回復した{waitline}	OVERLAY.GRP/BATTLE.BIN	91A1	22	-
 OVERLAY_BATTLE_091B8	battle		魔法『{str}』をおぼえた{waitline}	OVERLAY.GRP/BATTLE.BIN	91B8	22	hi:164C+1650
 OVERLAY_BATTLE_091CF	battle		スキル『{str}』をおぼえた{waitline}	OVERLAY.GRP/BATTLE.BIN	91CF	24	hi:15F0+15F4
 OVERLAY_BATTLE_091E8	battle		{str}　{str}{nl}{str}　{str}{nl}{str}　{str}{nl}{str}　{str}	OVERLAY.GRP/BATTLE.BIN	91E8	30	hi:273C+2740

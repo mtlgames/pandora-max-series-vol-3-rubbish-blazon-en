@@ -1,0 +1,106 @@
+image	jp	en	rects	font	size	fill	line	align	note
+LBSO.BIN/INFOICON.SFL#1	ラビッシュ ブレイズン インフォメーション	Rubbish Blazon Information	3,4,314,24						-
+LBSO.BIN/INFOMAIN.TIM	ラビッシュブレイズンインフォメーション	Rubbish Blazon Information	3,4,314,24						-
+LBSO.BIN/INFOICON.SFL#2	おたよりコーナー	Reader Mail Corner	4,4,248,24						-
+LBSO.BIN/INFOICON.SFL#3	募集告知	Call for Submissions	4,4,248,24						-
+LBSO.BIN/INFOICON.SFL#4	応募の決まり	Submission Rules	4,4,248,24						-
+LBSO.BIN/INFOICON.SFL#5	「死者の呼ぶ館」ご購入の皆様へ	To Buyers of Shisha no Yobu Yakata	4,4,248,24						-
+LBSO.BIN/INFOICON.SFL#6	「死者の呼ぶ館」ヒント集	Shisha no Yobu Yakata Hints	4,4,248,24						-
+LBSO.BIN/RIN004.TIM	ドラゴンナイツ ヒントコーナー	Dragon Knights Hint Corner	4,4,248,24						-
+LBSO.BIN/INFOICON.SFL#8	パンドラ編集部への伝言板	Notes to|the|Pandora|Editors	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#9	イラストギャラリー コメント:なかじー	Illustration|Gallery|Comments:|Nakajii	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#10	マイちゃんを探せ！	Find|Mai-chan!	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#11	イラストギャラリー	Illustration|Gallery	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#12	あなたのまわりの変わりモノ	Oddballs|Around|You	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#14	なんでも自慢！	Brag About|Anything!	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#15	こんなコーナー希望！	We Want|a Corner|Like This!	9,9,61,61						-
+LBSO.BIN/INFOICON.SFL#16	イベント情報	Event|News	9,9,61,61						-
+LBSO.BIN/APSERIES.SFL#1	ごちゃちる チルちゃん、遭難するの巻	Gocha Chill|Chill Gets Lost	all						-
+LBSO.BIN/APSERIES.SFL#10	外伝	Side|Story	20,36,90,52						-
+LBSO.BIN/APSERIES.SFL#6	設定資料集	Concept|Art	all						-
+LBSO.BIN/APSERIES.SFL#7	辞典	Dictionary	14,34,101,53						-
+LBSO.BIN/APSERIES.SFL#8	座談会 茶	Roundtable|TEA	all						-
+LBSO.BIN/YOKOKUP.FUS#5	特報 んも	BIG|NEWS|One	2,5,56,34;13,37,34,11						-
+LBSO.BIN/YOKOKUP.FUS#6	特報 にぃ	BIG|NEWS|Two	2,5,56,34;13,37,34,11						-
+LBSO.BIN/YOKOKUP.FUS#7	特報 さん	BIG|NEWS|Three	2,5,56,34;13,37,34,11						-
+LBSO.BIN/YOKOKUP.FUS#13	特報 んも	BIG|NEWS|One	2,5,56,34;13,37,34,11						grey version
+LBSO.BIN/YOKOKUP.FUS#14	特報 にぃ	BIG|NEWS|Two	2,5,56,34;13,37,34,11						grey version
+LBSO.BIN/YOKOKUP.FUS#15	特報 さん	BIG|NEWS|Three	2,5,56,34;13,37,34,11						grey version
+LBSM.BIN/CA.TIM	あゆり 博貴君、岩清水先輩と仲良くなれたのね！	Ayuri|Hiroki-kun, so you got close|with Iwashimizu-senpai!	14,127,80,16;13,149,294,40						name pixels read as 之謎君 (not 英彦); Hiroki taken from the same line in KIMO.TIM, which reads 博貴
+LBSM.BIN/CA2.TIM	しおり 「ええ、そうよ。…放課後になると、あまり人が来ないのよね、ここって…」	Shiori|"Yes, that's right.|...Once school lets out,|hardly anyone ever comes here..."	14,149,80,16;13,171,294,56						-
+LBSM.BIN/CK01.TIM	あゆり 「岩清水先輩と仲良くなれたのね？」	Ayuri|"So you got close with Iwashimizu-senpai?"	14,149,80,16;13,171,294,56						-
+LBSM.BIN/CK02.TIM	しずく 「やっぱり思っていた通りです。ご主人様は、とても優しい方ですね」	Shizuku|"It is just as I thought.|Master, you are a very kind person."	14,149,80,16;13,171,294,56						-
+LBSM.BIN/CK04.TIM	えりか 「せいぜい、がんばるのね。あたしは、一足先に体育館で待ってるわ」	Erika|"Well, give it your best shot.|I'll go on ahead and wait in the gym."	14,149,80,16;13,171,294,56						-
+LBSM.BIN/CK05.TIM	まこと 「いいよ、別に。１日くらい待ったって、マコの絶対的有利は変わらないもん」	Makoto|"Oh, it's fine.|Even if I wait a day or so,|Mako's total advantage won't change."	14,149,80,16;13,171,294,56						-
+LBSM.BIN/KIMO.TIM	１９９９年１２月０２日 あゆり 博貴くん、岩清水先輩と仲良くなれたのね!?	December 2, 1999|Ayuri|Hiroki-kun, so you got close|with Iwashimizu-senpai!?	6,10,120,18;8,139,50,14;9,157,290,34						-
+LBSS.BIN/ESTFONT.TIM	設定資料集 ドラゴンナイツ・グロリアス 死者の呼ぶ館 ラビッシュ ブレイズン	Concept Art|Dragon Knights Glorious|Shisha no Yobu Yakata|Rubbish Blazon	58,1,150,27;40,35,183,16;62,54,132,16;53,74,158,18						???????? line unchanged; third title wider than the Japanese, check in game that it is not cropped
+LBSO.BIN/ILLUST.FUS#1	ドラゴンナイツ グロリアス ガンバレ ケン!!	Dragon|Knights|Glorious|Go for it!!	32,97,63,37;7,66,14,62						fan art titles redrawn; vertical cheer hard to read; faint small print left
+LBSO.BIN/ILLUST.FUS#10	ドラゴンナイツ グロリアス	Dragon Knights|Glorious	2,1,68,35						fan art title redrawn; tiny unreadable handwritten letter left
+LBSO.BIN/ILLUST.FUS#6	Dear.パンドラボックスのミナサマ	Dear Everyone at Pandora Box	0,1,142,14						fan art heading redrawn; tiny unreadable handwritten letter left
+LBSO.BIN/ILLUST.FUS#0	(tiny handwriting)	-							keep: tiny unreadable handwritten fan-art message
+LBSO.BIN/ILLUST.FUS#2	(tiny handwriting)	-							keep: tiny unreadable handwritten fan letter
+LBSO.BIN/ILLUST.FUS#3	(tiny handwriting)	-							keep: tiny unreadable handwritten fan letter; title DAIK already Latin
+LBSO.BIN/ILLUST.FUS#5	(tiny handwriting)	-							keep: tiny unreadable handwritten fan letter; title already English
+LBSO.BIN/ILLUST.FUS#9	(tiny signature)	-							keep: tiny unreadable signature
+LBSO.BIN/ILLUST.FUS#12	(tiny handwriting)	-							keep: tiny unreadable handwriting; main lettering already English
+LBSO.BIN/ILLUST.FUS#13	(tiny handwriting)	-							keep: tiny unreadable handwriting; title already English
+LBSO.BIN/YOKOKUP.FUS#2	(Catch! tagline)	-							keep: tiny unreadable tagline under the English Catch! title
+LBSO.BIN/YOKOKUP.FUS#10	(Catch! tagline)	-							keep: tiny unreadable tagline under the English Catch! title
+LBSS.BIN/DKG10.Z32#0	リリス色々	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/DKG17.Z32#0	キャランポ	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/DKG22.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/DKG23.Z32#0	ギルティ	-							keep: handwritten name; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/DKG24.Z32#0	(handwritten note)	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/DKG25.Z32#0	パトリシア	-							keep: handwritten name; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/DKG30.Z32#0	バムル (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv DDAT)
+LBSS.BIN/RB00.Z32#0	アリエル / 神秘のアリエル	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB01.Z32#0	神秘のアリエル	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB05.Z32#0	アルフレッド	-							keep: handwritten name; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB06.Z32#0	アルフレッド	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB07.Z32#0	アルフレッド / カタルーシ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB09.Z32#0	アルフレッド	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB10.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB14.Z32#0	イリーシャ	-							keep: handwritten name; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB15.Z32#0	イリーシャ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB19.Z32#0	イリーシャ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB20.Z32#0	イリーシャ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB22.Z32#0	シルフィー	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB23.Z32#0	シルフィー	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB24.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB25.Z32#0	ジレーネ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB26.Z32#0	ジレーネ	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB27.Z32#0	くち	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB28.Z32#0	ジレーネ くち	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB29.Z32#0	ターレス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB31.Z32#0	ターレス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB32.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB35.Z32#0	ステイン	-							keep: handwritten name; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB36.Z32#0	ステイン	-							keep: handwritten name and notes; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB37.Z32#0	ステイン	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB38.Z32#0	ステイン	-							keep: handwritten name and notes; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB39.Z32#0	ステイン エンデミオン	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB40.Z32#0	ヴィクトール	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB41.Z32#0	ヴィクトール	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB42.Z32#0	(tiny colour notes)	-							keep: tiny unreadable handwritten colour notes; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB45.Z32#0	テリュース	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB47.Z32#0	テリュース	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB48.Z32#0	(faint name labels)	-							keep: faint unreadable handwritten labels; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB49.Z32#0	(faint notes)	-							keep: faint unreadable handwritten notes; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB50.Z32#0	フォルキュアス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB53.Z32#0	フォルキュアス	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB56.Z32#0	スパイラル	-							keep: handwritten name and date; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB57.Z32#0	没モンスター	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB66.Z32#0	ローズ三兄弟	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/RB67.Z32#0	(handwritten names)	-							keep: handwritten names under the line-up; game shows a comment beside it (lbss.tsv RDAT)
+LBSS.BIN/YAKATA01.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA02.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA03.Z32#0	マイ (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA04.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA05.Z32#0	美沙 (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA06.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA07.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA08.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA12.Z32#0	(handwritten note)	-							keep: handwritten sketch note; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA13.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA14.Z32#0	少年 (handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)
+LBSS.BIN/YAKATA15.Z32#0	(handwritten notes)	-							keep: handwritten sketch notes; game shows a comment beside it (lbss.tsv SDAT)

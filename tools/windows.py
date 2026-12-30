@@ -20,8 +20,8 @@ def vm_group(sid, key, b, ptr):
     if stem == 'DEC':
         return 'enemy-profile'
     if b[ptr-12:ptr-10] == b'\x01\x3e' and b[ptr-3:ptr-1] == b'\x09\x09':
-        if stem == 'QUIZ':
-            return 'choice'
+        if stem == 'QUIZ':  # string 0 is the question, 1-4 the answers; the window is 304x208 (12 00 at 3867)
+            return 'choice' if b[ptr-5] else 'quiz'
         return 'pickup'
     op = b[ptr-7:ptr-5]
     if op in (b'\x13\x03', b'\x13\x05') or b[ptr-11:ptr-9] == b'\x13\x09':
