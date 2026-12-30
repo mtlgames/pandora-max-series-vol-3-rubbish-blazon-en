@@ -2,6 +2,7 @@
 
 A picture is found by its original bytes, so the preload copies in the .PCK bundles change with it."""
 import hashlib
+from multiprocessing import Pool
 from pathlib import Path
 
 import archives
@@ -33,18 +34,24 @@ def pack(data):
     return cached("c", pandora_lz.compress, data)
 
 
+def english(job):
+    image, png = job
+    old = gfx.source(image)
+    return image, old, gfx.Picture(old).encode(gfx.Image.open(png))
+
+
 def pictures():
-    """{original picture bytes: (English bytes, name)}."""
+    """{original picture bytes: (English bytes, name)}. tbl/gfx_copies.tsv: same pixels in another file format."""
+    pngs = {row["image"]: gfx.OUT/path.stem/gfx.png(row["image"]) for path in sorted((ROOT/"gfx").glob("*.tsv"))
+            for row in gfx.rows(path.stem) if not row["note"].startswith("keep")}
+    for line in (ROOT/"tbl/gfx_copies.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+        image, of = line.split("\t")
+        pngs[image] = pngs[of]
     new = {}
-    for path in sorted((ROOT/"gfx").glob("*.tsv")):
-        for row in gfx.rows(path.stem):
-            if row["note"].startswith("keep"):
-                continue
-            old = gfx.source(row["image"])
-            png = gfx.OUT/path.stem/gfx.png(row["image"])
-            data = gfx.Picture(old).encode(gfx.Image.open(png))
-            require(old not in new or new[old][0] == data, f"{row['image']} and {new.get(old, '')[1:]} differ in English")
-            new[old] = data, row["image"]
+    with Pool(gfx.WORKERS) as pool:
+        for image, old, data in pool.imap(english, pngs.items(), 4):
+            require(old not in new or new[old][0] == data, f"{image} and {new.get(old, '')[1:]} differ in English")
+            new[old] = data, image
     return new
 
 

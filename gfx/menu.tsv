@@ -1,5 +1,17 @@
 image	jp	en	rects	font	size	fill	line	align	note
 LBST.BIN/TITLESET.SFL#1	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						title logo; katakana relettered in its own chrome style
+LBST.BIN/NE087.ANI#0	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo, frame 1 of 11
+LBST.BIN/NE087.ANI#1	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#2	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#3	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#4	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#5	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#6	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#7	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#8	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#9	ラビッシュブレイズン	Rubbish Blazon	all						shine over the title logo
+LBST.BIN/NE087.ANI#10	ラビッシュブレイズン	Rubbish Blazon	all						the logo without the shine
+BDAT.GRP/BW.BIN#6	攻撃|魔法|防御|道具|逃走|連係	Attack|Magic|Defend|Item|Run|Combo	all						battle command names; LZ block of BW.BIN
 LBSM.BIN/WALLP.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						teal logo wallpaper
 LBSM.BIN/BANAR.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						small logo banner
 LBSM.BIN/TW.TIM	ラビッシュブレイズン	Fantasy Comedy RPG|Rubbish Blazon	all						logo thumbnail; lower row is the same logo split in swapped halves

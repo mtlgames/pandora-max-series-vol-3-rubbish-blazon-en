@@ -178,6 +178,21 @@ def title_logo():
     save(TITLE, Image.fromarray(b))
 
 
+def logo_sheen():
+    """The shine that runs over the title logo: ten frames cut from the logo at (28, 48), then the plain logo."""
+    logo = Image.open(OUT / "menu" / png(TITLE)).convert("RGBA").crop((28, 48, 232, 76))
+    a = np.array(logo).astype(float)
+    letters = lum(a) > 110
+    letters &= a[..., 2] > a[..., 0]  # blue chrome, not wood
+    yy, xx = np.mgrid[0:28, 0:204]
+    for n in range(11):
+        out = a.copy()
+        if n < 10:
+            near = np.clip(1.4 - np.abs(xx + 0.24 * (yy - 14) - (14 + 19.5 * n)) / 11, 0, 1) * 0.85 * letters
+            out[..., :3] += (255 - out[..., :3]) * near[..., None]
+        save(f"LBST.BIN/NE087.ANI#{n}", Image.fromarray(out.astype(np.uint8)))
+
+
 def wall_logo():
     name = "LBSM.BIN/WALLP.TIM"
     a = np.array(original(name))
@@ -359,6 +374,8 @@ GLYPHS = {
     "U": "#..#|#..#|#..#|#..#|#..#|#..#|#..#|.##.",
     "C": ".##.|#..#|#...|#...|#...|#...|#..#|.##.",
     "K": "#..#|#..#|#.#.|##..|##..|#.#.|#..#|#..#",
+    "M": "#...#|##.##|##.##|#.#.#|#.#.#|#...#|#...#|#...#",
+    "N": "#..#|##.#|##.#|#.##|#.##|#..#|#..#|#..#",
 }
 SLIM = {  # for the one long word
     "T": "###|.#.|.#.|.#.|.#.|.#.|.#.|.#.",
@@ -400,6 +417,21 @@ def luck():
         m = pixel_word(text, SLIM if text == "TERRIBLE" else GLYPHS)
         stamp(im, m, ((32 - m.width) // 2, 4), rgb(ink))
         save(name, im)
+
+
+def battle_commands():
+    """The names beside the command icons, white in each command's colour."""
+    name = "BDAT.GRP/BW.BIN#6"
+    im = Image.new("RGBA", original(name).size)
+    for row, (text, line) in enumerate((("ATTACK", "4a0800"), ("MAGIC", "005a31"), ("DEFEND", "001884"),
+                                        ("ITEM", "523908"), ("RUN", "312963"), ("COMBO", "00526b"))):
+        m = pixel_word(text, GLYPHS)
+        x, y = (32 - m.width) // 2, row * 16 + 4
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                stamp(im, m, (x + dx, y + dy), rgb(line))
+        stamp(im, m, (x, y), rgb("f7f7f7"))
+    save(name, im)
 
 
 # ---- help tags, stamp, loading ---------------------------------------------
@@ -502,6 +534,7 @@ def windows():
 
 if __name__ == "__main__":
     title_logo()
+    logo_sheen()
     wall_logo()
     banner_logo()
     thumb_logo()
@@ -510,6 +543,7 @@ if __name__ == "__main__":
     plaques()
     options()
     luck()
+    battle_commands()
     tags()
     complete()
     loading()

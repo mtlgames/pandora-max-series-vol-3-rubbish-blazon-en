@@ -1,0 +1,42 @@
+image	jp	en	rects	font	size	fill	line	align	note
+TGRAPH.GRP/KT001_0.ANI#0	ざっ	KER	all						splash and dots kept
+TGRAPH.GRP/KT001_0.ANI#1	ざっぽ	KER-SPLOOSH	all						splash and dots kept
+TGRAPH.GRP/KT001_0.ANI#2	ざっぽ・・・	KER-SPLOOSH...	all						splash and dots kept
+TGRAPH.GRP/KK004_0.ANI#0	ざっ	KER	all						splash and dots kept
+TGRAPH.GRP/KK004_0.ANI#1	ざっぽ	KER-SPLOOSH	all						splash and dots kept
+TGRAPH.GRP/KK004_0.ANI#2	ざっぽ・・・	KER-SPLOOSH...	all						splash and dots kept
+TGRAPH.GRP/KK001_0.ANI#0	すく	Hop|Up!	all						same picture as KK001_0.DIV
+TGRAPH.GRP/KK002_0.ANI#0	ちうちうちう	smooch smooch smooch	all						-
+TGRAPH.GRP/KK002_0.ANI#1	ちうちうちうちうちうちう	smooch smooch smooch smooch smooch smooch	all						-
+TGRAPH.GRP/KK002_0.ANI#2	ちうちうちうちうちうちうちうちうちうちう	smooch smooch smooch smooch smooch smooch smooch smooch smooch smooch	all						-
+TGRAPH.GRP/KK003_0.ANI#0	ど	Ker-	all						builds up over three frames; splash restored under the letters
+TGRAPH.GRP/KK003_0.ANI#1	どばっ	Ker-|SPLA	all						builds up over three frames; splash restored under the letters
+TGRAPH.GRP/KK003_0.ANI#2	どばっしゃあ	Ker-|SPLA|SHHH!	all						builds up over three frames; splash restored under the letters
+TGRAPH.GRP/KK011_0.ANI#0	ぺしく	Thwap!	all						-
+TGRAPH.GRP/KK011_0.ANI#1	ぺしく	Thwap!	all						-
+TGRAPH.GRP/KK017_0.ANI#0	びょん	BOING	all						motion strokes kept
+TGRAPH.GRP/KK017_0.ANI#1	びょん びょん	BOING BOING	all						motion strokes kept
+TGRAPH.GRP/KK024_0.ANI#0	うき	Yay	all						same word as Vol. 5
+TGRAPH.GRP/KK024_0.ANI#1	うき うき	Yay Yay	all						same word as Vol. 5
+TGRAPH.GRP/KK041_0.ANI#0	ざく ごく	CRUNCH GULP	all						-
+TGRAPH.GRP/KK041_0.ANI#1	ざく	CRUNCH	all						-
+TGRAPH.GRP/KK048_0.ANI#0	ぽよん ぽよん	Bwoing Bwoing	all						curls kept
+TGRAPH.GRP/KK048_0.ANI#1	ぽよん ぽよん	Bwoing Bwoing	all						motion strokes kept
+TGRAPH.GRP/KK058_0.ANI#0	ズリ	Drag	all						-
+TGRAPH.GRP/KK058_0.ANI#1	ズリ ズリ	Drag Drag	all						-
+TGRAPH.GRP/BU042_0.ANI#0	デスコ	DISCO	21,26,36,19						badge
+TGRAPH.GRP/BU042_0.ANI#1	デスコ	DISCO	20,28,36,19						badge
+TGRAPH.GRP/LO004_0.ANI#0	デスコ	DISCO	119,22,90,29						sign over the door
+TGRAPH.GRP/LO004_0.ANI#1	デスコ	DISCO	119,22,90,29						sign over the door
+TGRAPH.GRP/MI013_0.ANI#0	じ～～	Stare~	36,0,43,23						speech bubble; same sound as KK090
+TGRAPH.GRP/MI013_0.ANI#1	じ～～	Stare~	36,0,43,23						speech bubble; same sound as KK090
+TGRAPH.GRP/NO004_0.ANI#0	ぶんっ	Swing!	0,0,52,52						-
+TGRAPH.GRP/NO004_0.ANI#2	ぶんっ	Swing!	96,0,48,52						-
+TGRAPH.GRP/KE011_0.ANI#0	んもももも	Mmrph	3,12,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE011_0.ANI#1	んもももも	Mmrph	3,12,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE012_0.ANI#0	んもももも	Mmrph	3,12,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE012_0.ANI#1	んもももも	Mmrph	3,12,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE015_0.ANI#0	んもももも	Mmrph	3,17,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE015_0.ANI#1	んもももも	Mmrph	3,17,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE016_0.ANI#0	んもももも	Mmrph	3,17,52,24						speech bubble; same word as KK036
+TGRAPH.GRP/KE016_0.ANI#1	んもももも	Mmrph	3,17,52,24						speech bubble; same word as KK036

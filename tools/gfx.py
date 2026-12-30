@@ -19,6 +19,7 @@ gfx/GROUP.tsv columns: image, jp, en, rects, font, size, fill, line, align, note
   align  left, center, right
 A row with `keep` in note stays Japanese or was already English; say why there.
 """
+from multiprocessing import Pool
 from pathlib import Path
 from struct import pack, unpack_from
 import sys
@@ -34,6 +35,7 @@ TREE = ROOT / "work/disc/tree/RUBBISH"
 JP, OUT = ROOT / "work/gfx/jp", ROOT / "gfx/out"
 COLUMNS = "image jp en rects font size fill line align note".split()
 ARCHIVES = {}
+WORKERS = 6  # other projects use this machine too
 
 
 def decompress(data):
@@ -336,33 +338,34 @@ def draw(row):
     return im
 
 
-def check(group):
+def check_row(job):
+    group, row = job
+    name = row["image"]
+    if row["note"].startswith("keep"):
+        return [f"{name}: keep needs a reason"] if len(row["note"]) < 8 else []
+    path = OUT / group / png(name)
+    if not path.exists():
+        return [f"{name}: no English picture"]
+    jp, en = original(name), Image.open(path).convert("RGBA")
+    try:
+        data = Picture(source(name)).encode(en)
+        shown = Picture(data).image()
+    except ValueError as e:
+        return [f"{name}: {e}"]
     bad = []
-    for row in rows(group):
-        name = row["image"]
-        if row["note"].startswith("keep"):
-            if len(row["note"]) < 8:
-                bad.append(f"{name}: keep needs a reason")
-            continue
-        path = OUT / group / png(name)
-        if not path.exists():
-            bad.append(f"{name}: no English picture")
-            continue
-        jp, en = original(name), Image.open(path).convert("RGBA")
-        try:
-            data = Picture(source(name)).encode(en)
-            shown = Picture(data).image()
-        except ValueError as e:
-            bad.append(f"{name}: {e}")
-            continue
-        outside = ImageChops.difference(jp.convert("RGB"), shown.convert("RGB"))
-        if not outside.getbbox():
-            bad.append(f"{name}: same as the original")
-        for x, y, w, h in rects(row, jp.size):
-            outside.paste(0, (x, y, x+w, y+h))
-        if outside.getbbox():
-            bad.append(f"{name}: pixels changed outside the rects, in {outside.getbbox()}")
+    outside = ImageChops.difference(jp.convert("RGB"), shown.convert("RGB"))
+    if not outside.getbbox():
+        bad.append(f"{name}: same as the original")
+    for x, y, w, h in rects(row, jp.size):
+        outside.paste(0, (x, y, x+w, y+h))
+    if outside.getbbox():
+        bad.append(f"{name}: pixels changed outside the rects, in {outside.getbbox()}")
     return bad
+
+
+def check(group):
+    with Pool(WORKERS) as pool:
+        return sum(pool.imap(check_row, [(group, row) for row in rows(group)], 4), [])
 
 
 def sheet(group):

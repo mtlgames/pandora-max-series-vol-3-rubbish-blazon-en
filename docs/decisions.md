@@ -16,3 +16,4 @@ D1-D3 and D5-D8 are the owner's standing answers, given in the run prompt before
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through checkpoints. Never `gh release create`, never change the repo's visibility |
 | D7 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
 | D8 | 2026-12-31 | Existing saves | use the user's, none | None provided; build the debug tool |
+| D9 | 2026-12-31 | Burnt-in Japanese in the opening song and the two trailers (agent default under D5 and D6, same as Vol. 1; the user may change it) | English drawn over the running movie, re-encoded movies (patch over 16 MB of game footage), leave Japanese | English drawn over the running movie from `tbl/rbop_subs.tsv`, `tbl/dkg_subs.tsv` and `tbl/risutora_subs.tsv` |

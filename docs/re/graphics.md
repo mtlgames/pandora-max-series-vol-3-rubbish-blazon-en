@@ -75,5 +75,17 @@ Extracted and visually checked all 12 `.STR` files via `str2352.py` + `ffmpeg`:
 | `DKG.STR` | 89.9 MB | Vol. 1 *Dragon Knights Glorious* trailer — **has hard-burned red Japanese narration text** |
 | `RISUTORA.STR` | 33.7 MB | Vol. 5 *Risutora no Asa* trailer — **has full-screen Japanese title cards** (`平成不況、大ニッポン`, `サラリーマンが危ない！！`) |
 
-- **Note on `patchaudit.py` for Phase 6/7:** Re-encoding full `.STR` movies carries original video footage over `patchaudit.py`'s 16 MB `MAX_CARRY_MB` cap. Options to decide/implement in Phase 6–7: (1) runtime subtitle overlay / black-bar cover drawn by the PS1 GPU during STR playback (zero carried footage), (2) macroblock-only MDEC patching of subtitle bands, or (3) ask owner permission if full STR re-encoding is desired.
-- **Note on remaining large CG/background archives (`RUGRAPH.GRP`, `RUDGRAPH.GRP`, `TGRAPH.GRP`, `DIC.GRP`):** Ending CGs `SYSD.GRP/ENDING.PCK` (`ED00–ED20.DIV`) were verified to have zero Japanese text. Any remaining chapter cards, battle banners, or in-scene graphic signs uncovered when touring chapters in Phase 2/5 will be appended to this list before Phase 6 redraws.
+- **Movie text (D9):** re-encoding a full `.STR` carries more original footage than `patchaudit.py`'s 16 MB `MAX_CARRY_MB` cap, so phase 7 draws timed English over the running movie. The cues are ready in `tbl/rbop_subs.tsv`, `tbl/dkg_subs.tsv` and `tbl/risutora_subs.tsv`: first and last frame, y, JP, English with `|` line breaks, source.
+- **Note on remaining large CG/background archives (`RUGRAPH.GRP`, `RUDGRAPH.GRP`, `TGRAPH.GRP`, `DIC.GRP`):** Ending CGs `SYSD.GRP/ENDING.PCK` (`ED00–ED20.DIV`) were verified to have zero Japanese text. The scene, map and teaser pictures of the other archives were all viewed in phase 6; the ones with text are in `gfx/*.tsv`.
+
+### E. Containers the first survey missed (found in phase 6) — **verified**
+
+| Element | Source | Format |
+|---|---|---|
+| Shine over the title logo | `LBST.BIN/NE087.ANI`, 11 frames of 204x28 drawn at (28, 48) on the logo | `.ANI` |
+| Battle command names (`攻撃 / 魔法 / 防御 / 道具 / 逃走 / 連係`) | `BDAT.GRP/BW.BIN`, block 6 | LZ blocks |
+| *Gocha Chill* sounds and signs | 19 `.ANI` files of `TGRAPH.GRP`, rows in `gfx/sounds.tsv` | `.ANI` |
+
+- **`.ANI`:** 16-byte header (`u16 w, h, u8 frames, 1, 0, depth`, `u32 0`, `u32` raw size with 2 in the top byte for LZ), then 16 bytes a frame (`u16 w, h, x, y`, `u32 offset, time`), then the frames, each palette first. All 314 distinct files were viewed, one middle frame of each; the 20 above are the ones with Japanese.
+- **Battle `.BIN` (`BW.BIN`, `MC.BIN`):** `u32` offsets, then LZ streams of TIMs. `MC.BIN` has no text.
+- **Same pixels, other bytes:** 15 pictures exist both as a TIM and as a DIV. The build matches pictures by their bytes, so `tbl/gfx_copies.tsv` names the row each one copies.

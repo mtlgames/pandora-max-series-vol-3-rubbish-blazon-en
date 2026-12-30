@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation batches and graphics redraws ready to start. Last build was the diagnostic marker disc on 2026-12-31.
+- **Phase:** 7. Insertion works and the English disc boots; the open parts are under Next.
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -30,9 +30,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/marker.py --check` passed. `build/marker.cue` and BIN built at 03:32 Sydney time on 2026-12-31. BIN SHA-1 `1ec2c065c7407a06e639e5fe1be771516ec57380`. Title smoke passed at frame 2400. `python -X utf8 tools/check.py` passed 25 tests.
     - Single-byte printable ASCII uses the native VWF and all 21 external font copies. The fixed keyboard font is embedded in the EXE. Tested all printable glyphs, double spaces, the heart, input, two four-line pages and the live Convert slot number. The measured disc has no English translation yet.
     - 38,443 markers after excluding 14 layout records, 41,884 display contexts, 73 width groups. `boxes.py` found zero problems. 71 cold-boot routes including the real Q&A browser. See [marker notes](re/marker.md), [window budgets](boxes.tsv) and `work/qa/marker/` for the index, traces and shots. 55 groups link to native frames and 18 to in-game viewer measurements. The Japanese scan covers marked slots only.
-- **Next:** phase 6. Set the full phase check, adapt the skill's batch tools to the eight-column TSVs and `tools/windows.py`, then translate and review text and graphics per the skill. Preserve the 14 format-only rows, match all uses of shared IDs and account for the live digit in seven Convert strings. Use the numbered Q&A and gallery records as the reference for the parallel arrays. Keep byte growth separate from pixel fit. Recheck the viewer-only layouts with translated content at insertion. Independent reviews use Codex through `review_agent.py`.
-- **Open bugs:** none.
+  - **Phase 6 (Translate):**
+    - All 38,457 rows are in English or kept as layout (`tools/batches.py check`: 0 problems). Every batch had a Codex review; the story pass ran three rounds over the 16 chapters and every finding is applied, or turned down with a reason in `docs/polish.md` (fully ticked).
+    - 531 redrawn pictures in `gfx/*.tsv` pass `tools/gfx.py check` (82 more rows are kept, each with its reason), plus 15 copies in other formats (`tbl/gfx_copies.tsv`). The first survey had missed the `.ANI` and battle `.BIN` containers; see section E of [graphics](re/graphics.md).
+    - The movie text is translated and timed in `tbl/*_subs.tsv` but not drawn yet (D9).
+  - **Phase 7, already working:** `tools/build.py` inserts everything (`tools/insert.py` text, `tools/patches.py` files and pictures, `tools/latin.py` fonts, `tools/pandora_lz.py` optimal packing; the EXE has 4,320 bytes to spare). The build of 2026-12-31 has BIN SHA-1 `8e5c46d4778442d027f268540843ff917943e1ad`; the title smoke passes. 18 scenes were cold-booted and looked at on the last two builds, the other states in `work/states_en/` come from an earlier build.
+- **Next (phase 7):**
+  1. Fix the open bugs below.
+  2. Name entry: `NAME.BIN` still has the kana grid, and its cells now show as hatched boxes. Give it a full Latin keyboard, upper and lower case.
+  3. Draw the English over the three movies from `tbl/*_subs.tsv` (D9). `../pandora-max-series-vol-1-dragon-knights-glorious-en/docs/re/fmv.md` has the design for the same engine. The opening's burnt-in logo is Japanese too.
+  4. Widen the time card to 128 px at x 96 (`docs/boxes.tsv`, `time-card`): the English is already wrapped for 124 px, the game still draws 64. Confirm the quiz question window (`quiz`, 240 px) in the game.
+  5. Recheck the 18 layouts that were only measured in the viewer, with their real English.
+  6. Add `tools/batches.py lint`, `tools/gfx.py check` and a check for bytes changed outside the known text and picture ranges to `tools/check.py`, then set the phase's `check` in `docs/status.json`.
+- **Open bugs:**
+  - Items menu: the first line reads "e Morlots" instead of "Use Items" (`OVERLAY_LBSM_O_005B4`, loaded at 91A8+91AC; state `work/states_en/menu_item.sstate`). It is the tail of another string, so something still reads an address that `tools/insert.py` gave away. Cause not confirmed: look for a second loader the extractor missed, then sweep all overlays for the same form.
+  - Status screen: the left arrow covers the start of "Arts" at the bottom, and "To Next" touches the number's column (`menu_status.sstate`). Compare with the Japanese before moving anything.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.
   - When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check the keyboard moves the menus.
-  - For phases 6–7 (non-blocking): `RBOP.STR` (32 MB opening song), `DKG.STR` (90 MB Vol. 1 trailer), and `RISUTORA.STR` (34 MB Vol. 5 trailer) have hard-burned Japanese text in video frames; full STR re-encoding would exceed `patchaudit.py`'s 16 MB `MAX_CARRY_MB` cap unless handled via runtime subtitle overlays or macroblock-only patching (or an owner waiver).
+  - Handwriting: about 60 concept sketches in the gallery keep the artist's handwritten Japanese names and notes, and a few fan letters and background textures keep theirs because they are too small to read. Nearly all the sketches have an English comment beside them in the game. Say so if you want the readable ones redrawn.
+  - Movies (D9, an agent default you can change): the opening song and the two trailers keep their burnt-in Japanese, with English drawn over the picture. Replacing the video itself would put more than 16 MB of game footage in the patch.
