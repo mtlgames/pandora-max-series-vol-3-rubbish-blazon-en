@@ -13,8 +13,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | disc files, Redump metadata, prior-work check, rebuild | **verified** (all files opened and mapped; identity rebuild verified) |
-| [archives.md](archives.md) | `ROTENTRY.BIN`, `.GRP`/`.BIN`, `DATALINKER_V1.00` `.PCK`, duplicate-file map | **verified** (parsed all 34 archives and `.PCK` bundles; duplicates hashed) |
-| [compression.md](compression.md) | Pandora Box 3-stream LZSS format | **verified** (disassembled from `0x80133DE4`; exact decode of EXE, `LBSM_O.LZ`, `.SFL`, `.Z32`, `.DIV`) |
+| [archives.md](archives.md) | `ROTENTRY.BIN`, `.GRP`/`.BIN`, `DATALINKER_V1.00` `.PCK`, duplicate-file map | **verified** (byte-identical rebuild of 34 archives and 208 bundles) |
+| [compression.md](compression.md) | Pandora Box 3-stream LZSS format | **verified** (disassembled from `0x80133DE4` and recompressed EXE, `LBSM_O.LZ`, `.SFL`, `.Z32`, `.DIV` byte for byte) |
 | [font.md](font.md) | `FONT.GRP/*.BIN` proportional 2bpp VWF format, all font copies, `Krom2RawAdd` audit | **verified** (disassembled `0x80016DC0`, 100% lead-size match, live PCSX-Redux breakpoint hit) |
 | [text-engine.md](text-engine.md) | Shift-JIS reader, VWF layout, all 37 control codes (`0x00`–`0x24`), RAM/overlay/free-space map | **verified** (disassembled `0x8001446C`, `0x80017204`–`0x80017F70`, `0x8001E874`) |
 | [text-ranges.md](text-ranges.md) | all text files, pointer formats (`.DAT` `03 <u32>`, EXE reloc tables, overlays, aux), `DBGMENU.DAT` | **verified** (100% string-pointer coverage checked on `BT_ITEM.DAT`, EXE tables & all 68 `SYSD.GRP` `.DAT`s) |

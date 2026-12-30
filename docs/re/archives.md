@@ -18,7 +18,7 @@ Master directory table (`1,284` bytes, `0x31` = 49 entries) mapping top-level `.
 
 ## 2. `.GRP` and `LBS*.BIN` / `DKGD.BIN` / `KINGM.BIN` — **verified**
 
-All 24 `.GRP` files and all 9 non-ROTENTRY `.BIN` archives (`DKGD.BIN`, `KINGM.BIN`, `LBSC.BIN`, `LBSE.BIN`, `LBSG.BIN`, `LBSM.BIN`, `LBSO.BIN`, `LBSS.BIN`, `LBST.BIN`) share the exact same sector-aligned archive format:
+All 25 `.GRP` files and all 9 non-ROTENTRY `.BIN` archives (`DKGD.BIN`, `KINGM.BIN`, `LBSC.BIN`, `LBSE.BIN`, `LBSG.BIN`, `LBSM.BIN`, `LBSO.BIN`, `LBSS.BIN`, `LBST.BIN`) share the exact same sector-aligned archive format:
 
 - `0x00`: `u32 hdr_size` — total byte length of the header (directory + string table).
 - `0x04`: `u32 count` — number of member files.
@@ -27,8 +27,10 @@ All 24 `.GRP` files and all 9 non-ROTENTRY `.BIN` archives (`DKGD.BIN`, `KINGM.B
   - `u16 hash_or_id` — 16-bit tag/checksum (verify if checked by loader; preserve unchanged when repacking).
   - `u32 size` — exact byte length of member file.
   - `u32 offset` — byte offset from archive start, always aligned to 2048-byte (`0x800`) CD sectors.
-- `0x08 + count * 12 .. hdr_size`: NUL-terminated ASCII filenames.
+- `0x08 + count * 12 .. hdr_size`: NUL-terminated CP932 filenames. Most are ASCII, with exceptions such as `RUDGRAPH.GRP/MF158ｃ.DIV`.
 - Payloads start at `align_up(hdr_size, 0x800)` and each file is padded to `0x800` bytes.
+
+The phase 3 identity build reparses all 5,050 entries. Preserve header and sector padding byte for byte on unchanged sizes. The gaps often contain nonzero data. `tools/archives.py` uses directory indices because names repeat within `RUDGRAPH.GRP`, `RUGRAPH.GRP` and `SYSG.GRP`. Its `Archive.repack({index: payload})` updates sizes and offsets in directory order, keeping names, tags and header lengths intact.
 
 ## 3. `DATALINKER_V1.00` (`.PCK` bundles) — **verified**
 
@@ -40,7 +42,7 @@ Preload bundle container used in `PACK.GRP` (`194` map packs), `SYSD.GRP` (`BOOT
   - `u32 name_off` — offset to NUL-terminated ASCII filename.
   - `u32 size` — exact byte length of member.
   - `u32 offset` — byte offset of member within the `.PCK` (packed tightly, not sector-aligned).
-- Note: `DATA.GRP/DEFANI.DAT` also uses `DATALINKER_V1.00`.
+- `DATA.GRP/DEFANI.DAT` also uses `DATALINKER_V1.00`. Detect bundles by magic. The 208 bundles have 12,312 members, including 16 zero-length entries.
 
 ## 4. Duplicate files across archives — **verified**
 

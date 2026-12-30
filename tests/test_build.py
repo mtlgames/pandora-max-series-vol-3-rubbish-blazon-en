@@ -19,7 +19,9 @@ def disc():
 
 def test_identity(tmp_path):
     out = tmp_path / "id.bin"
-    build.pack({}, out)
+    files = build.identity.rebuild_files(build.DISC / "tree")
+    assert len(files) == 35  # 25 GRPs + 9 BINs + the main executable
+    build.pack(files, out)
     assert build.sha1(out) == build.sha1(DUMP)
 
 

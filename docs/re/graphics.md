@@ -9,6 +9,10 @@ Per Decision D5, all Japanese text drawn as graphics (titles, menus, banners, ca
 - **`.SFL` / `.Z32`:** Pandora Box LZ-compressed `.TIM` / `.FUS` (decompresses with the exact `SLPS_026.37` LZ algorithm in `docs/re/compression.md`; verified on `TITLESET.SFL == lz(TITLESET.FUS)`, `STA.SFL`, `AC00.Z32`, `GR002.Z32`).
 - **`.DIV`:** Custom Pandora Box tiled image (`0x20`-byte header for single-tile images: `u16 w, u16 h, u16 n_img, u8 unk, u8 bpp_mode (0=4bpp, 1=8bpp, 2=16bpp), u32 data_sz, u32 (comp_type<<24)|uncomp_sz, u16 tw, u16 th, u16 tx, u16 ty, u32 data_off (0x20), u32 flags`). When `comp_type == 0`, raw pixels + CLUT follow; when `comp_type == 2`, a Pandora Box LZ stream starts at `0x20` (with its own `u32 uncomp_sz`) and the 32-byte (4bpp) or 512-byte (8bpp) CLUT sits at the end of the file. Verified across 900+ decoded `.DIV` files.
 
+### Multi-tile DIV files
+
+For type 2, read the tile count at `+4` and the end of compressed data at `+8`. Each 16-byte record starting at `+0x10` holds `u16 width, height, x, y`, then `u32 offset, flags`. Each tile is a separate LZ stream. Its end is the next tile offset or the end at `+8` for the last tile. Preserve everything after that point. The uncompressed size at `+0x0C` (low 24 bits) describes the first tile only. Verified the dimensions against 2,512 stream headers in 2,199 files, including preloads. Type 1 DIV files are outside this LZ format and pass through unchanged.
+
 ## Graphics-text survey (Phase 1 static sweep + boot tour) — **verified**
 
 Every UI/system/title/menu/minigame/bonus archive (`SYSG.GRP`, `SYSDATA.GRP`, `RUWGRAPH.GRP`, `LBST.BIN`, `LBSM.BIN`, `LBSE.BIN`, `LBSC.BIN`, `LBSO.BIN`, `LBSS.BIN`, `KINGM.BIN`, `DKGD.BIN`, `RUTALK.GRP`, `SIGRAPHY.GRP`, `CATCH_Y.GRP`, `ONIDATA.GRP`, `SYSD.GRP/*.PCK`, `WORLDD.GRP/KAREIRU.PCK`, `RUGRAPH.GRP` UI subset) was unpacked, decoded to PNGs (1,091 PNGs), and inspected via contact sheets and OCR (`ocr_jp.py`).

@@ -6,6 +6,7 @@
 The dump is unpacked once to work/disc/ (tree/ + layout.xml) and never edited there: every build works on its own copy,
 so a patched tree can't leak into the next build."""
 import argparse
+import filecmp
 import hashlib
 import shutil
 import subprocess
@@ -15,6 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_rom  # noqa: E402
+import identity  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ROM = "Pandora Max Series Vol. 3 - Rubbish Blazon (Japan)"
@@ -67,14 +69,17 @@ def sha1(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true", help="pack without patches and compare with the dump")
+    ap.add_argument("--all-lz", action="store_true", help="with --identity, recompress all LZ graphics (slow)")
     a = ap.parse_args()
+    if a.all_lz and not a.identity:
+        ap.error("--all-lz requires --identity")
     check_rom.check()
     unpack()
     out = ROOT / "build" / ("identity.bin" if a.identity else f"{NAME}.bin")
-    pack({} if a.identity else patched_files(), out)
+    pack(identity.rebuild_files(DISC / "tree", a.all_lz) if a.identity else patched_files(), out)
     got = sha1(out)
     print(f"{out.relative_to(ROOT).as_posix()}  sha1 {got}")
-    if a.identity and got != sha1(ROOT / f"rom/{ROM}.bin"):
+    if a.identity and not filecmp.cmp(out, ROOT / f"rom/{ROM}.bin", shallow=False):
         sys.exit("identity build differs from the dump")
 
 

@@ -29,7 +29,10 @@ All compressed assets on the disc (the main executable, compressed overlays, `.S
   - If `cnt > 0`: `length += 1 + read_bits(cnt)`.
 - **Copy:** `remaining -= length`; copy `length` bytes sequentially from `out_pos + disp` (overlapping copy / RLE when `disp == -1`).
 
-### Recompression notes (for Phase 3/7)
+### Recompression — verified
 
-- A valid encoder only needs to interleave words in the exact demand order of the three buffers (a classic two-pass or dry-run token serializer: emit tokens into `(flags, bytes, hwords)` queues, then simulate the decoder's refill order to lay down the `u32` words in sequence).
+- `tools/pandora_lz.py` allocates a zero-filled word when each buffer first needs one and fills it in place. The short distance byte must be allocated **before** the two length bits, which can trigger a flag refill.
+- Greedy longest match, nearest on ties, with overlapping copies and an 8,192-byte length cap. The retail encoder uses short distances 1–255 and long distances 256–8,192. A two-byte match at distance 256 is skipped even though the decoder accepts that distance in short form.
+- For length at or above the extension threshold, let `extra = length - threshold` and `n = extra.bit_length()`. Emit `n` ones, a zero, then (when `n > 0`) `extra - 1` in `n` bits.
+- `python -X utf8 tools/build.py --identity` checks exact recompression of the main EXE, both copies of `LBSM_O.LZ`, `TITLESET.SFL`, `AC00.Z32`, `SBHELP.DIV` and both tiles of `ONI00.DIV` on every run. It also rebuilds every archive and bundle before comparing the mastered disc with the dump. Add `--all-lz` for all 2,703 known LZ streams (several minutes).
 - For `SLPS_026.37` itself, the real EXE payload (`0x76800` bytes) sits after an 8-byte load header at `0x8000FFF8`: `u32 load_addr = 0x80010000`, `u32 entry_pc = 0x8001446C`. The compressed blob is loaded by the PS-X EXE header at `0x80100000..0x80133DE4`, and the stub at `0x80133DE4` decompresses to `0x8000FFF8` and jumps to `*(0x8000FFFC)`. Note: we can recompress with the exact same stub (or ship an uncompressed PS-X EXE if needed, though keeping the compressed EXE avoids moving `SLPS_026.37`'s LBA or changing disc layout).

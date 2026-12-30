@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build: not started (disc identity already verified in phase 0; add archive/LZ roundtrip tests or verify phase 3 done-when). Last build: unpatched, equal to the dump (2026-12-31).
+- **Phase:** 4. Extract (not started). Last build was the unpatched identity image on 2026-12-31.
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -18,7 +18,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - PS1 memory-card save editor (`tools/debug/save.py`, `tools/debug/save_layout.json`, `tests/test_save.py`): decoded full `0x8006C990` PandoraBox950Sys self-describing save schema (`0xAEF` bytes), edits stage/location (`TITLE/FILELIST/LABEL.TXT`), money, party, stats, items, unlocks, custom names, playtime + PS1 MC directory XOR checksums; all 3 edited save cases (`case_tarta_mid`, `case_setima_max`, `case_custom_name`) pass cold-boot Continue load to 2D field (`0x801DE4B0=0x06`).
     - In-game string viewer (`tools/debug/string_viewer.lua`, `tools/debug/view_strings.py`): hooks `TextBox_Init` (`0x8001781C`) to inject arbitrary strings (`.DAT` or TSV) into the real dialogue box via scratch RAM (`0x801F8000`), renders multi-line VWF pages instantly, logs `TEXT <id>` for `textcover.py`, and generates 2× cropped dialogue contact sheets.
     - Full `scene_states.py regen` passed **58/58** (55 cold-boot states + proof shots in `work/states/`, 0 duplicate pictures, 3/3 edited saves) plus 6/6 string-viewer verification.
-- **Next:** phase 3 (Identity build). Confirm disc identity build test (`tests/test_build.py` / `tools/build.py --identity`) and record its check in `docs/status.json`, plus any reusable `.GRP`/`.PCK`/LZSS unpack-repack identity tests needed before phase 4 (Extract).
+  - **Phase 3 (Identity build):**
+    - `python -X utf8 tools/build.py --identity` rebuilt 34 archives, 208 nested bundles and 8 representative LZ streams, then compared the mastered BIN byte for byte with the dump. SHA-1 `04ec209d2cf6bddea46553bb8ade154843ec6af2`. Cold boot reached the title at frame 2400 (`work/qa/identity/final.png`).
+    - The extended `--identity --all-lz` run also passed for all 2,703 known LZ streams (1,783 distinct), including every tile of type 2 DIV files. Type 1 DIV files pass through unchanged. `python -X utf8 tools/check.py` passed all 16 tests.
+    - Reuse `tools/archives.py` for sector archives and DATALINKER bundles (index by directory position because names repeat), and `tools/pandora_lz.py` for EXE, overlay and graphics streams. See `docs/re/archives.md` and `docs/re/compression.md`.
+- **Next:** phase 4 (Extract). Use `docs/re/text-ranges.md` and `docs/re/text-engine.md` to inventory the full text ranges, account for duplicate copies and verify byte-exact string roundtrips and coverage. Record the extraction check in `docs/status.json`.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.
