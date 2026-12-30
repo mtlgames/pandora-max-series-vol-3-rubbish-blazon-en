@@ -37,13 +37,13 @@ WORLDD_IFUREE_08628	dialogue		薬草を手に入れた	WORLDD.GRP/IFUREE.DAT	862
 WORLDD_IFUREE_0863C	dialogue		{speed:00}{pair}「{indent}メ{wrap:01}エーメ{wrap:02}エー」{outdent}	WORLDD.GRP/IFUREE.DAT	863C	31	abs:3A7C
 WORLDD_IFUREE_0865F	dialogue		{speed:00}{pair}「{indent}{wrap:02}メーー{wrap:04}エーーー」{outdent}{nl}羊{wrap:01}は、楽しそうに鳴いてい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	865F	69	abs:3AA6
 WORLDD_IFUREE_086A8	dialogue		{speed:00}{pair}「{indent}{wrap:01}メ、メ{wrap:03}エーー」{outdent}{nl}遠くを見詰{wrap:01}め、鳴いてい{wrap:01}る。	WORLDD.GRP/IFUREE.DAT	86A8	65	abs:3AD0
-WORLDD_IFUREE_0879D	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/IFUREE.DAT	879D	19	abs:4F7E
-WORLDD_IFUREE_087B4	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/IFUREE.DAT	87B4	19	abs:507E
+WORLDD_IFUREE_0879D	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/IFUREE.DAT	879D	19	abs:4F7E
+WORLDD_IFUREE_087B4	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/IFUREE.DAT	87B4	19	abs:507E
 WORLDD_IFUREE_087CB	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/IFUREE.DAT	87CB	50	abs:6272
 WORLDD_IFUREE_08818	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/IFUREE.DAT	8818	23	abs:62EF
-WORLDD_KAREIRU_05B00	title		カーレイル全図	WORLDD.GRP/KAREIRU.DAT	5B00	14	abs:163
-WORLDD_KAREIRU_06C38	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/KAREIRU.DAT	6C38	19	abs:4588
-WORLDD_KAREIRU_06C4F	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/KAREIRU.DAT	6C4F	19	abs:4688
+WORLDD_KAREIRU_05B00	title	Map of Kareil	カーレイル全図	WORLDD.GRP/KAREIRU.DAT	5B00	14	abs:163
+WORLDD_KAREIRU_06C38	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/KAREIRU.DAT	6C38	19	abs:4588
+WORLDD_KAREIRU_06C4F	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/KAREIRU.DAT	6C4F	19	abs:4688
 WORLDD_KAREIRU_06C66	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/KAREIRU.DAT	6C66	50	abs:587C
 WORLDD_KAREIRU_06CB3	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/KAREIRU.DAT	6CB3	23	abs:58F9
 WORLDD_SETIMA_07271	dialogue		{clear}{speed:00}レスト{wrap:01}ラン	WORLDD.GRP/SETIMA.DAT	7271	18	abs:156F
@@ -76,8 +76,8 @@ WORLDD_SETIMA_07AF3	dialogue		{speed:00}{pair}「{indent}”好きよ勇者さ�
 WORLDD_SETIMA_07B79	dialogue		{speed:00}{pair}「{indent}おめでとうございま{wrap:02}す！！{nl}名曲”好き好き勇者様”{nl}が完成しまし{wrap:02}た。」{outdent}{waitpage}{pair}「{indent}サ{wrap:01}ウンドテスト{wrap:01}で、{nl}聞くことができま{wrap:01}す」{outdent}	WORLDD.GRP/SETIMA.DAT	7B79	144	abs:3102
 WORLDD_SETIMA_07C0D	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール{wrap:01}様って素敵だ{wrap:01}わ。{nl}あの{wrap:01}ルックス{wrap:01}に、落ち着いた雰囲{wrap:01}気！{nl}謎が多{wrap:01}いっての{wrap:01}も、ミステリアスで{nl}いいのよ{wrap:01}ね。ああ～{wrap:01}ヴィク{wrap:01}トールさ{wrap:01}まぁ{wrap:01}～」{outdent}	WORLDD.GRP/SETIMA.DAT	7C0D	193	abs:313D
 WORLDD_SETIMA_07CD2	dialogue		{speed:00}{pair}「{indent}{wrap:01}ヴィク{wrap:01}トール様の{nl}いやな噂を聞くけ{wrap:01}ど、{nl}{wrap:01}みんな{wrap:01}妬んでいるだけ{wrap:01}よ。{nl}あ{wrap:01}あ、可哀相な{wrap:01}ヴィク{wrap:01}トール{wrap:01}様」{outdent}	WORLDD.GRP/SETIMA.DAT	7CD2	137	abs:3167
-WORLDD_SETIMA_07E0F	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/SETIMA.DAT	7E0F	19	abs:46A9
-WORLDD_SETIMA_07E26	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/SETIMA.DAT	7E26	19	abs:47A9
+WORLDD_SETIMA_07E0F	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/SETIMA.DAT	7E0F	19	abs:46A9
+WORLDD_SETIMA_07E26	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/SETIMA.DAT	7E26	19	abs:47A9
 WORLDD_SETIMA_07E3D	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/SETIMA.DAT	7E3D	50	abs:599D
 WORLDD_SETIMA_07E8A	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/SETIMA.DAT	7E8A	23	abs:5A1A
 WORLDD_TARTA_097D5	dialogue		{clear}{speed:00}宿　屋	WORLDD.GRP/TARTA.DAT	97D5	11	abs:1AEE
@@ -108,7 +108,7 @@ WORLDD_TARTA_09EB8	dialogue		{speed:00}{pair}「{indent}{wrap:02}ニャー{wrap:
 WORLDD_TARTA_09ED7	dialogue		{speed:00}{pair}「{indent}{wrap:04}ファーーー{wrap:01}ア」{outdent}{nl}気持ちよさそう{wrap:01}に、{nl}あくびをしてい{wrap:01}る。	WORLDD.GRP/TARTA.DAT	9ED7	77	abs:3815
 WORLDD_TARTA_09F28	dialogue		{speed:00}猫は首に付いているものを{nl}嫌{wrap:01}がっている{wrap:01}ぞ。{nl}オレ{wrap:01}は、それを{wrap:01}取って{wrap:01}やっ{wrap:01}た。	WORLDD.GRP/TARTA.DAT	9F28	93	abs:3845
 WORLDD_TARTA_09F89	dialogue		虹色の薬草を手に入れた	WORLDD.GRP/TARTA.DAT	9F89	22	abs:3892
-WORLDD_TARTA_0A053	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/TARTA.DAT	A053	19	abs:6539
-WORLDD_TARTA_0A06A	dialogue		画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/TARTA.DAT	A06A	19	abs:6639
+WORLDD_TARTA_0A053	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/TARTA.DAT	A053	19	abs:6539
+WORLDD_TARTA_0A06A	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	WORLDD.GRP/TARTA.DAT	A06A	19	abs:6639
 WORLDD_TARTA_0A081	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	WORLDD.GRP/TARTA.DAT	A081	50	abs:782D
 WORLDD_TARTA_0A0CE	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	WORLDD.GRP/TARTA.DAT	A0CE	23	abs:78AA

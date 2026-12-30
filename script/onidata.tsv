@@ -1,5 +1,5 @@
 id	box	en	jp	source	offset	size	refs
-ONIDATA_ONI_0564C	dialogue		画像選択エ{wrap:01}ラー{wait}	ONIDATA.GRP/ONI.DAT	564C	19	abs:2EBC
-ONIDATA_ONI_05663	dialogue		画像選択エ{wrap:01}ラー{wait}	ONIDATA.GRP/ONI.DAT	5663	19	abs:2FBC
+ONIDATA_ONI_0564C	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	ONIDATA.GRP/ONI.DAT	564C	19	abs:2EBC
+ONIDATA_ONI_05663	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	ONIDATA.GRP/ONI.DAT	5663	19	abs:2FBC
 ONIDATA_ONI_0567A	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	ONIDATA.GRP/ONI.DAT	567A	50	abs:41B0
 ONIDATA_ONI_056C7	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	ONIDATA.GRP/ONI.DAT	56C7	23	abs:422D

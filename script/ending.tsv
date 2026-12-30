@@ -1,40 +1,40 @@
 id	box	en	jp	source	offset	size	refs
-SYSD_ED_001BF	lyrics		{clear}アリフレタ{nl}　　　コトバ{nl}歌：{font:FF}ハニーパンチ{font:00}（Ｍ）{nl}詞：和田慶子{nl}曲：橋本泰弘	SYSD.GRP/ED.BIN	1BF	84	abs:C
-SYSD_ED_00214	lyrics		{clear}よせては{nl}　　かえす波{nl}僕の心うつす	SYSD.GRP/ED.BIN	214	38	abs:1C
-SYSD_ED_0023B	lyrics		{clear}気がついた{nl}　今の気持ち{nl}言い出せない{nl}　まま	SYSD.GRP/ED.BIN	23B	48	abs:2C
-SYSD_ED_0026C	lyrics		{clear}君の{nl}　胸に光る{nl}青い{nl}　首飾りに	SYSD.GRP/ED.BIN	26C	36	abs:3C
-SYSD_ED_00291	lyrics		{clear}こんなにも{nl}　弱い自分を{nl}見透かされて{nl}　　しまうよ	SYSD.GRP/ED.BIN	291	54	abs:4C
-SYSD_ED_002C8	lyrics		{clear}ありふれた{nl}　言葉で{nl}君は{nl}　笑うだろう	SYSD.GRP/ED.BIN	2C8	42	abs:5C
-SYSD_ED_002F3	lyrics		{clear}　{nl}それでも{nl}　　伝えたい	SYSD.GRP/ED.BIN	2F3	28	abs:6C,abs:10C
-SYSD_ED_00310	lyrics		{clear}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}これからは{nl}　僕のこと{nl}　　信じていて	SYSD.GRP/ED.BIN	310	84	abs:7C,abs:11C,abs:13C
-SYSD_ED_00365	lyrics		{clear}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}いつまでも{nl}　君のことを{nl}　　想っている	SYSD.GRP/ED.BIN	365	86	abs:8C,abs:12C,abs:14C
-SYSD_ED_003BC	lyrics		{clear}遠くから{nl}　君を見てる{nl}変えられない{nl}　いつもの日々	SYSD.GRP/ED.BIN	3BC	54	abs:BC
-SYSD_ED_003F3	lyrics		{clear}はりつめた{nl}　僕の気持ち{nl}今は{nl}　しまって	SYSD.GRP/ED.BIN	3F3	44	abs:CC
-SYSD_ED_00420	lyrics		{clear}今日もまた{nl}　君のことを{nl}昨日よりも{nl}　考えてる	SYSD.GRP/ED.BIN	420	50	abs:DC
-SYSD_ED_00453	lyrics		{clear}隠してる{nl}　今の自分{nl}見透かされて{nl}　しまうよ	SYSD.GRP/ED.BIN	453	48	abs:EC
-SYSD_ED_00484	lyrics		{clear}ありふれた{nl}　台詞で{nl}埋もれて{nl}　しまいそう	SYSD.GRP/ED.BIN	484	46	abs:FC
-SYSD_ED_004B3	lyrics		{clear}　{nl}間奏：３０秒	SYSD.GRP/ED.BIN	4B3	18	abs:AC
-SYSD_SUKI2_00173	lyrics		{clear}好き好き{nl}　　勇者さま{nl}歌：{font:FF}ハニーパンチ{font:00}（君）{nl}詞：和田慶子{nl}曲：三垣敦史	SYSD.GRP/SUKI2.BIN	173	82	abs:C
-SYSD_SUKI2_001C6	lyrics		{clear}いつでもあなたを見てる私{nl}あなたのそばにずっといたいの	SYSD.GRP/SUKI2.BIN	1C6	56	abs:1C
-SYSD_SUKI2_001FF	lyrics		{clear}私が運命の{nl}　　人だって{nl}あなたはもう{nl}気づいて{nl}　　いるはず	SYSD.GRP/SUKI2.BIN	1FF	64	abs:2C
-SYSD_SUKI2_00240	lyrics		{clear}毎日{nl}　他の女の子{nl}追いかける{nl}　あなた	SYSD.GRP/SUKI2.BIN	240	42	abs:3C
-SYSD_SUKI2_0026B	lyrics		{clear}浮気ばかり{nl}　　してちゃ{nl}お仕置き{nl}　しちゃうから	SYSD.GRP/SUKI2.BIN	26B	52	abs:4C
-SYSD_SUKI2_002A0	lyrics		{clear}好きよ勇者さま{nl}　強くなくても{nl}好きよ勇者さま{nl}　私がいるわ	SYSD.GRP/SUKI2.BIN	2A0	62	abs:5C,abs:10C
-SYSD_SUKI2_002DF	lyrics		{clear}好きよ勇者さま{nl}　浮気者でも{nl}好きよ勇者さま{nl}　愛しています	SYSD.GRP/SUKI2.BIN	2DF	62	abs:6C,abs:11C
-SYSD_SUKI2_0031E	lyrics		{clear}あなたは{nl}　私の王子様{nl}私はキスを待つ{nl}　眠り姫	SYSD.GRP/SUKI2.BIN	31E	50	abs:AC
-SYSD_SUKI2_00351	lyrics		{clear}でもねあなたを{nl}　待てない時は{nl}私の方から{nl}　迎えに行くわ	SYSD.GRP/SUKI2.BIN	351	60	abs:BC
-SYSD_SUKI2_0038E	lyrics		{clear}あなたはいつも{nl}　逃げるけど{nl}それは照れ隠し	SYSD.GRP/SUKI2.BIN	38E	46	abs:CC
-SYSD_SUKI2_003BD	lyrics		{clear}『お前だけが{nl}　　好き』と{nl}言えないだけ{nl}　　なのね	SYSD.GRP/SUKI2.BIN	3BD	54	abs:DC
-SYSD_SUKI2_003F4	lyrics		{clear}好きよ勇者さま{nl}　シャイな所も{nl}好きよ勇者さま{nl}　素敵なあなた	SYSD.GRP/SUKI2.BIN	3F4	64	abs:EC
-SYSD_SUKI2_00435	lyrics		{clear}好きよ勇者さま{nl}　あなたの全て{nl}好きよ勇者さま{nl}　愛しています	SYSD.GRP/SUKI2.BIN	435	64	abs:FC
-SYSD_SUKI2_00476	lyrics		{clear}　{nl}間奏：３０秒	SYSD.GRP/SUKI2.BIN	476	18	abs:8C
-SYSD_SUKI2_00489	lyrics		{clear}セリフ{nl}{color:02}村長、オレ……{nl}勇者になるよ{nl}勇者になって…	SYSD.GRP/SUKI2.BIN	489	57	-
-SYSD_SUKI2_004C3	lyrics		{clear}　{nl}モテモテ{nl}だもんねー{color:04}＠{color:07}	SYSD.GRP/SUKI2.BIN	4C3	34	-
-SYSD_SUKI2_004E6	lyrics		{clear}アルフレッド{nl}「{indent}村長、オレ……{nl}勇者になるよ{nl}勇者になって」{outdent}	SYSD.GRP/SUKI2.BIN	4E6	66	-
-SYSD_SUKI2_00529	lyrics		{clear}イリーシャ{nl}「{indent}勇者といえば{nl}名をあげる為に山賊と戦ったり、	SYSD.GRP/SUKI2.BIN	529	62	-
-SYSD_SUKI2_00568	lyrics		{clear}ドラゴンナイツの試験を受けたり、生徒会長と勝負したり、	SYSD.GRP/SUKI2.BIN	568	56	-
-SYSD_SUKI2_005A1	lyrics		{clear}果てはリストラされて爆弾を作らなければならない	SYSD.GRP/SUKI2.BIN	5A1	48	-
-SYSD_SUKI2_005D2	lyrics		{clear}危険な職業ではありませんか～！」{outdent}	SYSD.GRP/SUKI2.BIN	5D2	36	-
-SYSD_SUKI2_005F7	lyrics		{clear}ドグー{nl}「{indent}アナタバカデスネ。もんすたーニクワレテシマイナサイ」{outdent}	SYSD.GRP/SUKI2.BIN	5F7	68	-
-SYSD_SUKI2_0063C	lyrics		{clear}もあもあ{nl}「{indent}いやーん。{nl}たべるなら{nl}わたしをたべて{nl}ステインさま」{outdent}	SYSD.GRP/SUKI2.BIN	63C	72	-
-SYSD_SUKI2_00685	lyrics		{clear}女版{font:FF}フォルキュアス{font:00}{nl}「{indent}おらのせぎにんもとっでけれ～!!」{outdent}	SYSD.GRP/SUKI2.BIN	685	66	-
+SYSD_ED_001BF	lyrics	Ordinary[n]   Words[n]Vocals: {font:FF}Honey Punch{font:00} (M)[n]Lyrics: Keiko Wada[n]Music: Yasuhiro Hashimoto	{clear}アリフレタ{nl}　　　コトバ{nl}歌：{font:FF}ハニーパンチ{font:00}（Ｍ）{nl}詞：和田慶子{nl}曲：橋本泰弘	SYSD.GRP/ED.BIN	1BF	84	abs:C
+SYSD_ED_00214	lyrics	The waves roll in[n]  and roll away[n]a mirror of my heart	{clear}よせては{nl}　　かえす波{nl}僕の心うつす	SYSD.GRP/ED.BIN	214	38	abs:1C
+SYSD_ED_0023B	lyrics	I've come to see[n]  just how I feel[n]and still I can't[n]  tell you	{clear}気がついた{nl}　今の気持ち{nl}言い出せない{nl}　まま	SYSD.GRP/ED.BIN	23B	48	abs:2C
+SYSD_ED_0026C	lyrics	That blue pendant[n]  on your breast[n]shines so bright[n]  I'm sure it knows	{clear}君の{nl}　胸に光る{nl}青い{nl}　首飾りに	SYSD.GRP/ED.BIN	26C	36	abs:3C
+SYSD_ED_00291	lyrics	It sees right through me[n]  to the weak[n]and helpless boy[n]  I really am	{clear}こんなにも{nl}　弱い自分を{nl}見透かされて{nl}　　しまうよ	SYSD.GRP/ED.BIN	291	54	abs:4C
+SYSD_ED_002C8	lyrics	Such ordinary[n]  words as these[n]I know they'll only[n]  make you laugh	{clear}ありふれた{nl}　言葉で{nl}君は{nl}　笑うだろう	SYSD.GRP/ED.BIN	2C8	42	abs:5C
+SYSD_ED_002F3	lyrics	[n]And even so[n]  I want to say	{clear}　{nl}それでも{nl}　　伝えたい	SYSD.GRP/ED.BIN	2F3	28	abs:6C,abs:10C
+SYSD_ED_00310	lyrics	I LOVE YOU[n]I LOVE YOU[n]From now on[n]  all I ask is[n]  believe in me	{clear}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}これからは{nl}　僕のこと{nl}　　信じていて	SYSD.GRP/ED.BIN	310	84	abs:7C,abs:11C,abs:13C
+SYSD_ED_00365	lyrics	I LOVE YOU[n]I LOVE YOU[n]Forever and always[n]  my every thought[n]  will be of you	{clear}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}Ｉ　ＬＯＶＥ　ＹＯＵ{nl}いつまでも{nl}　君のことを{nl}　　想っている	SYSD.GRP/ED.BIN	365	86	abs:8C,abs:12C,abs:14C
+SYSD_ED_003BC	lyrics	From far away[n]  I watch you[n]the same old days[n]  I cannot change	{clear}遠くから{nl}　君を見てる{nl}変えられない{nl}　いつもの日々	SYSD.GRP/ED.BIN	3BC	54	abs:BC
+SYSD_ED_003F3	lyrics	These feelings stretched[n]  to breaking point[n]for now I'll hide them[n]  deep inside	{clear}はりつめた{nl}　僕の気持ち{nl}今は{nl}　しまって	SYSD.GRP/ED.BIN	3F3	44	abs:CC
+SYSD_ED_00420	lyrics	Today again[n]  I think of you[n]a little more[n]  than yesterday	{clear}今日もまた{nl}　君のことを{nl}昨日よりも{nl}　考えてる	SYSD.GRP/ED.BIN	420	50	abs:DC
+SYSD_ED_00453	lyrics	The me I try[n]  to hide from you[n]I know that you[n]  will see right through	{clear}隠してる{nl}　今の自分{nl}見透かされて{nl}　しまうよ	SYSD.GRP/ED.BIN	453	48	abs:EC
+SYSD_ED_00484	lyrics	Such ordinary[n]  lines as these[n]I fear they'll only[n]  fade away	{clear}ありふれた{nl}　台詞で{nl}埋もれて{nl}　しまいそう	SYSD.GRP/ED.BIN	484	46	abs:FC
+SYSD_ED_004B3	lyrics	[n]Interlude: 30 seconds	{clear}　{nl}間奏：３０秒	SYSD.GRP/ED.BIN	4B3	18	abs:AC
+SYSD_SUKI2_00173	lyrics	Love Love[n]   My Hero[n]Vocals: {font:FF}Honey Punch{font:00} (Kimi)[n]Lyrics: Keiko Wada[n]Music: Atsushi Mikaki	{clear}好き好き{nl}　　勇者さま{nl}歌：{font:FF}ハニーパンチ{font:00}（君）{nl}詞：和田慶子{nl}曲：三垣敦史	SYSD.GRP/SUKI2.BIN	173	82	abs:C
+SYSD_SUKI2_001C6	lyrics	I'm always watching you[n]I want to stay by your side forever	{clear}いつでもあなたを見てる私{nl}あなたのそばにずっといたいの	SYSD.GRP/SUKI2.BIN	1C6	56	abs:1C
+SYSD_SUKI2_001FF	lyrics	You know by now[n]  I'm sure you do[n]I'm the one[n]  that fate has picked[n]  for you	{clear}私が運命の{nl}　　人だって{nl}あなたはもう{nl}気づいて{nl}　　いるはず	SYSD.GRP/SUKI2.BIN	1FF	64	abs:2C
+SYSD_SUKI2_00240	lyrics	Every single day[n]  you're off[n]chasing after[n]  other girls	{clear}毎日{nl}　他の女の子{nl}追いかける{nl}　あなた	SYSD.GRP/SUKI2.BIN	240	42	abs:3C
+SYSD_SUKI2_0026B	lyrics	If you keep on[n]  cheating, dear[n]I'll just have to[n]  punish you	{clear}浮気ばかり{nl}　　してちゃ{nl}お仕置き{nl}　しちゃうから	SYSD.GRP/SUKI2.BIN	26B	52	abs:4C
+SYSD_SUKI2_002A0	lyrics	I love you, my hero[n]  strong or not[n]I love you, my hero[n]  you've got me	{clear}好きよ勇者さま{nl}　強くなくても{nl}好きよ勇者さま{nl}　私がいるわ	SYSD.GRP/SUKI2.BIN	2A0	62	abs:5C,abs:10C
+SYSD_SUKI2_002DF	lyrics	I love you, my hero[n]  cheat or not[n]I love you, my hero[n]  with all my heart	{clear}好きよ勇者さま{nl}　浮気者でも{nl}好きよ勇者さま{nl}　愛しています	SYSD.GRP/SUKI2.BIN	2DF	62	abs:6C,abs:11C
+SYSD_SUKI2_0031E	lyrics	You are the prince[n]  I've waited for[n]I'm Sleeping Beauty[n]  waiting for a kiss	{clear}あなたは{nl}　私の王子様{nl}私はキスを待つ{nl}　眠り姫	SYSD.GRP/SUKI2.BIN	31E	50	abs:AC
+SYSD_SUKI2_00351	lyrics	But if I can't[n]  wait anymore[n]I'll just get up[n]  and come for you	{clear}でもねあなたを{nl}　待てない時は{nl}私の方から{nl}　迎えに行くわ	SYSD.GRP/SUKI2.BIN	351	60	abs:BC
+SYSD_SUKI2_0038E	lyrics	You always turn[n]  and run away[n]I know you're only shy	{clear}あなたはいつも{nl}　逃げるけど{nl}それは照れ隠し	SYSD.GRP/SUKI2.BIN	38E	46	abs:CC
+SYSD_SUKI2_003BD	lyrics	"You're the only one[n]  I love"[n]You just can't[n]  bring yourself to say it	{clear}『お前だけが{nl}　　好き』と{nl}言えないだけ{nl}　　なのね	SYSD.GRP/SUKI2.BIN	3BD	54	abs:DC
+SYSD_SUKI2_003F4	lyrics	I love you, my hero[n]  even when you're shy[n]I love you, my hero[n]  you wonderful man	{clear}好きよ勇者さま{nl}　シャイな所も{nl}好きよ勇者さま{nl}　素敵なあなた	SYSD.GRP/SUKI2.BIN	3F4	64	abs:EC
+SYSD_SUKI2_00435	lyrics	I love you, my hero[n]  everything you are[n]I love you, my hero[n]  with all my heart	{clear}好きよ勇者さま{nl}　あなたの全て{nl}好きよ勇者さま{nl}　愛しています	SYSD.GRP/SUKI2.BIN	435	64	abs:FC
+SYSD_SUKI2_00476	lyrics	[n]Interlude: 30 seconds	{clear}　{nl}間奏：３０秒	SYSD.GRP/SUKI2.BIN	476	18	abs:8C
+SYSD_SUKI2_00489	lyrics	Spoken[n][c2]Chief, I...[n]I'll become a hero![n]I'll become a hero, and...	{clear}セリフ{nl}{color:02}村長、オレ……{nl}勇者になるよ{nl}勇者になって…	SYSD.GRP/SUKI2.BIN	489	57	-
+SYSD_SUKI2_004C3	lyrics	[n]Girls'll be falling[n]all over me![c4]＠	{clear}　{nl}モテモテ{nl}だもんねー{color:04}＠{color:07}	SYSD.GRP/SUKI2.BIN	4C3	34	-
+SYSD_SUKI2_004E6	lyrics	Alfred[n]"Chief, I...[n]I'll become a hero![n]I'll become a hero, and"	{clear}アルフレッド{nl}「{indent}村長、オレ……{nl}勇者になるよ{nl}勇者になって」{outdent}	SYSD.GRP/SUKI2.BIN	4E6	66	-
+SYSD_SUKI2_00529	lyrics	And what do heroes do?[n]They fight bandits to make a name,	{clear}イリーシャ{nl}「{indent}勇者といえば{nl}名をあげる為に山賊と戦ったり、	SYSD.GRP/SUKI2.BIN	529	62	-
+SYSD_SUKI2_00568	lyrics	they sit the Dragon Knights exam,[n]they duel student council presidents,	{clear}ドラゴンナイツの試験を受けたり、生徒会長と勝負したり、	SYSD.GRP/SUKI2.BIN	568	56	-
+SYSD_SUKI2_005A1	lyrics	and in the end they get laid off[n]and have to build bombs!	{clear}果てはリストラされて爆弾を作らなければならない	SYSD.GRP/SUKI2.BIN	5A1	48	-
+SYSD_SUKI2_005D2	lyrics	It's such a dangerous job, isn't it~!	{clear}危険な職業ではありませんか～！」{outdent}	SYSD.GRP/SUKI2.BIN	5D2	36	-
+SYSD_SUKI2_005F7	lyrics	YOU ARE AN IDIOT.[n]GO GET EATEN BY MON-STERS.	{clear}ドグー{nl}「{indent}アナタバカデスネ。もんすたーニクワレテシマイナサイ」{outdent}	SYSD.GRP/SUKI2.BIN	5F7	68	-
+SYSD_SUKI2_0063C	lyrics	Eek! If you must eat someone,[n]eat me, Stein-sama!	{clear}もあもあ{nl}「{indent}いやーん。{nl}たべるなら{nl}わたしをたべて{nl}ステインさま」{outdent}	SYSD.GRP/SUKI2.BIN	63C	72	-
+SYSD_SUKI2_00685	lyrics	Female {font:FF}Phorkyas{font:00}[n]"Y'all take responsibility[n]for me, too, ya hear!!"	{clear}女版{font:FF}フォルキュアス{font:00}{nl}「{indent}おらのせぎにんもとっでけれ～!!」{outdent}	SYSD.GRP/SUKI2.BIN	685	66	-

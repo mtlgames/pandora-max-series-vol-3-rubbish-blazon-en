@@ -141,7 +141,7 @@ RUTALK_TALK_0CD9B	dialogue		{color:06}和田{color:7F}：それ{wrap:01}に、{s
 RUTALK_TALK_0CEB1	dialogue		{color:03}今日はありがとうございまし{wrap:01}た。{color:7F}{waitline}	RUTALK.GRP/TALK.DAT	CEB1	41	abs:27A3
 RUTALK_TALK_0CEDE	dialogue		{color:06}和田{color:7F}：ありがとうございまし{wrap:01}た。{waitline}	RUTALK.GRP/TALK.DAT	CEDE	41	abs:27C7
 RUTALK_TALK_0CF0B	dialogue		{color:06}珠梨{color:7F}：ありがとうございまし{wrap:01}た。{waitpage}	RUTALK.GRP/TALK.DAT	CF0B	41	abs:27EB
-RUTALK_TALK_0CFE2	dialogue		画像選択エ{wrap:01}ラー{wait}	RUTALK.GRP/TALK.DAT	CFE2	19	abs:397D
-RUTALK_TALK_0CFF9	dialogue		画像選択エ{wrap:01}ラー{wait}	RUTALK.GRP/TALK.DAT	CFF9	19	abs:3A7D
+RUTALK_TALK_0CFE2	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	RUTALK.GRP/TALK.DAT	CFE2	19	abs:397D
+RUTALK_TALK_0CFF9	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	RUTALK.GRP/TALK.DAT	CFF9	19	abs:3A7D
 RUTALK_TALK_0D010	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	RUTALK.GRP/TALK.DAT	D010	50	abs:4C6F
 RUTALK_TALK_0D05D	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	RUTALK.GRP/TALK.DAT	D05D	23	abs:4CEC

@@ -31,7 +31,7 @@ CATCH_Y_CATCH_Y_069EC	dialogue		ご主人様{wrap:01}は、とても優しい方
 CATCH_Y_CATCH_Y_06A1B	dialogue		{color:06}あゆり{color:7F}	CATCH_Y.GRP/CATCH_Y.DAT	6A1B	12	abs:24E7
 CATCH_Y_CATCH_Y_06A2B	dialogue		{leading:01}しずく{wrap:02}ちゃんと一緒に{wrap:01}住んで{wrap:01}るんだよね{nl}	CATCH_Y.GRP/CATCH_Y.DAT	6A2B	50	abs:250F
 CATCH_Y_CATCH_Y_06A61	dialogue		{wrap:01}なんだか……イトコには見えない{wrap:01}な。	CATCH_Y.GRP/CATCH_Y.DAT	6A61	40	abs:251A
-CATCH_Y_CATCH_Y_06B3D	dialogue		画像選択エ{wrap:01}ラー{wait}	CATCH_Y.GRP/CATCH_Y.DAT	6B3D	19	abs:4693
-CATCH_Y_CATCH_Y_06B54	dialogue		画像選択エ{wrap:01}ラー{wait}	CATCH_Y.GRP/CATCH_Y.DAT	6B54	19	abs:4793
+CATCH_Y_CATCH_Y_06B3D	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	CATCH_Y.GRP/CATCH_Y.DAT	6B3D	19	abs:4693
+CATCH_Y_CATCH_Y_06B54	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	CATCH_Y.GRP/CATCH_Y.DAT	6B54	19	abs:4793
 CATCH_Y_CATCH_Y_06B6B	dialogue		{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	CATCH_Y.GRP/CATCH_Y.DAT	6B6B	50	abs:5987
 CATCH_Y_CATCH_Y_06BB8	dialogue		{color:03}デ{wrap:01}バッグ分岐：{color:06}	CATCH_Y.GRP/CATCH_Y.DAT	6BB8	23	abs:5A04
