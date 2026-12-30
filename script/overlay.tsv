@@ -1,0 +1,423 @@
+id	box	en	jp	source	offset	size	refs
+OVERLAY_BATTLE_08CD0	battle		{nl}{str}の行動	OVERLAY.GRP/BATTLE.BIN	8CD0	10	ptr:8C04
+OVERLAY_BATTLE_08CDB	battle		{nl}{str}の反撃	OVERLAY.GRP/BATTLE.BIN	8CDB	10	ptr:8C08
+OVERLAY_BATTLE_08CE6	battle		{nl}しかし、ＥＰが足りない	OVERLAY.GRP/BATTLE.BIN	8CE6	24	ptr:8C0C
+OVERLAY_BATTLE_08CFF	battle		{nl}逃げ出した・・・	OVERLAY.GRP/BATTLE.BIN	8CFF	18	ptr:8C10
+OVERLAY_BATTLE_08D12	battle		{nl}逃げ切れなかった	OVERLAY.GRP/BATTLE.BIN	8D12	18	ptr:8C14
+OVERLAY_BATTLE_08D25	battle		{nl}しかし、沈黙している	OVERLAY.GRP/BATTLE.BIN	8D25	22	ptr:8C18
+OVERLAY_BATTLE_08D3C	battle		{nl}しかし、道具が存在しない	OVERLAY.GRP/BATTLE.BIN	8D3C	26	ptr:8C1C
+OVERLAY_BATTLE_08D57	battle		{nl}先制攻撃！！	OVERLAY.GRP/BATTLE.BIN	8D57	14	ptr:8C20
+OVERLAY_BATTLE_08D66	battle		{nl}敵の先制攻撃！！	OVERLAY.GRP/BATTLE.BIN	8D66	18	ptr:8C24
+OVERLAY_BATTLE_08D79	battle		{nl}『あ！　あれは何だ？』	OVERLAY.GRP/BATTLE.BIN	8D79	24	ptr:8C28
+OVERLAY_BATTLE_08D92	battle		{nl}『フッ！　命拾いしたな！』	OVERLAY.GRP/BATTLE.BIN	8D92	28	ptr:8C2C
+OVERLAY_BATTLE_08DAF	battle		{nl}『いくぜ、絶好調～～ッ！』	OVERLAY.GRP/BATTLE.BIN	8DAF	28	ptr:8C30
+OVERLAY_BATTLE_08DCC	battle		{nl}『よくも{dynamic:0022}をーーーー！！』	OVERLAY.GRP/BATTLE.BIN	8DCC	30	ptr:8C34
+OVERLAY_BATTLE_08DEB	battle		{nl}『な…、なんのこれしき！』	OVERLAY.GRP/BATTLE.BIN	8DEB	28	ptr:8C38
+OVERLAY_BATTLE_08E08	battle		{nl}『イリーシャ！　見ていてくれ！』	OVERLAY.GRP/BATTLE.BIN	8E08	34	ptr:8C3C
+OVERLAY_BATTLE_08E2B	battle		{nl}『みなさん、今がチャンスです！』	OVERLAY.GRP/BATTLE.BIN	8E2B	34	ptr:8C40
+OVERLAY_BATTLE_08E4E	battle		{nl}{str}は逃げ出した	OVERLAY.GRP/BATTLE.BIN	8E4E	16	ptr:8C44
+OVERLAY_BATTLE_08E5F	battle		{nl}{str}は仲間を呼んだ	OVERLAY.GRP/BATTLE.BIN	8E5F	18	ptr:8C48
+OVERLAY_BATTLE_08E72	battle		{nl}しかし、だれもこなかった。	OVERLAY.GRP/BATTLE.BIN	8E72	28	ptr:8C4C
+OVERLAY_BATTLE_08E8F	battle		{nl}{str}は混乱している	OVERLAY.GRP/BATTLE.BIN	8E8F	18	ptr:8C50
+OVERLAY_BATTLE_08EA2	battle		{nl}{str}のマネをはじめた	OVERLAY.GRP/BATTLE.BIN	8EA2	20	ptr:8C54
+OVERLAY_BATTLE_08EB7	battle		{nl}自爆！！	OVERLAY.GRP/BATTLE.BIN	8EB7	10	ptr:8C58
+OVERLAY_BATTLE_08EC2	battle		{nl}スキル発動：『アホが見る』	OVERLAY.GRP/BATTLE.BIN	8EC2	28	ptr:8C5C
+OVERLAY_BATTLE_08EDF	battle		{nl}スキル発動：『逃げるが勝ち』	OVERLAY.GRP/BATTLE.BIN	8EDF	30	ptr:8C60
+OVERLAY_BATTLE_08EFE	battle		{nl}スキル発動：『先手必勝』	OVERLAY.GRP/BATTLE.BIN	8EFE	26	ptr:8C64
+OVERLAY_BATTLE_08F19	battle		{nl}スキル発動：『やせ我慢』	OVERLAY.GRP/BATTLE.BIN	8F19	26	ptr:8C68
+OVERLAY_BATTLE_08F34	battle		{nl}スキル発動：『あいについて』	OVERLAY.GRP/BATTLE.BIN	8F34	30	ptr:8C6C
+OVERLAY_BATTLE_08F53	battle		{nl}スキル発動：『１億メガトン』	OVERLAY.GRP/BATTLE.BIN	8F53	30	ptr:8C70
+OVERLAY_BATTLE_08F72	battle		{nl}スキル発動：『弟子の気配り』	OVERLAY.GRP/BATTLE.BIN	8F72	30	ptr:8C74
+OVERLAY_BATTLE_08F91	battle		{nl}スキル発動：『弟子の気使い』	OVERLAY.GRP/BATTLE.BIN	8F91	30	ptr:8C78
+OVERLAY_BATTLE_08FB0	battle		{nl}『しっかりしてください！』	OVERLAY.GRP/BATTLE.BIN	8FB0	28	ptr:8C7C
+OVERLAY_BATTLE_08FCD	battle		{nl}連係攻撃！！	OVERLAY.GRP/BATTLE.BIN	8FCD	14	ptr:8C80
+OVERLAY_BATTLE_08FDC	battle		{nl}{name:05}が回復してくれた	OVERLAY.GRP/BATTLE.BIN	8FDC	21	ptr:8C84
+OVERLAY_BATTLE_08FF3	battle		{nl}連係技：{str}	OVERLAY.GRP/BATTLE.BIN	8FF3	12	ptr:8C88
+OVERLAY_BATTLE_09000	battle		{nl}{str}は身構えている	OVERLAY.GRP/BATTLE.BIN	9000	18	ptr:8C8C
+OVERLAY_BATTLE_09013	battle		{nl}{str}の毒が消えた	OVERLAY.GRP/BATTLE.BIN	9013	16	ptr:8C90
+OVERLAY_BATTLE_09024	battle		{nl}{str}の沈黙が解けた	OVERLAY.GRP/BATTLE.BIN	9024	18	ptr:8C94
+OVERLAY_BATTLE_09037	battle		{nl}{str}は正気に戻った	OVERLAY.GRP/BATTLE.BIN	9037	18	ptr:8C98
+OVERLAY_BATTLE_0904A	battle		{nl}{str}は目覚めた	OVERLAY.GRP/BATTLE.BIN	904A	14	ptr:8C9C
+OVERLAY_BATTLE_09059	battle		{nl}{str}のマヒが解けた	OVERLAY.GRP/BATTLE.BIN	9059	18	ptr:8CA0
+OVERLAY_BATTLE_0906C	battle		{nl}{str}の攻撃力が戻った	OVERLAY.GRP/BATTLE.BIN	906C	20	ptr:8CB0,ptr:8CC0
+OVERLAY_BATTLE_09081	battle		{nl}{str}の防御力が戻った	OVERLAY.GRP/BATTLE.BIN	9081	20	ptr:8CB4,ptr:8CC4
+OVERLAY_BATTLE_09096	battle		{nl}{str}の素早さが戻った	OVERLAY.GRP/BATTLE.BIN	9096	20	ptr:8CB8,ptr:8CC8
+OVERLAY_BATTLE_090AB	battle		{nl}{str}の知力が戻った	OVERLAY.GRP/BATTLE.BIN	90AB	18	ptr:8CBC,ptr:8CCC
+OVERLAY_BATTLE_090C4	battle		{clear}{str}＆ユカイな仲間達	OVERLAY.GRP/BATTLE.BIN	90C4	20	hi:8930+8934
+OVERLAY_BATTLE_0914B	battle		{speed:00}戦闘に勝利した！！{nl}{auto:05}の経験値と{nl}{auto:05}ダワを手に入れた{waitline}	OVERLAY.GRP/BATTLE.BIN	914B	59	hi:1484+1488
+OVERLAY_BATTLE_09187	battle		{name:00}は、レベルアップ！！{waitline}	OVERLAY.GRP/BATTLE.BIN	9187	25	hi:1598+159C
+OVERLAY_BATTLE_091A1	battle		ＨＰとＥＰが回復した{waitline}	OVERLAY.GRP/BATTLE.BIN	91A1	22	-
+OVERLAY_BATTLE_091B8	battle		魔法『{str}』をおぼえた{waitline}	OVERLAY.GRP/BATTLE.BIN	91B8	22	hi:164C+1650
+OVERLAY_BATTLE_091CF	battle		スキル『{str}』をおぼえた{waitline}	OVERLAY.GRP/BATTLE.BIN	91CF	24	hi:15F0+15F4
+OVERLAY_BATTLE_091E8	battle		{str}　{str}{nl}{str}　{str}{nl}{str}　{str}{nl}{str}　{str}	OVERLAY.GRP/BATTLE.BIN	91E8	30	hi:273C+2740
+OVERLAY_BATTLE_09212	battle		{name:00}{nl}「うぉっ！　強そうだ！」{waitpage}フォルキュアス{nl}「{indent}あわてるな！　{color:06}連係{color:07}攻撃を使うぞ。{nl}これは、１人の行動に、他のメンバーが{nl}連続して攻撃する作戦だ」{outdent}{waitpage}（オレが決めれば、フォルキュアス{nl}がやっつけてくれるってことだな。）{waitpage}	OVERLAY.GRP/BATTLE.BIN	9212	227	hi:8A98+8A9C
+OVERLAY_BATTLE_092F6	battle		フォルキュアス{nl}「{indent}コマンド表示のところにある{nl}ゲージが連係ゲージだ。{waitline}連係は、これを消費して発動する。{nl}ゲージの残りが多いほど、強力な{nl}連係を使えるのだ」{outdent}{waitpage}	OVERLAY.GRP/BATTLE.BIN	92F6	160	hi:8AD0+8AD4
+OVERLAY_BATTLE_09397	battle		（しまった！　連係に使える技を{nl}何も使えない！）{waitline}フォルキュアス{nl}「こんな状態では戦えないではないか！{nl}{color:06}連係{color:07}さえ使えれば、こんなヤツに{nl}手こずることはないのに…！」{waitline}	OVERLAY.GRP/BATTLE.BIN	9397	172	hi:8B18+8B1C
+OVERLAY_BATTLE_09444	battle		フォルキュアス{nl}「{indent}こんなときに間違えるな！{nl}今は連係攻撃を使うんだ」{outdent}{waitpage}	OVERLAY.GRP/BATTLE.BIN	9444	74	hi:8B58+8B5C
+OVERLAY_BATTLE_0948F	battle		フォルキュアス{nl}「さぁ連係コマンドを選ぶんだ！」{waitpage}	OVERLAY.GRP/BATTLE.BIN	948F	50	hi:8B68+8B6C
+OVERLAY_BATTLE_094C2	battle		フォルキュアス{nl}「{indent}次は使う技と攻撃対象を選べ。{nl}連係ゲージが足りないと、持っていても{nl}使えない技もあるぞ」{outdent}{waitpage}	OVERLAY.GRP/BATTLE.BIN	94C2	112	hi:8B78+8B7C
+OVERLAY_BATTLE_09533	battle		フォルキュアス{nl}「{indent}連係ゲージは敵を倒したり、{nl}時間がたつとたまる。{nl}活かすも殺すも使い方ひとつだ」{outdent}{waitpage}	OVERLAY.GRP/BATTLE.BIN	9533	104	hi:8B88+8B8C
+OVERLAY_BATTLE_0F6D4	battle		{nl}{str}は毒にかかった	OVERLAY.GRP/BATTLE.BIN	F6D4	18	ptr:F694
+OVERLAY_BATTLE_0F6E7	battle		{nl}{str}は沈黙した	OVERLAY.GRP/BATTLE.BIN	F6E7	14	ptr:F698
+OVERLAY_BATTLE_0F6F6	battle		{nl}{str}は混乱した	OVERLAY.GRP/BATTLE.BIN	F6F6	14	ptr:F69C
+OVERLAY_BATTLE_0F705	battle		{nl}{str}は寝た	OVERLAY.GRP/BATTLE.BIN	F705	10	ptr:F6A0
+OVERLAY_BATTLE_0F710	battle		{nl}{str}はマヒした	OVERLAY.GRP/BATTLE.BIN	F710	14	ptr:F6A4
+OVERLAY_BATTLE_0F71F	battle		{nl}{str}は	OVERLAY.GRP/BATTLE.BIN	F71F	6	-
+OVERLAY_BATTLE_0F726	battle		{nl}{str}は	OVERLAY.GRP/BATTLE.BIN	F726	6	-
+OVERLAY_BATTLE_0F72D	battle		{nl}{str}は	OVERLAY.GRP/BATTLE.BIN	F72D	6	-
+OVERLAY_BATTLE_0F734	battle		{nl}{str}の攻撃力が上がった	OVERLAY.GRP/BATTLE.BIN	F734	22	ptr:F6B4
+OVERLAY_BATTLE_0F74B	battle		{nl}{str}の防御力が上がった	OVERLAY.GRP/BATTLE.BIN	F74B	22	ptr:F6B8
+OVERLAY_BATTLE_0F762	battle		{nl}{str}の素早さが上がった	OVERLAY.GRP/BATTLE.BIN	F762	22	ptr:F6BC
+OVERLAY_BATTLE_0F779	battle		{nl}{str}の知力が上がった	OVERLAY.GRP/BATTLE.BIN	F779	20	ptr:F6C0
+OVERLAY_BATTLE_0F78E	battle		{nl}{str}の攻撃力が下がった	OVERLAY.GRP/BATTLE.BIN	F78E	22	ptr:F6C4
+OVERLAY_BATTLE_0F7A5	battle		{nl}{str}の防御力が下がった	OVERLAY.GRP/BATTLE.BIN	F7A5	22	ptr:F6C8
+OVERLAY_BATTLE_0F7BC	battle		{nl}{str}の素早さが下がった	OVERLAY.GRP/BATTLE.BIN	F7BC	22	ptr:F6CC
+OVERLAY_BATTLE_0F7D3	battle		{nl}{str}の知力が下がった	OVERLAY.GRP/BATTLE.BIN	F7D3	20	ptr:F6D0
+OVERLAY_BATTLE_0F7FE	battle		{nl}ターンマジック！	OVERLAY.GRP/BATTLE.BIN	F7FE	18	hi:C474+C478
+OVERLAY_DIC_000D8	dictionary		{clear}{speed:00}使ったことがある技＆連係技	OVERLAY.GRP/DIC.BIN	D8	31	hi:12BC+12C0
+OVERLAY_DIC_00158	dictionary		{clear}{speed:00}手に入れたことがあるアイテム	OVERLAY.GRP/DIC.BIN	158	33	-
+OVERLAY_DIC_001D8	dictionary		{clear}{speed:00}使ったことがある魔法＆連係魔法	OVERLAY.GRP/DIC.BIN	1D8	35	-
+OVERLAY_DIC_00258	dictionary		{clear}{speed:00}戦ったことがあるモンスター	OVERLAY.GRP/DIC.BIN	258	31	-
+OVERLAY_DIC_002D8	dictionary		{clear}{speed:00}ナンパした女の子とその戦績	OVERLAY.GRP/DIC.BIN	2D8	31	-
+OVERLAY_DIC_00488	dictionary		　{nl}　　　　　　？？？？？	OVERLAY.GRP/DIC.BIN	488	26	hi:363C+3640,hi:37A8+37AC,hi:4C48+4C4C,hi:4DB8+4DBC,hi:4E60+4E64,hi:8148+814C
+OVERLAY_DIC_004B4	dictionary		？？？？？	OVERLAY.GRP/DIC.BIN	4B4	10	hi:3344+3348,hi:3474+3478,hi:4944+4948,hi:4A80+4A84,hi:6BC0+6BC4,hi:8018+801C
+OVERLAY_DIC_004C0	dictionary		バグ！%d:%d	OVERLAY.GRP/DIC.BIN	4C0	11	hi:33A4+33AC,hi:49A4+49A8
+OVERLAY_DIC_004CC	dictionary		そんな辞書はありません！	OVERLAY.GRP/DIC.BIN	4CC	24	-
+OVERLAY_DKGD_O_00060	dkg		車田「やあ、新入りだね{speed:07}。{speed:01}{nl}大丈夫、つらいのは最初の一週間ぐらいだよ{speed:07}。{speed:01}{nl}すぐなれるから{speed:07}。{speed:01}{nl}子供は家に帰ってこないし{speed:07}、{speed:01}{nl}奥さんは男つくって逃げるし{speed:07}、{speed:01}{nl}気楽なもんだよ、わっはっは{speed:07}」{speed:01}	OVERLAY.GRP/DKGD_O.BIN	60	210	hi:2418+241C
+OVERLAY_DKGD_O_00134	dkg		染山「私なんか、もう家ないもんね{speed:07}。{speed:01}{nl}公園にテント張って、楽しく暮らすのさ{speed:07}。{speed:01}{nl}さあ、あんたも仲間だ{speed:07}。{speed:01}{nl}リストラ・ライフを楽しもうよ{speed:07}」{speed:01}	OVERLAY.GRP/DKGD_O.BIN	134	154	hi:24BC+24C0
+OVERLAY_DKGD_O_00260	dkg		泰造「…な、なんてことだ{speed:07}。{speed:01}{nl}どうして私をクビにした{nl}部長のバカヤロウを助けにゃあならんのだ」	OVERLAY.GRP/DKGD_O.BIN	260	98	hi:2DD4+2DD8
+OVERLAY_DKGD_O_002C4	dkg		{speed:01}泰造「みなさん…、{nl}一緒に幸せになりましょう」	OVERLAY.GRP/DKGD_O.BIN	2C4	49	hi:32AC+32B0
+OVERLAY_DKGD_O_00500	dkg		私が目覚めたとき{speed:06}…{speed:01}{nl}そこは全く覚えのない部屋だった{speed:07}。{speed:01}{nl}この部屋には、窓がない{speed:07}。{speed:01}{nl}そして、ドアには鍵がかかっている{speed:07}。{speed:01}{nl}私に記憶はない{speed:07}。{speed:01}{nl}そして、私は閉じこめられている{speed:07}。{speed:01}{nl}なぜだ？	OVERLAY.GRP/DKGD_O.BIN	500	212	hi:40D0+40D4
+OVERLAY_DKGD_O_005D8	dkg		引き出しから見つけた一冊の日記帳{speed:07}。{speed:01}{nl}そこに記されている、ある虫の成長の記録{speed:07}。{speed:01}{nl}その虫の名は{speed:07}、{speed:01}	OVERLAY.GRP/DKGD_O.BIN	5D8	110	hi:4680+4684
+OVERLAY_DKGD_O_00920	dkg		{speed:01}チコ「おう、ドラゴンナイツってなぁ{nl}誰でも受けられるんと違うんかい{speed:07}！{nl}{speed:01}金さえ払えば、試験は受けられんだろうがよっ！」	OVERLAY.GRP/DKGD_O.BIN	920	125	hi:639C+63A0
+OVERLAY_DKGD_O_009C8	dkg		パット「カグランテスの住人でないとドラゴンナイツになれない…{nl}そんな規則はないはずだ{speed:07}。{speed:01}{nl}ドラゴンナイツの知識は誰にも{nl}負けない{speed:07}。{speed:01}{nl}何なら、試してみるかい？」	OVERLAY.GRP/DKGD_O.BIN	9C8	168	hi:6844+6848
+OVERLAY_DKGD_O_00A9C	dkg		ボーボ「どうせ、私はオジンだ{speed:07}。{speed:01}{nl}しかし、オジンのパワーだって若者に{nl}負けないということを見せて{nl}やりたいのに…」	OVERLAY.GRP/DKGD_O.BIN	A9C	118	hi:6CEC+6CF0
+OVERLAY_DKGD_O_00B3C	dkg		リリス「どうしてよ{speed:07}！{speed:01}{nl}どうして、女の子はドラゴンナイツを{nl}受けることができないのよ{speed:07}。{speed:01}{nl}そんなの差別よ{speed:07}。{speed:01}{nl}リリスちゃんは世界最強なんだから{speed:07}。{speed:01}{nl}私、入るからね{speed:07}。{speed:01}じゃ、そゆことで」	OVERLAY.GRP/DKGD_O.BIN	B3C	204	hi:7194+7198
+OVERLAY_DKGD_O_00C34	dkg		ビリー「はっはっは、僕はあの{nl}名門シュワンツ家のビリーだよ。{nl}父さんも兄さんもみんな{nl}ドラゴンナイツだ{speed:07}。{speed:01}{nl}僕が落ちるわけないじゃないか。{nl}あーっはっはっはっはっは」	OVERLAY.GRP/DKGD_O.BIN	C34	170	hi:772C+7730
+OVERLAY_DKGD_O_00D08	dkg		ダイク「僕は…僕は何の取り柄も{nl}ないし、家柄があるわけでもない{speed:07}。{speed:01}{nl}でも、ドラゴンナイツに{nl}なりたいという気持ちは{nl}誰にも負けない！」	OVERLAY.GRP/DKGD_O.BIN	D08	138	hi:7BD4+7BD8
+OVERLAY_DKGD_O_00EBC	dkg		ダイク「僕が…僕がドラゴンと{nl}話ができる{speed:07}？{speed:01}そんな、まさか…{nl}ははは、冗談だろ？」	OVERLAY.GRP/DKGD_O.BIN	EBC	86	hi:876C+8770
+OVERLAY_KNGM_0_00234	king		リタイアしますか？{xy:0010}△ボタン　リタイア{xy:0020}□ボタン　続ける	OVERLAY.GRP/KNGM_0.BIN	234	60	hi:2778+277C
+OVERLAY_KNGM_0_00274	king		{color:04}○{color:07}：選択　{color:01}×{color:07}：取り消し	OVERLAY.GRP/KNGM_0.BIN	274	34	hi:39A4+39A8
+OVERLAY_KNGM_0_00298	king		{color:02}△{color:07}：トランプを引く　{color:05}□{color:07}：決定	OVERLAY.GRP/KNGM_0.BIN	298	40	hi:39F4+39F8
+OVERLAY_KNGM_0_002C4	king		上下：一枚取り、二枚取りの選択	OVERLAY.GRP/KNGM_0.BIN	2C4	30	hi:3A44+3A48
+OVERLAY_KNGM_0_002E4	king		Ｌ１：一枚取り　Ｒ１：二枚取り	OVERLAY.GRP/KNGM_0.BIN	2E4	30	hi:3A94+3A98
+OVERLAY_KNGM_0_00638	king		分{xy:0016}秒	OVERLAY.GRP/KNGM_0.BIN	638	8	hi:47B8+47BC,hi:4930+4934
+OVERLAY_KNGM_0_00644	king		リタイアしますか？{xy:0010}{color:02}△{color:07}ボタン　リタイア{xy:0020}{color:05}□{color:07}ボタン　続ける	OVERLAY.GRP/KNGM_0.BIN	644	72	hi:48B4+48B8
+OVERLAY_KNGM_0_0073C	king		『＠Ｑ』と『＠Ｋ』をくっつける恋占いゲームです。{nl}２枚の間に立ちはだかる５０枚のカードを{nl}取り除いて、{nl}『＠Ｋ』を『＠Ｑ』のもとへ導いてあげましょう。{waitpage}１：{nl}△ボタンでＱの横にカードを並べます。{nl}ボタン１回につき１枚のカードを置きます。{nl}ちなみにＫは、５１枚目{nl}（最後の１枚）として出ます。{waitpage}２：{nl}列の中に、『同じ数字』か『同じ模様』に{nl}挟まれた、{nl}１枚または２枚並びのカードがあれば、{nl}それを取り除くことができます。{nl}方向キーの上下で取り除く枚数を選び{nl}（画面下の『１枚』『２枚』表示で確認できます）、{nl}カーソルをカードに合わせ○ボタンで{nl}指定してください。{waitpage}３：{nl}取り除けるカードは、枚数によって{nl}色分けしてあります。{nl}オレンジ…１枚取り除くことができます。{nl}ブルー…２枚取り除くことができます。{nl}ピンク…１枚・２枚の両方を示します。{waitpage}４：{nl}カードを指定して□ボタンを押すと、{nl}そのカードが取り除かれます。{waitpage}５：{nl}Ｋが出た後で取り除けるカードがなくなると、{nl}その時点でゲームは終了します。{nl}ＱとＫの間に残った枚数が少ないほど好成績となります。{waitpage}{color:04}操作方法{color:07}：{nl}方向キー・左右…カードのスクロール{nl}方向キー・上下…取り除くカードの枚数選択{nl}○ボタン…カードの指定{nl}×ボタン…指定したカードのキャンセル{nl}△ボタン…カードを引く（並べる）{nl}□ボタン…指定したカードを取り除く（確定）{nl}Ｌ１・Ｒ１ボタン…取り除くカードの枚数選択{nl}ＳＴＡＲＴボタン…リタイア{waitpage}	OVERLAY.GRP/KNGM_0.BIN	73C	1256	hi:5704+5708
+OVERLAY_KNGM_0_00C28	king		バラバラになっている１５枚のパネルを、{nl}うまく組み合わせてイラストを{nl}完成させましょう。{waitpage}{color:04}操作方法{color:07}：{nl}方向キー…カーソルを上下左右に移動{nl}○ボタン…パネルの移動{nl}ＳＴＡＲＴボタン…リタイア{waitpage}	OVERLAY.GRP/KNGM_0.BIN	C28	196	hi:5750+5754
+OVERLAY_LBSD_O_00164	dictionary		達成率：　　％	OVERLAY.GRP/LBSD_O.BIN	164	14	-
+OVERLAY_LBSD_O_0017C	dictionary		秘密＠	OVERLAY.GRP/LBSD_O.BIN	17C	6	-
+OVERLAY_LBSD_O_0018C	dictionary		？？？？？？？？	OVERLAY.GRP/LBSD_O.BIN	18C	16	-
+OVERLAY_LBSD_O_0024C	dictionary		そんな辞書はありません！	OVERLAY.GRP/LBSD_O.BIN	24C	24	-
+OVERLAY_LBSE_O_0038C	map		ＭＡＰ０１	OVERLAY.GRP/LBSE_O.BIN	38C	10	hi:2DF0+2DF4
+OVERLAY_LBSE_O_003A0	map		ＭＡＰ０２	OVERLAY.GRP/LBSE_O.BIN	3A0	10	-
+OVERLAY_LBSE_O_003B4	map		ＭＡＰ０３	OVERLAY.GRP/LBSE_O.BIN	3B4	10	-
+OVERLAY_LBSE_O_003C8	map		ＭＡＰ０４	OVERLAY.GRP/LBSE_O.BIN	3C8	10	-
+OVERLAY_LBSE_O_003DC	map		ＭＡＰ０５	OVERLAY.GRP/LBSE_O.BIN	3DC	10	-
+OVERLAY_LBSE_O_003F0	map		ＭＡＰ０６	OVERLAY.GRP/LBSE_O.BIN	3F0	10	-
+OVERLAY_LBSE_O_00404	map		ＭＡＰ０７	OVERLAY.GRP/LBSE_O.BIN	404	10	-
+OVERLAY_LBSE_O_00418	map		ＭＡＰ０８	OVERLAY.GRP/LBSE_O.BIN	418	10	-
+OVERLAY_LBSE_O_0042C	map		ＭＡＰ０９	OVERLAY.GRP/LBSE_O.BIN	42C	10	-
+OVERLAY_LBSE_O_00440	map		ＭＡＰ１０	OVERLAY.GRP/LBSE_O.BIN	440	10	-
+OVERLAY_LBSE_O_00454	map		ＭＡＰ１１	OVERLAY.GRP/LBSE_O.BIN	454	10	-
+OVERLAY_LBSE_O_00468	map		ＭＡＰ１２	OVERLAY.GRP/LBSE_O.BIN	468	10	-
+OVERLAY_LBSE_O_0047C	map		ＭＡＰ１３	OVERLAY.GRP/LBSE_O.BIN	47C	10	-
+OVERLAY_LBSE_O_00490	map		ＭＡＰ１４	OVERLAY.GRP/LBSE_O.BIN	490	10	-
+OVERLAY_LBSE_O_004A4	map		ＭＡＰ１５	OVERLAY.GRP/LBSE_O.BIN	4A4	10	-
+OVERLAY_LBSE_O_004B8	map		ＭＡＰ１６	OVERLAY.GRP/LBSE_O.BIN	4B8	10	-
+OVERLAY_LBSE_O_004CC	map		ＭＡＰ１７	OVERLAY.GRP/LBSE_O.BIN	4CC	10	-
+OVERLAY_LBSE_O_004E0	map		ＭＡＰ１８	OVERLAY.GRP/LBSE_O.BIN	4E0	10	-
+OVERLAY_LBSE_O_004F4	map		ＭＡＰ１９	OVERLAY.GRP/LBSE_O.BIN	4F4	10	-
+OVERLAY_LBSE_O_00508	map		ＭＡＰ２０	OVERLAY.GRP/LBSE_O.BIN	508	10	-
+OVERLAY_LBSE_O_006AC	map		メインメニュー	OVERLAY.GRP/LBSE_O.BIN	6AC	14	hi:34DC+34E0
+OVERLAY_LBSE_O_006BC	map		アル初期位置{xy:8800}Ｘ{xy:B800}Ｙ	OVERLAY.GRP/LBSE_O.BIN	6BC	24	hi:3520+3524
+OVERLAY_LBSE_O_006D8	map		イリーシャ初期位置{xy:8800}Ｘ{xy:B800}Ｙ	OVERLAY.GRP/LBSE_O.BIN	6D8	30	hi:3558+355C
+OVERLAY_LBSE_O_006F8	map		ターレス初期位置{xy:8800}Ｘ{xy:B800}Ｙ	OVERLAY.GRP/LBSE_O.BIN	6F8	28	hi:3590+3594
+OVERLAY_LBSE_O_00718	map		ジレーネ初期位置{xy:8800}Ｘ{xy:B800}Ｙ	OVERLAY.GRP/LBSE_O.BIN	718	28	hi:35C8+35CC
+OVERLAY_LBSE_O_00738	map		セーブ（注：確認無し）	OVERLAY.GRP/LBSE_O.BIN	738	22	hi:3600+3604
+OVERLAY_LBSE_O_00750	map		ロード（注：確認無し）	OVERLAY.GRP/LBSE_O.BIN	750	22	hi:3638+363C
+OVERLAY_LBSE_O_00768	map		スタートでマップ配置画面へ	OVERLAY.GRP/LBSE_O.BIN	768	26	hi:3670+3674
+OVERLAY_LBSE_O_00784	map		マップモードバック	OVERLAY.GRP/LBSE_O.BIN	784	18	hi:434C+4350
+OVERLAY_LBSE_O_00798	map		マップモードフロント	OVERLAY.GRP/LBSE_O.BIN	798	20	hi:4370+4374
+OVERLAY_LBSE_O_007B0	map		当たり判定	OVERLAY.GRP/LBSE_O.BIN	7B0	10	hi:4A50+4A54
+OVERLAY_LBSG_O_004BC	gallery		ＳＥＬＥＣＴボタンでアイコンの消去	OVERLAY.GRP/LBSG_O.BIN	4BC	34	hi:5698+569C
+OVERLAY_LBSG_O_004E0	gallery		／	OVERLAY.GRP/LBSG_O.BIN	4E0	2	hi:56D0+56D4,hi:AC84+AC88,hi:B788+B78C
+OVERLAY_LBSG_O_006E0	gallery		リリス	OVERLAY.GRP/LBSG_O.BIN	6E0	6	hi:5A28+5A2C
+OVERLAY_LBSG_O_006F8	gallery		ティアラ	OVERLAY.GRP/LBSG_O.BIN	6F8	8	-
+OVERLAY_LBSG_O_00710	gallery		ポピ	OVERLAY.GRP/LBSG_O.BIN	710	4	-
+OVERLAY_LBSG_O_00728	gallery		キカ	OVERLAY.GRP/LBSG_O.BIN	728	4	-
+OVERLAY_LBSG_O_00740	gallery		もあもあ	OVERLAY.GRP/LBSG_O.BIN	740	8	-
+OVERLAY_LBSG_O_00758	gallery		ミスティーナ	OVERLAY.GRP/LBSG_O.BIN	758	12	-
+OVERLAY_LBSG_O_00770	gallery		酔払い女	OVERLAY.GRP/LBSG_O.BIN	770	8	-
+OVERLAY_LBSG_O_00788	gallery		アリエル	OVERLAY.GRP/LBSG_O.BIN	788	8	-
+OVERLAY_LBSG_O_007A0	gallery		みどり	OVERLAY.GRP/LBSG_O.BIN	7A0	6	-
+OVERLAY_LBSG_O_007B8	gallery		？？？？？？	OVERLAY.GRP/LBSG_O.BIN	7B8	12	-
+OVERLAY_LBSG_O_007D0	gallery		迷いの洞窟	OVERLAY.GRP/LBSG_O.BIN	7D0	10	hi:5AC8+5ACC
+OVERLAY_LBSG_O_007E0	gallery		ケイレーズの森	OVERLAY.GRP/LBSG_O.BIN	7E0	14	-
+OVERLAY_LBSG_O_007F0	gallery		カンウーの峠	OVERLAY.GRP/LBSG_O.BIN	7F0	12	-
+OVERLAY_LBSG_O_00800	gallery		呪われた水路	OVERLAY.GRP/LBSG_O.BIN	800	12	-
+OVERLAY_LBSG_O_00810	gallery		ブレーマ山	OVERLAY.GRP/LBSG_O.BIN	810	10	-
+OVERLAY_LBSG_O_00820	gallery		断崖絶壁	OVERLAY.GRP/LBSG_O.BIN	820	8	-
+OVERLAY_LBSG_O_00830	gallery		伯爵別邸	OVERLAY.GRP/LBSG_O.BIN	830	8	-
+OVERLAY_LBSG_O_00840	gallery		伯爵邸	OVERLAY.GRP/LBSG_O.BIN	840	6	-
+OVERLAY_LBSG_O_00850	gallery		桜の館	OVERLAY.GRP/LBSG_O.BIN	850	6	-
+OVERLAY_LBSG_O_00860	gallery		？？？？？？	OVERLAY.GRP/LBSG_O.BIN	860	12	-
+OVERLAY_LBSG_O_00870	gallery		１５６ｃｍ、４７ｋｇ{nl}Ｂ８０・Ｗ６３・Ｈ８１{nl}いきなり食い物を{nl}ねだられた；{nl}	OVERLAY.GRP/LBSG_O.BIN	870	78	hi:5B60+5B64
+OVERLAY_LBSG_O_00970	gallery		２０ｃｍ、５００ｇ{nl}Ｂ・Ｗ・Ｈ不明{nl}おもちゃの王冠が宝物とは{nl}意外だ…。{nl}	OVERLAY.GRP/LBSG_O.BIN	970	74	-
+OVERLAY_LBSG_O_00A70	gallery		１３０ｃｍ、２２ｋｇ{nl}Ｂ・Ｗ・Ｈ不明{nl}特別な花を探していた。{nl}数年後に会いたかったぜ{color:03}▽{color:07}{nl}	OVERLAY.GRP/LBSG_O.BIN	A70	94	-
+OVERLAY_LBSG_O_00B70	gallery		１６２ｃｍ、４１ｋｇ{nl}Ｂ８５・Ｗ５８・Ｈ８８{nl}魔法が解けると{nl}コワかった…。{nl}	OVERLAY.GRP/LBSG_O.BIN	B70	78	-
+OVERLAY_LBSG_O_00C70	gallery		５００ｃｍ、３ｔ{nl}Ｂ・Ｗ・Ｈ不明{nl}コメントしたくない{color:03}▽{color:07}{nl}	OVERLAY.GRP/LBSG_O.BIN	C70	62	-
+OVERLAY_LBSG_O_00D70	gallery		１５７ｃｍ、４０ｋｇ{nl}Ｂ７５・Ｗ５５・Ｈ７６{nl}オレの村のミスティちゃんだ{color:04}＠{color:07}{nl}仲良しのパンネちゃんと{nl}アーリアちゃんもかわいいん{nl}だよな～。{nl}	OVERLAY.GRP/LBSG_O.BIN	D70	146	-
+OVERLAY_LBSG_O_00E70	gallery		１６５ｃｍ、４８ｋｇ{nl}Ｂ７８・Ｗ５６・Ｈ８０{nl}酒臭かった。{nl}	OVERLAY.GRP/LBSG_O.BIN	E70	60	-
+OVERLAY_LBSG_O_00F70	gallery		１７１ｃｍ、４４ｋｇ{nl}Ｂ９２・Ｗ６０・Ｈ８８{nl}グレートダイナマイツ{nl}だぜ!!{nl}	OVERLAY.GRP/LBSG_O.BIN	F70	76	-
+OVERLAY_LBSG_O_01070	gallery		５０ｃｍ、８００ｇ{nl}Ｂ３８・Ｗ３８・Ｈ４０{nl}人形…コワーイ！{nl}	OVERLAY.GRP/LBSG_O.BIN	1070	62	-
+OVERLAY_LBSG_O_03810	gallery		／３０	OVERLAY.GRP/LBSG_O.BIN	3810	6	hi:72FC+7300
+OVERLAY_LBSG_O_03818	gallery		／１８	OVERLAY.GRP/LBSG_O.BIN	3818	6	hi:732C+7330
+OVERLAY_LBSG_O_03820	gallery		／６８	OVERLAY.GRP/LBSG_O.BIN	3820	6	hi:735C+7360
+OVERLAY_LBSG_O_0392C	gallery		？？？？？	OVERLAY.GRP/LBSG_O.BIN	392C	10	hi:8B98+8B9C,hi:8BE0+8BE4
+OVERLAY_LBSG_O_03CA4	gallery		{nl}宝箱を当ててください。{nl}はじめにパカパカ開くのが、{nl}正解の宝箱です。	OVERLAY.GRP/LBSG_O.BIN	3CA4	70	hi:B810+B814
+OVERLAY_LBSG_O_03CEC	gallery		{nl}３人に見つからずに、{nl}ドアにたどりついてください。{nl}彼らの視線の直線上に出るか、{nl}近づきすぎると見つかってしまいます。	OVERLAY.GRP/LBSG_O.BIN	3CEC	120	hi:B858+B85C
+OVERLAY_LBSM_O_001F8	menu		ＬＶ{xy:0014}ＨＰ{xy:002A}ＥＰ{xy:0048}攻撃力{xy:005A}守備力{xy:006C}知力{xy:007E}素早さ{xy:786C}経験値{xy:787E}次のレベルまで	OVERLAY.GRP/LBSM_O.LZ	1F8	86	hi:56DC+56E0
+OVERLAY_LBSM_O_00250	menu		／{xy:0016}／	OVERLAY.GRP/LBSM_O.LZ	250	8	hi:5714+5718
+OVERLAY_LBSM_O_0025C	menu		右手：{xy:0014}左手：{xy:0F2E}技：	OVERLAY.GRP/LBSM_O.LZ	25C	24	hi:5754+5758
+OVERLAY_LBSM_O_00278	menu		－－－－－－－－	OVERLAY.GRP/LBSM_O.LZ	278	16	hi:582C+5830,hi:5CA8+5CAC,hi:BD3C+BD40,hi:D94C+D950,hi:DA64+DA68
+OVERLAY_LBSM_O_0028C	menu		{color:06}　詳細	OVERLAY.GRP/LBSM_O.LZ	28C	9	hi:58D8+58DC
+OVERLAY_LBSM_O_00298	menu		{color:06}詳細　	OVERLAY.GRP/LBSM_O.LZ	298	9	hi:5914+5918
+OVERLAY_LBSM_O_002A4	menu		{color:06}　技{xy:CD00}スキル　	OVERLAY.GRP/LBSM_O.LZ	2A4	19	hi:594C+5950
+OVERLAY_LBSM_O_002B8	menu		なし	OVERLAY.GRP/LBSM_O.LZ	2B8	4	hi:5B10+5B14,hi:5BC0+5BC4,hi:BBF8+BBFC,hi:BCF8+BCFC,hi:BE50+BE54,hi:C148+C14C
+OVERLAY_LBSM_O_002C0	menu		スキルを覚えていません。	OVERLAY.GRP/LBSM_O.LZ	2C0	24	hi:5D90+5D94
+OVERLAY_LBSM_O_002DC	menu		使用できる魔法を表示します。	OVERLAY.GRP/LBSM_O.LZ	2DC	28	hi:6D90+6D94
+OVERLAY_LBSM_O_0032C	menu		持っている魔法を全て表示します。{nl}ここでは使用できません。	OVERLAY.GRP/LBSM_O.LZ	32C	58	-
+OVERLAY_LBSM_O_0037C	menu		魔法を覚えていません。	OVERLAY.GRP/LBSM_O.LZ	37C	22	-
+OVERLAY_LBSM_O_003CC	menu		魔法を使えません。	OVERLAY.GRP/LBSM_O.LZ	3CC	18	-
+OVERLAY_LBSM_O_0041C	menu		魔法をつかう	OVERLAY.GRP/LBSM_O.LZ	41C	12	hi:7194+7198
+OVERLAY_LBSM_O_0042C	menu		魔法一覧表示	OVERLAY.GRP/LBSM_O.LZ	42C	12	hi:71C4+71C8
+OVERLAY_LBSM_O_004A0	menu		ＥＰ	OVERLAY.GRP/LBSM_O.LZ	4A0	4	hi:7C50+7C54,hi:7DFC+7E00,hi:F018+F01C
+OVERLAY_LBSM_O_004A8	menu		／	OVERLAY.GRP/LBSM_O.LZ	4A8	2	hi:7C84+7C88,hi:7E30+7E34
+OVERLAY_LBSM_O_004AC	menu		　{xy:0015}　	OVERLAY.GRP/LBSM_O.LZ	4AC	8	hi:8C0C+8C10
+OVERLAY_LBSM_O_004B8	menu		／{xy:0015}／	OVERLAY.GRP/LBSM_O.LZ	4B8	8	hi:8C6C+8C70
+OVERLAY_LBSM_O_004C4	menu		使用できるアイテムを表示します。	OVERLAY.GRP/LBSM_O.LZ	4C4	32	hi:8DB4+8DB8
+OVERLAY_LBSM_O_00514	menu		持っているアイテムを全て表示します。{nl}ここでは使用できません。	OVERLAY.GRP/LBSM_O.LZ	514	62	-
+OVERLAY_LBSM_O_00564	menu		重要アイテムを表示します。{nl}ここでは使用できません。	OVERLAY.GRP/LBSM_O.LZ	564	52	-
+OVERLAY_LBSM_O_005B4	menu		アイテムをつかう	OVERLAY.GRP/LBSM_O.LZ	5B4	16	hi:91A8+91AC
+OVERLAY_LBSM_O_005C8	menu		アイテム一覧表示	OVERLAY.GRP/LBSM_O.LZ	5C8	16	hi:91DC+91E0
+OVERLAY_LBSM_O_005DC	menu		重要アイテム	OVERLAY.GRP/LBSM_O.LZ	5DC	12	hi:9218+921C
+OVERLAY_LBSM_O_00604	menu		現在は使えません	OVERLAY.GRP/LBSM_O.LZ	604	16	hi:A720+A724
+OVERLAY_LBSM_O_00618	menu		魔物の気配が無くなった	OVERLAY.GRP/LBSM_O.LZ	618	22	hi:A3E8+A3EC
+OVERLAY_LBSM_O_00634	menu		攻撃力{xy:0016}守備力{xy:002C}知力{xy:0042}素早さ	OVERLAY.GRP/LBSM_O.LZ	634	34	hi:AEC4+AEC8
+OVERLAY_LBSM_O_00658	menu		右手装備	OVERLAY.GRP/LBSM_O.LZ	658	8	hi:BB38+BB3C,hi:BED8+BEDC
+OVERLAY_LBSM_O_00664	menu		左手装備	OVERLAY.GRP/LBSM_O.LZ	664	8	hi:BC34+BC38,hi:BFA8+BFAC
+OVERLAY_LBSM_O_00670	menu		身体装備	OVERLAY.GRP/LBSM_O.LZ	670	8	hi:BD78+BD7C,hi:C074+C078
+OVERLAY_LBSM_O_0067C	menu		はずす	OVERLAY.GRP/LBSM_O.LZ	67C	6	hi:C22C+C230
+OVERLAY_LBSM_O_00684	menu		全装備をはずす	OVERLAY.GRP/LBSM_O.LZ	684	14	hi:C26C+C270
+OVERLAY_LBSM_O_00694	menu		何も装備していません。	OVERLAY.GRP/LBSM_O.LZ	694	22	hi:C3C4+C3C8
+OVERLAY_LBSM_O_006AC	menu		両手持ちをしているため{nl}装備できません。	OVERLAY.GRP/LBSM_O.LZ	6AC	40	hi:C418+C41C
+OVERLAY_LBSM_O_006D8	menu		装備している物を外します。	OVERLAY.GRP/LBSM_O.LZ	6D8	26	hi:C4C0+C4C4
+OVERLAY_LBSM_O_006F4	menu		右手、左手、身体の全ての装備を{nl}外します。	OVERLAY.GRP/LBSM_O.LZ	6F4	42	hi:C508+C50C
+OVERLAY_LBSM_O_00724	menu		アイテム名：	OVERLAY.GRP/LBSM_O.LZ	724	12	hi:D3B0+D3B4
+OVERLAY_LBSM_O_00734	menu		分類：	OVERLAY.GRP/LBSM_O.LZ	734	6	hi:D424+D428
+OVERLAY_LBSM_O_0073C	menu		腕装備品・片手	OVERLAY.GRP/LBSM_O.LZ	73C	14	hi:D48C+D490
+OVERLAY_LBSM_O_0074C	menu		腕装備品・両手	OVERLAY.GRP/LBSM_O.LZ	74C	14	hi:D4D8+D4DC
+OVERLAY_LBSM_O_0075C	menu		身体装備品	OVERLAY.GRP/LBSM_O.LZ	75C	10	hi:D500+D504
+OVERLAY_LBSM_O_00768	menu		装備可能者	OVERLAY.GRP/LBSM_O.LZ	768	10	hi:D534+D538
+OVERLAY_LBSM_O_00774	menu		能力補正値	OVERLAY.GRP/LBSM_O.LZ	774	10	hi:D6CC+D6D0
+OVERLAY_LBSM_O_00780	menu		攻撃力{xy:0014}守備力{xy:0028}知力{xy:003C}素早さ	OVERLAY.GRP/LBSM_O.LZ	780	34	hi:D700+D704
+OVERLAY_LBSM_O_007A4	menu		解説：	OVERLAY.GRP/LBSM_O.LZ	7A4	6	hi:D734+D738,hi:D9C4+D9C8
+OVERLAY_LBSM_O_007AC	menu		＋	OVERLAY.GRP/LBSM_O.LZ	7AC	2	hi:D7D0+D7D4
+OVERLAY_LBSM_O_007B0	menu		－	OVERLAY.GRP/LBSM_O.LZ	7B0	2	hi:D840+D844
+OVERLAY_LBSM_O_007B4	menu		使用可能技	OVERLAY.GRP/LBSM_O.LZ	7B4	10	hi:D8B4+D8B8
+OVERLAY_LBSM_O_007C0	menu		消費ＥＰ：	OVERLAY.GRP/LBSM_O.LZ	7C0	10	hi:D990+D994
+OVERLAY_LBSM_O_1142C	names		ゴクドー君	OVERLAY.GRP/LBSM_O.LZ	1142C	10	hi:D24+D28,hi:D50+D54,hi:77C8+77CC,hi:AE6C+AE74,hi:D590+D594
+OVERLAY_LBSM_O_1144C	names		イリーシャ	OVERLAY.GRP/LBSM_O.LZ	1144C	10	hi:D90+D94,hi:D5E8+D5EC
+OVERLAY_LBSM_O_1146C	names		早見	OVERLAY.GRP/LBSM_O.LZ	1146C	4	hi:DD0+DD4,hi:D640+D644
+OVERLAY_LBSM_O_1148C	names		角川太郎	OVERLAY.GRP/LBSM_O.LZ	1148C	8	hi:E10+E14,hi:D69C+D6A0
+OVERLAY_LBSM_O_114CC	names		ゼゼゼゼゼゼゼゼ・ゼゼゼゼゼゼゼゼ	OVERLAY.GRP/LBSM_O.LZ	114CC	34	hi:E24+E28,hi:E4C+E50,hi:57DC+57E0
+OVERLAY_LBSM_O_114FC	names		イリーシャ・ミルスター	OVERLAY.GRP/LBSM_O.LZ	114FC	22	hi:EDC+EE0
+OVERLAY_LBSM_O_1152C	names		ザ・ブレイダー	OVERLAY.GRP/LBSM_O.LZ	1152C	14	hi:F6C+F70
+OVERLAY_LBSM_O_1155C	names		角川太郎	OVERLAY.GRP/LBSM_O.LZ	1155C	8	hi:FFC+1000
+OVERLAY_LBSM_O_118E0	names		ゴクドー君	OVERLAY.GRP/LBSM_O.LZ	118E0	10	-
+OVERLAY_LBSM_O_11900	names		イリーシャ	OVERLAY.GRP/LBSM_O.LZ	11900	10	-
+OVERLAY_LBSM_O_11920	names		早見	OVERLAY.GRP/LBSM_O.LZ	11920	4	-
+OVERLAY_LBSM_O_11940	names		角川太郎	OVERLAY.GRP/LBSM_O.LZ	11940	8	-
+OVERLAY_LBSM_O_11980	names		ゼゼゼゼゼゼゼゼ・ゼゼゼゼゼゼゼゼ	OVERLAY.GRP/LBSM_O.LZ	11980	34	-
+OVERLAY_LBSM_O_119B0	names		イリーシャ・ミルスター	OVERLAY.GRP/LBSM_O.LZ	119B0	22	-
+OVERLAY_LBSM_O_119E0	names		ザ・ブレイダー	OVERLAY.GRP/LBSM_O.LZ	119E0	14	-
+OVERLAY_LBSM_O_11A10	names		角川太郎	OVERLAY.GRP/LBSM_O.LZ	11A10	8	-
+OVERLAY_LBSO_O_001F0	extras		募集告知　『イラストギャラリー』	OVERLAY.GRP/LBSO_O.BIN	1F0	32	hi:9740+9744
+OVERLAY_LBSO_O_00214	extras		あなたが描いたイラスト大募集！{nl}「パンドラＭＡＸシリーズ」のキャラ{nl}クターのイラストや、似顔絵を描いて{nl}送ってください。{nl}ステキな作品は、このコーナーで紹介{nl}しちゃいますからね。{nl}	OVERLAY.GRP/LBSO_O.BIN	214	180	hi:9774+9778
+OVERLAY_LBSO_O_002CC	extras		募集告知　『あなたのまわりの変わりモノ』	OVERLAY.GRP/LBSO_O.BIN	2CC	40	hi:9834+9838
+OVERLAY_LBSO_O_002F8	extras		あなたのまわりにある「変わった物」{nl}あなたのまわりにいる「変わった者」{nl}あなたのまわりで起きる「変な現象」{nl}…などなどを大募集しちゃいます。{nl}イラストや、写真での応募も大歓迎！{nl}もっちろん文章のみでもＯＫですよ！{nl}	OVERLAY.GRP/LBSO_O.BIN	2F8	214	hi:9868+986C
+OVERLAY_LBSO_O_003D0	extras		募集告知　『パンドラ編集部への伝言板』	OVERLAY.GRP/LBSO_O.BIN	3D0	38	hi:9928+992C
+OVERLAY_LBSO_O_003F8	extras		パンドラ編集部へのお便り大募集！{nl}パンドラ編集部に対する質問、疑問、{nl}ゲームに関係あることはもちろん、{nl}ぜ～んぜん関係ないことでもＯＫ！{nl}楽しいお便り待ってます!!{nl}	OVERLAY.GRP/LBSO_O.BIN	3F8	164	hi:995C+9960
+OVERLAY_LBSO_O_004A0	extras		募集告知　『なんでも自慢！』	OVERLAY.GRP/LBSO_O.BIN	4A0	28	hi:9A1C+9A20
+OVERLAY_LBSO_O_004C0	extras		あなたの自慢できるモノ大募集！{nl}あなたが自慢できるモノだったら、{nl}「人」でも「物」でも「動物」でも{nl}ＯＫです！　もちろん、自分で自分{nl}を自慢したって大丈夫!!{nl}イラストや、写真での応募も大歓迎！{nl}もっちろん文章のみでもＯＫですよ！{nl}自信たっぷりのお便り待ってます！{nl}	OVERLAY.GRP/LBSO_O.BIN	4C0	264	hi:9A50+9A54
+OVERLAY_LBSO_O_005CC	extras		募集告知　『こんなコーナー希望！』	OVERLAY.GRP/LBSO_O.BIN	5CC	34	hi:9B10+9B14
+OVERLAY_LBSO_O_005F0	extras		「こんなコーナーが見たい！」{nl}「こんな企画をやって欲しい！」{nl}…などなど、あなたの意見を大募集！{nl}今後のインフォメーションコーナーの{nl}運命は、あなたのお手紙にかかってい{nl}ます！　じゃんじゃん意見を書いて、{nl}送ってください!!{nl}	OVERLAY.GRP/LBSO_O.BIN	5F0	224	hi:9B44+9B48
+OVERLAY_LBSO_O_006D4	extras		募集告知　『イベント情報』	OVERLAY.GRP/LBSO_O.BIN	6D4	26	hi:9C04+9C08
+OVERLAY_LBSO_O_006F0	extras		「ラビッシュ　ブレイズン」発売と{nl}「Ｃａｔｃｈ！～気持ちセンセーション～」の{nl}公開を記念して、{nl}全国でイベントを開催します。{nl}詳しくは、ゲーム雑誌の広告、{nl}または当社ホームページをご覧ください。{waitpage}予定しているイベント内容{nl}●キャラクターデザイナー{nl}　「珠梨やすゆき」サイン会{nl}●主題歌を歌う、アイドルユニット{nl}　「ハニーパンチ＠」ミニライブ{nl}　他にも企画が盛りだくさん！！{nl}	OVERLAY.GRP/LBSO_O.BIN	6F0	374	hi:9C38+9C3C
+OVERLAY_LBSO_O_00868	extras		パンドラボックスホームページアドレス{nl}ｈｔｔｐ：／／ｗｗｗ．ｐａｎｄｏｒａｂｏｘ．ｃｏ．ｊｐ	OVERLAY.GRP/LBSO_O.BIN	868	92	hi:9C7C+9C80
+OVERLAY_LBSO_O_008C8	extras		はがきか封書でご応募ください。{nl}あなたの住所、氏名、年齢、電話番号{nl}（必要ならペンネーム８文字以内）を{nl}忘れずに！{nl}お便り１通につき、ネタは１個で！{nl}内容がはっきりわかるように記入して{nl}くださいね！{nl}　{nl}ご応募まってま～す！{waitpage}『あて先』{nl}〒１６０－００２３{nl}東京都　新宿区　西新宿{nl}７－１８－１６{nl}東信西新宿ビル３階{nl}（株）パンドラボックス{nl}ＭＡＸ「○○○」係（○○○には{nl}コーナー名を入れて下さいね！）{nl}掲載された作品に関する諸権利は{nl}（株）パンドラボックスに帰属します{nl}	OVERLAY.GRP/LBSO_O.BIN	8C8	474	hi:9D78+9D7C
+OVERLAY_LBSO_O_00AA4	extras		弊社製{nl}『ＰＡＮＤＯＲＡ　ＭＡＸ　ＳＥＲＩＥＳ　ＶＯＬ．２{nl}死者の呼ぶ館』{nl}において、達成度が１００％にならない{nl}エンディングがある、という不具合が発見{nl}されました。{waitpage}不具合につきましては現在原因を{nl}究明中ですが、製品交換などの対応は、{nl}大変難しい状況となっております。{nl}そこで誠に勝手ながら、対応策として、{nl}このメニューから『死者の呼ぶ館』の{nl}達成度を上昇させ、１００％にすることを{nl}可能とさせて頂きました。{waitpage}	OVERLAY.GRP/LBSO_O.BIN	AA4	412	hi:9E60+9E64
+OVERLAY_LBSO_O_00C9C	extras		{font:01}ナレーション{nl}「ここは、世界のどこかにある、{nl}地図にない場所、ごちゃ村です」{nl}　{nl}チル{nl}「あら、ナレーションさんも出張{nl}サービスなのね。ご苦労様」{nl}ナレーション{nl}「…ありがとうございます…」{nl}チル{nl}「とゆーわけで…って、どんなワケ{nl}かは知らないけど、私たちが{nl}ユーザーの皆さんのお便りの紹介を{nl}することになったの」{waitpage}{nl}	OVERLAY.GRP/LBSO_O.BIN	C9C	321	hi:A39C+A3A4
+OVERLAY_LBSO_O_00DE0	extras		{color:06}大好評！！{nl}　　　　ドラゴンナイツ・グロリアス{nl}{font:01}{color:07}チル{nl}「ちょっとケロッパ、{nl}あんた知ってた？{nl}私たちの記念すべきデビュー作が{nl}収録されてる{nl}『ドラゴンナイツ・グロリアス』{nl}が売り切れ店続出でそりゃもう、{nl}たいへんな騒ぎだったらしいわよ。{nl}私たちの人気に便乗してんだから、{nl}ドラゴンナイツの奴らにロイヤリティ{nl}を何割か請求しないとね」{nl}	OVERLAY.GRP/LBSO_O.BIN	DE0	343	hi:A3B4+A3B8
+OVERLAY_LBSO_O_00F38	extras		{font:01}ケロッパ{nl}「んももー、んもももも」{nl}チル{nl}「それじゃあ、１枚目のお便りを紹介します」{waitpage}	OVERLAY.GRP/LBSO_O.BIN	F38	89	hi:A3E0+A3E4
+OVERLAY_LBSO_O_00F98	extras		{font:00}{color:03}ドラゴンナイツ・グロリアスは、主に{nl}ドラゴンナイツに入隊するまでを描い{nl}たものでしたが、続編として、入隊後{nl}の物語を読んでみたいです。{nl}（愛知県　小佐々　尚史さん）{nl}	OVERLAY.GRP/LBSO_O.BIN	F98	172	hi:A424+A428
+OVERLAY_LBSO_O_01048	extras		{font:01}ブッチ{nl}「尚史くん、応援ありがとう。{nl}そんなにボキのことを心配してくれる{nl}なんて、ボキはとっても幸せもの{nl}だなぁ。{nl}ねえ、チルちゃ………！！！！！{nl}きゃあ～～～！！」{nl}チル{nl}「あんた、話はぜんぜんつながってな{nl}いし、最低ね。第一、あんたの出番は{nl}私とケロッパが交渉決裂した後のはず{nl}だって、今これを読んでる世界中の{nl}良い子のだれもが知ってるわよ」{nl}	OVERLAY.GRP/LBSO_O.BIN	1048	351	hi:A450+A454
+OVERLAY_LBSO_O_011A8	extras		{font:01}ブッチ{nl}「うう…ごめんよぉ、チルちゃん。{nl}でも、こんなところに来てまでもボキ{nl}を噛まないでおくれよぉ」{waitpage}	OVERLAY.GRP/LBSO_O.BIN	11A8	107	hi:A47C+A484
+OVERLAY_LBSO_O_01214	extras		{font:00}{color:03}エンディングが２５個もあって、パズ{nl}ル形式で達成率の絵が完成していくの{nl}がすごく良いと思います。絶対この絵{nl}を完成させてやる！って気になるん{nl}ですよね～。{nl}「ラビッシュ　ブレイズン」も楽しみ{nl}です。{nl}（東京都　川端　みえさん）{nl}	OVERLAY.GRP/LBSO_O.BIN	1214	234	hi:A494+A498
+OVERLAY_LBSO_O_01300	extras		{font:01}チル{nl}「でも、看守のアレもあんまりよねぇ。{nl}あんたもそう思うでしょ、ケロッパ」{nl}ケロッパ{nl}「んもももももー、んもも」{nl}チル{nl}「まあ、あきれた。それじゃあライア{nl}ン二等兵の立場はどうなるのさ？」{nl}ケロッパ{nl}「んも、んーーもももも」{nl}チル{nl}「もういいわ。{nl}これ以上話しても、むだね。交渉決裂{nl}したところで、次のお便り、どうぞ」{waitpage}	OVERLAY.GRP/LBSO_O.BIN	1300	327	hi:A4C0+A4C8
+OVERLAY_LBSO_O_01448	extras		{font:00}{color:03}先日、「ドラゴンナイツ・グロリアス」{nl}を購入しました！　やっと４周目を{nl}クリアしたばかりなので、もっとやり{nl}込んでからお手紙するべきかと思い{nl}ましたが、この感動を早く伝えたかっ{nl}たので、筆をとりました。{nl}このゲームは私にとって、とにかく{nl}感動の嵐でした。まず、旅立ちに{nl}おける養父との別れ。そして、仲間{nl}同士で、かばい、励ましあうシーン。{nl}仲間との新たなる旅立ち…。{nl}例をあげると、きりがないほどです。{nl}キャラクターも、素朴なダイクから{nl}ぶっとんだリリスまで、皆、素敵です。{nl}	OVERLAY.GRP/LBSO_O.BIN	1448	482	hi:A4D8+A4DC
+OVERLAY_LBSO_O_0162C	extras		{font:00}{color:03}実地試験の条件付きクリアというシス{nl}テムも面白いし、それに何より驚いた{nl}のは、筆記試験です。本当にユーザー{nl}が答えるのですね！　ついつい真面目{nl}に勉強してしまい、自分の学生時代を{nl}思い出しました。{nl}今後のシリーズ・ラインナップ中には、{nl}正直、あまり興味の無いジャンルも{nl}あります。ですが私は、全部購入しよ{nl}うと思っています。それくらい、{nl}パンドラボックスさんに期待している{nl}のです。{nl}このシリーズは新しい試みで、何かと{nl}大変でしょうが、いつまでも私たちの{nl}	OVERLAY.GRP/LBSO_O.BIN	162C	462	hi:A504+A508
+OVERLAY_LBSO_O_017FC	extras		{font:00}{color:03}期待にこたえ続けてくれることを{nl}信じています！{nl}（愛知県　太田　幸穂さん）{nl}	OVERLAY.GRP/LBSO_O.BIN	17FC	82	hi:A530+A534
+OVERLAY_LBSO_O_01850	extras		{font:01}山猫先生{nl}「幸穂君、便せん６枚にも渡る熱い{nl}メッセージをありがとう。今度、先生{nl}と明石焼きを食べに行こうね」{nl}チル{nl}「先生、面識のない相手に対してその{nl}台詞は、怪しいです」{nl}ミント{nl}「おう！ナンパか誘拐みたいでドキド{nl}キするぜ！　」{waitpage}	OVERLAY.GRP/LBSO_O.BIN	1850	237	hi:A55C+A564
+OVERLAY_LBSO_O_01940	extras		{font:00}{color:03}“愛するものを守る”　この言葉の{nl}重みを強く感じました。{nl}（愛知県　行友　あいさん）{nl}	OVERLAY.GRP/LBSO_O.BIN	1940	92	hi:A574+A578
+OVERLAY_LBSO_O_019A0	extras		{font:01}ブッチ{nl}「わっ、わっ、また愛知の人だね。{nl}アンケートハガキも愛知の人から{nl}たくさん届いているよ。きっといい{nl}ところなんだろうな。ボキも行って{nl}みたいな」{waitpage}	OVERLAY.GRP/LBSO_O.BIN	19A0	157	hi:A5A0+A5A8
+OVERLAY_LBSO_O_01A40	extras		{font:00}{color:03}なんでビリーがドラゴンナイツになれ{nl}るの？　腹が立つ奴なのに！{nl}（住所・名前未記入）{nl}　{nl}{font:01}{color:07}イタチ男{nl}「お便りには必ず住所と名前を書くん{nl}だよん。」{waitpage}	OVERLAY.GRP/LBSO_O.BIN	1A40	160	hi:A5B8+A5C0
+OVERLAY_LBSO_O_01AE4	extras		{font:00}{color:03}ＤＫＧ日記{nl}１１月１７日（水）{nl}明日はいよいよ発売日じゃないですか。{nl}パンドラホームページも大変な盛り上{nl}がりよう。午後にもなると、ＢＢＳは{nl}書き込みの嵐。大阪じゃあ結構ふつー{nl}にフライング発売しちゃったりするん{nl}ですわ、これが。{nl}予約はしてあるものの、ちょっと遠く{nl}のお店のため、週末にならないと受け{nl}取りにいけない予定。しかも土曜日は{nl}釣りに行く予定も入っているので、{nl}実際に遊べるのは土曜の夜かなー。{nl}来週以降は忙しいので、今週中にやれ{nl}	OVERLAY.GRP/LBSO_O.BIN	1AE4	450	hi:A5D0+A5D4
+OVERLAY_LBSO_O_01CA8	extras		{font:00}{color:03}るだけやるつもり…。{nl}しか～し！　誰かがすでに楽しんでい{nl}るなんて考えると、辛抱たまらんよう{nl}になってしまう自分。夜９時過ぎ、{nl}帰宅途中にゲーム屋に寄ってみるが、{nl}置いてなかった。ま、今日は発売日{nl}ちゃうしね…となんとか自分を説得。{nl}　　　　　　　　　　　　　　{color:07}つづく{waitpage}	OVERLAY.GRP/LBSO_O.BIN	1CA8	279	hi:A5FC+A604
+OVERLAY_LBSO_O_01DC0	extras		{font:00}{color:03}１１月１８日（木）{nl}ついに発売！　朝からソワソワで、{nl}パンドラＢＢＳ更新しまくりの一日。{nl}売れ行き、ものすげーでやんの。{nl}リアルタイムで売り切れ店続出なのが{nl}わかるってスゴイ…。ううっ、早く{nl}土曜日になんないかな…。{nl}そしてまた帰りにゲーム屋に寄って{nl}しまう私。２、３日待つだけなのに{nl}こんなに辛いなんて、近所で予約しな{nl}かったことを大後悔。ついには、{nl}「こんなに待ち遠しくさせるなんて、{nl}パンドラの陰謀？」とさえ思えてきた。{nl}精神崩壊寸前か？　　　　　　{color:07}つづく{waitpage}	OVERLAY.GRP/LBSO_O.BIN	1DC0	473	hi:A614+A61C
+OVERLAY_LBSO_O_01F9C	extras		{font:00}{color:03}１１月１９日（金）{nl}朝イチでパンドラＢＢＳをチェック。{nl}みんな遊んでるなー。あっしも明日に{nl}はお仲間に入れていただけるんでやん{nl}すね。ふふふ、待ってろよ。{nl}で、明日の釣りの集合時間が、午前{nl}１０時に決定。１０時開店と同時に{nl}ソフトを受け取って、電車で３０分。{nl}ギリギリセーフだ。おっけ～い！{nl}明日の徹夜に備えて、今日は早く寝る{nl}のだ。　　　　　　　　{color:07}まだつづく…{waitpage}	OVERLAY.GRP/LBSO_O.BIN	1F9C	373	hi:A62C+A634
+OVERLAY_LBSO_O_02114	extras		{font:00}{color:03}１１月２０日（土）{nl}朝からガンバって開店待ち。シャッ{nl}ターが開く前に横の戸から進入。さっ{nl}そくゲット！　我慢しきれず、電車の{nl}中でパッケージを開いて説明書を読む。{nl}フムフム、特に覚えなきゃならん操作{nl}はないみたい。あとはガンガンやる{nl}だけだ！{nl}釣りの方はというと、結果はイワシ２{nl}匹。しかも全部タチウオのエサにくれ{nl}てやった。…って全然ダメじゃん。{nl}メシ食って帰るともう１０時。魚クサ{nl}イので、とりあえず先にフロ。{nl}じゃじゃ～ん！！{nl}	OVERLAY.GRP/LBSO_O.BIN	2114	440	hi:A644+A648
+OVERLAY_LBSO_O_022D0	extras		{font:00}{color:03}　　　　　　　お待たせしましたー！{nl}それでは始めさせていただきます。{nl}今夜は君を眠らせないからね、我が愛{nl}機よ。スイッチ・オーン！{nl}カタカタ…「このディスクはプレイス{nl}テーション規格のものではありません」{nl}なんじゃそりゃー！！　裏面確認。やっ{nl}ぱり黒い。これがＰＳ規格じゃなかっ{nl}たら何だってんだ、コラ！　リセット{nl}…ダメ。内部のホコリを取る…ダメ。{nl}他のソフトはちゃんと動く。夜中まで{nl}リセットを押し続ける、壊れたロボッ{nl}トのような私。５０回くらいであきら{nl}めて寝る。精神完全崩壊＆半泣き状態。{nl}	OVERLAY.GRP/LBSO_O.BIN	22D0	504	hi:A670+A674
+OVERLAY_LBSO_O_024CC	extras		{font:00}{color:03}　　　　　　　　　　{color:07}やっぱりつづく{waitpage}	OVERLAY.GRP/LBSO_O.BIN	24CC	45	hi:A69C+A6A4
+OVERLAY_LBSO_O_024FC	extras		{font:00}{color:03}１１月２１日（日）{nl}寝起きが良いのが私の最大の長所。{nl}起きるなり状況判断を始める。原因は{nl}多分「本体との相性」である。購入店{nl}に交換を求めてもいいけど、次回入荷{nl}待ちになりそう…ってことは受け取り{nl}は来週…。それじゃあいつになったら{nl}遊べるかわからーん！　という訳で、{nl}「近所で見かけたら買う」と心に決め、{nl}ゲーム屋をハシゴする。が、６軒で{nl}あきらめて、購入店に電話。案の定{nl}入荷待ち。{nl}ふぅ、一件落着。…じゃなーい！！{nl}もう辛抱たまらーん！{nl}	OVERLAY.GRP/LBSO_O.BIN	24FC	450	hi:A6B4+A6B8
+OVERLAY_LBSO_O_026C0	extras		{font:00}{color:03}気が付けばそこは日本橋電気街。{nl}平積みで発見！　迷うことなく２本目{nl}ゲット。急いで帰って遊びましたとさ、{nl}めでたし、めでたし{nl}　　　　　　　…では終らなかった。{nl}２本目セーット！{nl}…「このディスクは…」{nl}　ってお前もか～い！　何故？　他の{nl}ソフトは大丈夫なのに…。１０本買わ{nl}ないと「当たり」が出ないの？　もう{nl}今更あとに引けず、ＰＳ本体買い替え{nl}覚悟でレンズの掃除。すると…！{nl}出ましたパンドラロゴ！{nl}続いて待ちに待ったタイトル画面が！{nl}	OVERLAY.GRP/LBSO_O.BIN	26C0	446	hi:A6E0+A6E4
+OVERLAY_LBSO_O_02880	extras		{font:00}{color:03}　　　　　　　　　　{color:07}もう少しつづく{waitpage}	OVERLAY.GRP/LBSO_O.BIN	2880	45	hi:A70C+A714
+OVERLAY_LBSO_O_028B0	extras		{font:00}{color:03}{color:03}ま、そんな訳で、うちにはＤＫＧが{nl}２枚あります。メモリーカードシール{nl}が使用分と保存分があってうれしいで{nl}すね（泣）。{nl}いやー１９８０円バンザイです。{nl}５０００円くらいのゲームだったら{nl}こんなことしなかったような…。{nl}おかげで、ＢＢＳにて「あと８本買え」{nl}というレスをいただいてしまいました。{nl}ゲームの感想はもうちょっとやり込ん{nl}でからにします。それではー。{nl}（大阪府　大熊猫さん）{nl}	OVERLAY.GRP/LBSO_O.BIN	28B0	393	hi:A724+A728
+OVERLAY_LBSO_O_02A3C	extras		{font:01}{color:07}チル{nl}「まあよくある話ね。{nl}私はＰｌａｙＳｔａｔｉｏｎ本体{nl}３回買い換えたヤツを知ってるけど。{nl}それじゃあ、お便りの紹介はこれで終わり。{nl}言っとくけど今回オチはないわよ。{nl}出張サービスでなんでそこまで{nl}やんなくちゃなんないのさ。{nl}それじゃあ、{nl}『チルちゃん遭難するの巻』を{nl}まだやってない人は、今すぐにやることね」{nl}　{nl}　　　　　　　　　　　　　おしまい{waitpage}	OVERLAY.GRP/LBSO_O.BIN	2A3C	362	hi:A750+A754
+OVERLAY_LBSO_O_02C50	extras		{font:00}『死者の呼ぶ館』には、数秒間{nl}待つと話の展開が変わる選択肢{nl}がいくつか存在します。{nl}以下は、その一覧です。{waitpage}{color:06}■１日目…６個■{color:07}{nl}１　公園で時間のつぶし方を考える時{nl}２　公園で会う女の子に声をかける時{nl}３　無人駅で遠藤に怒鳴られた後{nl}４　森の中で舞子が美沙をバカにした後{nl}５　館の扉の前に立った後{nl}６　一条に佐倉老人の年齢を聞かれた後{waitpage}{color:06}■２日目～３日目朝…４個■{color:07}{nl}７　遠藤が失踪した後、{nl}　　舞子にどこを探すのか聞かれて{nl}８　一人で館の中を探すことになった後{nl}９　夢の中で、人形の名前を思い出す時{nl}１０　勝手に部屋に入って怒っているかと{nl}　　舞子に聞かれた後{waitpage}{color:06}■３日目・昼…６個■{color:07}{nl}１１　舞子と葵のどちらから答えを{nl}　　聞きたいか、舞子に尋ねられた後{nl}１２　佐倉老人の死と、自分が死んでいた{nl}　　かもしれない理由を葵に聞く時{nl}１３　葵の寝顔を見つめている時{nl}１４　佐倉老人の遺体が消えたのを{nl}　　確認した後{nl}１５　館の玄関で危険を察知し、{nl}　　どちらに避けるか迷った時{nl}１６　森の中で拾った人形を見て{waitpage}{color:06}■３日目・開かずの扉の前まで…７個■{color:07}{nl}１７　一条に舞子の居場所を聞かれた時{nl}１８　開かずの間への同行を強要された時{nl}１９　館の中で行けなかった場所を{nl}　　思い出した時{nl}２０　葵が舞子の居場所を答えた後、{nl}　　一条に、開かずの間への同行を{nl}　　迫られた時{nl}２１　開かずの扉を開けるよう強要された時{nl}２２　開かずの扉を開けるよう{nl}　　再度、一条に強要された時{nl}２３　一条が扉に飲み込まれるのを見た後{waitpage}{color:06}■３日目・開かずの扉を開けてから…２個■{color:07}{nl}２４　秘密を知る覚悟があるか、{nl}　　葵に聞かれた後{nl}２５　どんなおぞましい所でも耐えられるか{nl}　　葵に聞かれた後{waitpage}{color:06}■３日目・開かずの間以降…４個■{color:07}{nl}２６　サクラの間で美沙を見つけた後{nl}２７　主人公を締め上げる一条に{nl}　　一瞬の隙が見えた時{nl}２８　約束を守れて喜ぶ葵に、{nl}　　何と声をかけるか迷った時{nl}２９　ミイラを遠藤ではないと否定した後{nl}　　約束を守れて喜ぶ葵に、{nl}　　何と声をかけるか迷った時{nl}{color:04}※２９番の選択肢を選んだ場合、{nl}その後のスタッフロール終了後、タイトル{nl}画面には戻りません。{nl}リセットボタンを押してください。{color:07}{waitpage}	OVERLAY.GRP/LBSO_O.BIN	2C50	1907	hi:AD78+AD80
+OVERLAY_LBSO_O_033C4	extras		神奈川県{nl}三田　遥さん{nl}記念すべき最初の{nl}作品はＶｏｌ．１発売前{nl}に届いたチコ君。{nl}こう見えても実は{nl}泣き虫だったりす{nl}るんだよね、彼。{nl}	OVERLAY.GRP/LBSO_O.BIN	33C4	138	hi:AF04+AF08
+OVERLAY_LBSO_O_035C4	extras		東京都{nl}川端　みえさん{nl}「おねーさんは応{nl}援してるぞっ」て{nl}ダイクと２つしか{nl}違わないじゃない{nl}かー！私はどうな{nl}るんじゃー（爆）。	OVERLAY.GRP/LBSO_O.BIN	35C4	132	-
+OVERLAY_LBSO_O_037C4	extras		東京都{nl}十神　かしすさん{nl}パットに泣かされた{nl}女の子は数知れず。{nl}いろんな意味で（笑）。	OVERLAY.GRP/LBSO_O.BIN	37C4	88	-
+OVERLAY_LBSO_O_039C4	extras		兵庫県{nl}川口　珠苗子さん{nl}エンディング２５種{nl}は、はっきり言っ{nl}て大変です；{nl}Ｖｏｌ．２にあるヒント{nl}集などを参考にして{nl}がんばってみるべし！	OVERLAY.GRP/LBSO_O.BIN	39C4	142	-
+OVERLAY_LBSO_O_03BC4	extras		福岡県{nl}関　典子さん{nl}パットの真相にがっ{nl}くりしたのはあな{nl}ただけじゃない！{nl}「私の中ではパッ{nl}トは永遠にパット{nl}です」…正論です。	OVERLAY.GRP/LBSO_O.BIN	3BC4	132	-
+OVERLAY_LBSO_O_03DC4	extras		大阪府{nl}平山　由香さん{nl}今作のラビッシュ{nl}は楽しんでもらえ{nl}ましたか？これか{nl}らもいろんなジャ{nl}ンルのゲームをリ{nl}リースしますよ♪	OVERLAY.GRP/LBSO_O.BIN	3DC4	130	-
+OVERLAY_LBSO_O_03FC4	extras		東京都{nl}桜沢　佳織子さん{nl}パトルゥィシィア{font:01}ー{font:00}!!{nl}ってダイジョブかー；{nl}また出してね＠	OVERLAY.GRP/LBSO_O.BIN	3FC4	90	-
+OVERLAY_LBSO_O_041C4	extras		愛知県{nl}桐原　要さん{nl}Ｖｏｌ．１の続編は、今{nl}現在制作の予定は{nl}ないんです；でも{nl}きっとシリーズ内{nl}でちょこちょこ出{nl}会えるハズ!! 	OVERLAY.GRP/LBSO_O.BIN	41C4	131	-
+OVERLAY_LBSO_O_043C4	extras		愛知県{nl}桐原　要さん{nl}怖いソフト苦手な{nl}のに予約してくれ{nl}た要さん。「死者の{nl}呼ぶ館」を持って{nl}いると、ラビッシュ{nl}でも楽しい事が＠	OVERLAY.GRP/LBSO_O.BIN	43C4	132	-
+OVERLAY_LBSO_O_045C4	extras		北海道{nl}本宮　夕未さん{nl}ダイク君はねー、{nl}開発当時、主人公{nl}ぽくないって社内{nl}ではサンザンな言{nl}われようだったの{nl}ですよ◇	OVERLAY.GRP/LBSO_O.BIN	45C4	122	-
+OVERLAY_LBSO_O_047C4	extras		北海道{nl}幽身雄さん{nl}おかげさまで、ご{nl}ちゃちる大人気!!{nl}ちるの生活、見て{nl}みたいですか!? {nl}思いっきり期待し{nl}て続報を待て!! 	OVERLAY.GRP/LBSO_O.BIN	47C4	124	-
+OVERLAY_LBSO_O_049C4	extras		東京都{nl}岡崎　天乃さん{nl}この質感が画面に{nl}出るか心配なので{nl}すが…。システム{nl}周りのご意見ご要{nl}望もじゃんじゃん{nl}送って下さいね。	OVERLAY.GRP/LBSO_O.BIN	49C4	130	-
+OVERLAY_LBSO_O_04BC4	extras		北海道{nl}幽身雄さん{nl}ゲーム会社に就職{nl}希望なら、基本は{nl}まず体力！（本当）。{nl}そして根気！当然{nl}常識や礼儀も必要{nl}デス。頑張ってね。	OVERLAY.GRP/LBSO_O.BIN	4BC4	132	-
+OVERLAY_LBSO_O_04DC4	extras		愛知県{nl}加納　そうじさん{nl}池に身を投げて人{nl}間になるってプロッ{nl}トはどこへいった{nl}かなぁー（笑）。{nl}では、また次回お{nl}会いしましょう！	OVERLAY.GRP/LBSO_O.BIN	4DC4	134	-
+OVERLAY_LBSO_O_04FC4	extras		ＮＯＷ　ＬＯＡＤＩＮＧ・・・	OVERLAY.GRP/LBSO_O.BIN	4FC4	28	hi:AFC4+AFC8
+OVERLAY_LBSO_O_05014	extras		Ｑ０１：	OVERLAY.GRP/LBSO_O.BIN	5014	8	hi:B8BC+B8C0
+OVERLAY_LBSO_O_05023	extras		Ｑ０２：	OVERLAY.GRP/LBSO_O.BIN	5023	8	-
+OVERLAY_LBSO_O_05032	extras		Ｑ０３：	OVERLAY.GRP/LBSO_O.BIN	5032	8	-
+OVERLAY_LBSO_O_05041	extras		Ｑ０４：	OVERLAY.GRP/LBSO_O.BIN	5041	8	-
+OVERLAY_LBSO_O_05050	extras		Ｑ０５：	OVERLAY.GRP/LBSO_O.BIN	5050	8	-
+OVERLAY_LBSO_O_0505F	extras		Ｑ０６：	OVERLAY.GRP/LBSO_O.BIN	505F	8	-
+OVERLAY_LBSO_O_0506E	extras		Ｑ０７：	OVERLAY.GRP/LBSO_O.BIN	506E	8	-
+OVERLAY_LBSO_O_0507D	extras		Ｑ０８：	OVERLAY.GRP/LBSO_O.BIN	507D	8	-
+OVERLAY_LBSO_O_0508C	extras		Ｑ０９：	OVERLAY.GRP/LBSO_O.BIN	508C	8	-
+OVERLAY_LBSO_O_0509B	extras		Ｑ１０：	OVERLAY.GRP/LBSO_O.BIN	509B	8	-
+OVERLAY_LBSO_O_050AA	extras		Ｑ１１：	OVERLAY.GRP/LBSO_O.BIN	50AA	8	-
+OVERLAY_LBSO_O_050B9	extras		Ｑ１２：	OVERLAY.GRP/LBSO_O.BIN	50B9	8	-
+OVERLAY_LBSO_O_050C8	extras		Ｑ１３：	OVERLAY.GRP/LBSO_O.BIN	50C8	8	-
+OVERLAY_LBSO_O_050D7	extras		Ｑ１４：	OVERLAY.GRP/LBSO_O.BIN	50D7	8	-
+OVERLAY_LBSO_O_050E6	extras		Ｑ１５：	OVERLAY.GRP/LBSO_O.BIN	50E6	8	-
+OVERLAY_LBSO_O_050F5	extras		Ｑ１６：	OVERLAY.GRP/LBSO_O.BIN	50F5	8	-
+OVERLAY_LBSO_O_05104	extras		Ｑ１７：	OVERLAY.GRP/LBSO_O.BIN	5104	8	-
+OVERLAY_LBSO_O_05113	extras		Ｑ１８：	OVERLAY.GRP/LBSO_O.BIN	5113	8	-
+OVERLAY_LBSO_O_05122	extras		Ｑ１９：	OVERLAY.GRP/LBSO_O.BIN	5122	8	-
+OVERLAY_LBSO_O_05131	extras		Ｑ２０：	OVERLAY.GRP/LBSO_O.BIN	5131	8	-
+OVERLAY_LBSO_O_05140	extras		Ｑ２１：	OVERLAY.GRP/LBSO_O.BIN	5140	8	-
+OVERLAY_LBSO_O_0514F	extras		Ｑ２２：	OVERLAY.GRP/LBSO_O.BIN	514F	8	-
+OVERLAY_LBSO_O_0515E	extras		Ｑ２３：	OVERLAY.GRP/LBSO_O.BIN	515E	8	-
+OVERLAY_LBSO_O_0516D	extras		Ｑ２４：	OVERLAY.GRP/LBSO_O.BIN	516D	8	-
+OVERLAY_LBSO_O_0517C	extras		Ｑ２５：	OVERLAY.GRP/LBSO_O.BIN	517C	8	-
+OVERLAY_LBSO_O_0518B	extras		Ｑ２６：	OVERLAY.GRP/LBSO_O.BIN	518B	8	-
+OVERLAY_LBSO_O_0519A	extras		Ｑ２７：	OVERLAY.GRP/LBSO_O.BIN	519A	8	-
+OVERLAY_LBSO_O_051A9	extras		Ｑ２８：	OVERLAY.GRP/LBSO_O.BIN	51A9	8	-
+OVERLAY_LBSO_O_051B8	extras		Ｑ２９：	OVERLAY.GRP/LBSO_O.BIN	51B8	8	-
+OVERLAY_LBSO_O_051C7	extras		Ｑ３０：	OVERLAY.GRP/LBSO_O.BIN	51C7	8	-
+OVERLAY_LBSO_O_051D6	extras		Ｑ３１：	OVERLAY.GRP/LBSO_O.BIN	51D6	8	-
+OVERLAY_LBSO_O_051E5	extras		Ｑ３２：	OVERLAY.GRP/LBSO_O.BIN	51E5	8	-
+OVERLAY_LBSO_O_051F4	extras		Ｑ３３：	OVERLAY.GRP/LBSO_O.BIN	51F4	8	-
+OVERLAY_LBSO_O_05203	extras		Ｑ３４：	OVERLAY.GRP/LBSO_O.BIN	5203	8	-
+OVERLAY_LBSO_O_05212	extras		Ｑ３５：	OVERLAY.GRP/LBSO_O.BIN	5212	8	-
+OVERLAY_LBSO_O_05221	extras		Ｑ３６：	OVERLAY.GRP/LBSO_O.BIN	5221	8	-
+OVERLAY_LBSO_O_05230	extras		Ｑ３７：	OVERLAY.GRP/LBSO_O.BIN	5230	8	-
+OVERLAY_LBSO_O_0523F	extras		Ｑ３８：	OVERLAY.GRP/LBSO_O.BIN	523F	8	-
+OVERLAY_LBSO_O_0524E	extras		Ｑ３９：	OVERLAY.GRP/LBSO_O.BIN	524E	8	-
+OVERLAY_LBSO_O_0525D	extras		Ｑ４０：	OVERLAY.GRP/LBSO_O.BIN	525D	8	-
+OVERLAY_LBSO_O_0526C	extras		Ｑ４１：	OVERLAY.GRP/LBSO_O.BIN	526C	8	-
+OVERLAY_LBSO_O_0527B	extras		Ｑ４２：	OVERLAY.GRP/LBSO_O.BIN	527B	8	-
+OVERLAY_LBSO_O_0528A	extras		Ｑ４３：	OVERLAY.GRP/LBSO_O.BIN	528A	8	-
+OVERLAY_LBSO_O_05299	extras		Ｑ４４：	OVERLAY.GRP/LBSO_O.BIN	5299	8	-
+OVERLAY_LBSO_O_052A8	extras		Ｑ４５：	OVERLAY.GRP/LBSO_O.BIN	52A8	8	-
+OVERLAY_LBSO_O_052B7	extras		Ｑ４６：	OVERLAY.GRP/LBSO_O.BIN	52B7	8	-
+OVERLAY_LBSO_O_052C6	extras		Ｑ４７：	OVERLAY.GRP/LBSO_O.BIN	52C6	8	-
+OVERLAY_LBSO_O_052D5	extras		Ｑ４８：	OVERLAY.GRP/LBSO_O.BIN	52D5	8	-
+OVERLAY_LBSO_O_052E4	extras		Ｑ４９：	OVERLAY.GRP/LBSO_O.BIN	52E4	8	-
+OVERLAY_LBSO_O_052F3	extras		Ｑ５０：	OVERLAY.GRP/LBSO_O.BIN	52F3	8	-
+OVERLAY_LBSO_O_05302	extras		{color:05}Ｑ０１：	OVERLAY.GRP/LBSO_O.BIN	5302	11	-
+OVERLAY_LBSO_O_05311	extras		{color:05}Ｑ０２：	OVERLAY.GRP/LBSO_O.BIN	5311	11	-
+OVERLAY_LBSO_O_05320	extras		{color:05}Ｑ０３：	OVERLAY.GRP/LBSO_O.BIN	5320	11	-
+OVERLAY_LBSO_O_0532F	extras		{color:05}Ｑ０４：	OVERLAY.GRP/LBSO_O.BIN	532F	11	-
+OVERLAY_LBSO_O_0533E	extras		{color:05}Ｑ０５：	OVERLAY.GRP/LBSO_O.BIN	533E	11	-
+OVERLAY_LBSO_O_0534D	extras		{color:05}Ｑ０６：	OVERLAY.GRP/LBSO_O.BIN	534D	11	-
+OVERLAY_LBSO_O_0535C	extras		{color:05}Ｑ０７：	OVERLAY.GRP/LBSO_O.BIN	535C	11	-
+OVERLAY_LBSO_O_0536B	extras		{color:05}Ｑ０８：	OVERLAY.GRP/LBSO_O.BIN	536B	11	-
+OVERLAY_LBSO_O_0537A	extras		{color:05}Ｑ０９：	OVERLAY.GRP/LBSO_O.BIN	537A	11	-
+OVERLAY_LBSO_O_05389	extras		{color:05}Ｑ１０：	OVERLAY.GRP/LBSO_O.BIN	5389	11	-
+OVERLAY_LBSO_O_05398	extras		{color:05}Ｑ１１：	OVERLAY.GRP/LBSO_O.BIN	5398	11	-
+OVERLAY_LBSO_O_053A7	extras		{color:05}Ｑ１２：	OVERLAY.GRP/LBSO_O.BIN	53A7	11	-
+OVERLAY_LBSO_O_053B6	extras		{color:05}Ｑ１３：	OVERLAY.GRP/LBSO_O.BIN	53B6	11	-
+OVERLAY_LBSO_O_053C5	extras		{color:05}Ｑ１４：	OVERLAY.GRP/LBSO_O.BIN	53C5	11	-
+OVERLAY_LBSO_O_053D4	extras		{color:05}Ｑ１５：	OVERLAY.GRP/LBSO_O.BIN	53D4	11	-
+OVERLAY_LBSO_O_053E3	extras		{color:05}Ｑ１６：	OVERLAY.GRP/LBSO_O.BIN	53E3	11	-
+OVERLAY_LBSO_O_053F2	extras		{color:05}Ｑ１７：	OVERLAY.GRP/LBSO_O.BIN	53F2	11	-
+OVERLAY_LBSO_O_05401	extras		{color:05}Ｑ１８：	OVERLAY.GRP/LBSO_O.BIN	5401	11	-
+OVERLAY_LBSO_O_05410	extras		{color:05}Ｑ１９：	OVERLAY.GRP/LBSO_O.BIN	5410	11	-
+OVERLAY_LBSO_O_0541F	extras		{color:05}Ｑ２０：	OVERLAY.GRP/LBSO_O.BIN	541F	11	-
+OVERLAY_LBSO_O_0542E	extras		{color:05}Ｑ２１：	OVERLAY.GRP/LBSO_O.BIN	542E	11	-
+OVERLAY_LBSO_O_0543D	extras		{color:05}Ｑ２２：	OVERLAY.GRP/LBSO_O.BIN	543D	11	-
+OVERLAY_LBSO_O_0544C	extras		{color:05}Ｑ２３：	OVERLAY.GRP/LBSO_O.BIN	544C	11	-
+OVERLAY_LBSO_O_0545B	extras		{color:05}Ｑ２４：	OVERLAY.GRP/LBSO_O.BIN	545B	11	-
+OVERLAY_LBSO_O_0546A	extras		{color:05}Ｑ２５：	OVERLAY.GRP/LBSO_O.BIN	546A	11	-
+OVERLAY_LBSO_O_05479	extras		{color:05}Ｑ２６：	OVERLAY.GRP/LBSO_O.BIN	5479	11	-
+OVERLAY_LBSO_O_05488	extras		{color:05}Ｑ２７：	OVERLAY.GRP/LBSO_O.BIN	5488	11	-
+OVERLAY_LBSO_O_05497	extras		{color:05}Ｑ２８：	OVERLAY.GRP/LBSO_O.BIN	5497	11	-
+OVERLAY_LBSO_O_054A6	extras		{color:05}Ｑ２９：	OVERLAY.GRP/LBSO_O.BIN	54A6	11	-
+OVERLAY_LBSO_O_054B5	extras		{color:05}Ｑ３０：	OVERLAY.GRP/LBSO_O.BIN	54B5	11	-
+OVERLAY_LBSO_O_054C4	extras		{color:05}Ｑ３１：	OVERLAY.GRP/LBSO_O.BIN	54C4	11	-
+OVERLAY_LBSO_O_054D3	extras		{color:05}Ｑ３２：	OVERLAY.GRP/LBSO_O.BIN	54D3	11	-
+OVERLAY_LBSO_O_054E2	extras		{color:05}Ｑ３３：	OVERLAY.GRP/LBSO_O.BIN	54E2	11	-
+OVERLAY_LBSO_O_054F1	extras		{color:05}Ｑ３４：	OVERLAY.GRP/LBSO_O.BIN	54F1	11	-
+OVERLAY_LBSO_O_05500	extras		{color:05}Ｑ３５：	OVERLAY.GRP/LBSO_O.BIN	5500	11	-
+OVERLAY_LBSO_O_0550F	extras		{color:05}Ｑ３６：	OVERLAY.GRP/LBSO_O.BIN	550F	11	-
+OVERLAY_LBSO_O_0551E	extras		{color:05}Ｑ３７：	OVERLAY.GRP/LBSO_O.BIN	551E	11	-
+OVERLAY_LBSO_O_0552D	extras		{color:05}Ｑ３８：	OVERLAY.GRP/LBSO_O.BIN	552D	11	-
+OVERLAY_LBSO_O_0553C	extras		{color:05}Ｑ３９：	OVERLAY.GRP/LBSO_O.BIN	553C	11	-
+OVERLAY_LBSO_O_0554B	extras		{color:05}Ｑ４０：	OVERLAY.GRP/LBSO_O.BIN	554B	11	-
+OVERLAY_LBSO_O_0555A	extras		{color:05}Ｑ４１：	OVERLAY.GRP/LBSO_O.BIN	555A	11	-
+OVERLAY_LBSO_O_05569	extras		{color:05}Ｑ４２：	OVERLAY.GRP/LBSO_O.BIN	5569	11	-
+OVERLAY_LBSO_O_05578	extras		{color:05}Ｑ４３：	OVERLAY.GRP/LBSO_O.BIN	5578	11	-
+OVERLAY_LBSO_O_05587	extras		{color:05}Ｑ４４：	OVERLAY.GRP/LBSO_O.BIN	5587	11	-
+OVERLAY_LBSO_O_05596	extras		{color:05}Ｑ４５：	OVERLAY.GRP/LBSO_O.BIN	5596	11	-
+OVERLAY_LBSO_O_055A5	extras		{color:05}Ｑ４６：	OVERLAY.GRP/LBSO_O.BIN	55A5	11	-
+OVERLAY_LBSO_O_055B4	extras		{color:05}Ｑ４７：	OVERLAY.GRP/LBSO_O.BIN	55B4	11	-
+OVERLAY_LBSO_O_055C3	extras		{color:05}Ｑ４８：	OVERLAY.GRP/LBSO_O.BIN	55C3	11	-
+OVERLAY_LBSO_O_055D2	extras		{color:05}Ｑ４９：	OVERLAY.GRP/LBSO_O.BIN	55D2	11	-
+OVERLAY_LBSO_O_055E1	extras		{color:05}Ｑ５０：	OVERLAY.GRP/LBSO_O.BIN	55E1	11	-
+OVERLAY_LBSO_O_05F48	extras		ＱＵＥＳＴＩＯＮ	OVERLAY.GRP/LBSO_O.BIN	5F48	16	hi:C450+C454
+OVERLAY_LBSO_O_05F5C	extras		ＡＮＳＷＥＲ	OVERLAY.GRP/LBSO_O.BIN	5F5C	12	hi:C484+C488
+OVERLAY_LBSO_O_05F6C	extras		{color:04}○{color:07}：次の質問　{color:05}□{color:07}：最後の質問　{color:01}×{color:07}：戻る	OVERLAY.GRP/LBSO_O.BIN	5F6C	56	hi:C704+C708
+OVERLAY_LBSO_O_05FA8	extras		{color:04}○{color:07}：最初の質問　{color:05}□{color:07}：前の質問　{color:01}×{color:07}：戻る	OVERLAY.GRP/LBSO_O.BIN	5FA8	56	hi:C73C+C740
+OVERLAY_LBSO_O_05FE4	extras		{color:04}○{color:07}：次の質問　{color:05}□{color:07}：前の質問　{color:01}×{color:07}：戻る	OVERLAY.GRP/LBSO_O.BIN	5FE4	54	hi:C778+C77C
+OVERLAY_MOVE2D_0001C	error		　	OVERLAY.GRP/MOVE2D.BIN	1C	2	hi:2308+230C
+OVERLAY_MOVE2D_00020	error		１・戦闘突入エフェクト用メモリの獲得に失敗しました。	OVERLAY.GRP/MOVE2D.BIN	20	52	hi:24B0+24B8
+OVERLAY_NAME_00D9C	grid		アイウエオ　マミムメモ　ガギグゲゴ　ＡＢＣＤＥＦ{nl}	OVERLAY.GRP/NAME.BIN	D9C	50	hi:B10+B14,ptr:D84
+OVERLAY_NAME_00DCE	grid		カキクケコ　ヤユヨ　　　ザジズゼゾ　ＧＨＩＪＫＬ{nl}	OVERLAY.GRP/NAME.BIN	DCE	50	ptr:D88
+OVERLAY_NAME_00E00	grid		サシスセソ　ラリルレロ　ダヂヅデド　ＭＮＯＰＱＲ{nl}	OVERLAY.GRP/NAME.BIN	E00	50	ptr:D8C
+OVERLAY_NAME_00E32	grid		タチツテト　ワヲン　　　バビブベボ　ＳＴＵＶＷＸ{nl}	OVERLAY.GRP/NAME.BIN	E32	50	ptr:D90
+OVERLAY_NAME_00E64	grid		ナニヌネノ　ァィゥェォ　パピプペポ　ＹＺ０１２３{nl}	OVERLAY.GRP/NAME.BIN	E64	50	ptr:D94
+OVERLAY_NAME_00E96	grid		ハヒフヘホ　ャュョッー　！？!?・　　４５６７８９{nl}	OVERLAY.GRP/NAME.BIN	E96	50	ptr:D98
+OVERLAY_NAME_00EC9	entry		{clear}{xy:0004}＿＿＿＿＿＿＿＿{xy:5A04}＿＿＿＿＿＿＿＿{xy:0000}{str}{xy:5A00}{str}	OVERLAY.GRP/NAME.BIN	EC9	54	hi:A10+A14
+OVERLAY_NAME_00F00	entry		{clear}{xy:0004}＿＿＿＿＿＿＿＿{xy:0000}{str}	OVERLAY.GRP/NAME.BIN	F00	28	hi:A58+A5C
+OVERLAY_NAME_00F1D	entry		無効な名前です。再入力してください。	OVERLAY.GRP/NAME.BIN	F1D	36	hi:31C+320
+OVERLAY_NAME_00F42	entry		よろしいですか？　{color:04}○{color:07}：はい　　{color:01}×{color:07}：いいえ	OVERLAY.GRP/NAME.BIN	F42	52	hi:370+374
+OVERLAY_NAME_00F77	entry		{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：挿入　{color:05}□{color:07}：削除{nl}{spacing:FF}ＳＴＡＲＴ{spacing:00}：決定　Ｌ１＆Ｒ１：カーソル	OVERLAY.GRP/NAME.BIN	F77	108	hi:BBC+BC0
+OVERLAY_NAME_01014	names		アル	OVERLAY.GRP/NAME.BIN	1014	4	hi:2A0+2A4
+OVERLAY_RECALL_0044C	error		パックデータが読み切れないほど大きいか、存在しません。Init_Goods	OVERLAY.GRP/RECALL.BIN	44C	64	hi:3650+3658

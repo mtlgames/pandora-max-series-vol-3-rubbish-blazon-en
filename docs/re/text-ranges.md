@@ -1,6 +1,6 @@
 # Text Ranges & Pointer Formats
 
-Complete inventory of all text-bearing files and pointer formats on the disc.
+Recon inventory. Use [the extraction results](extraction.md) and `tools/text_ranges.py` for exact boundaries, counts and the sections discovered after recon. Overlay counts below were estimates from byte runs.
 
 ## 1. Compiled script `.DAT` files — **verified**
 
@@ -9,8 +9,8 @@ Used across the entire story, maps, world map, shops, quizzes, minigames, staff 
 | Archive | Script `.DAT` files | Notes |
 |---|---|---|
 | `SYSD.GRP` | 68 `.DAT` files | `MAIN.DAT`, `STAFF.DAT`, `RU01_00–05`, `RU02–04_*`, `RD_0–9_*`, `TI01–05_*`, `TOWN.DAT`, `SHOP.DAT`, `QUIZ.DAT`, `TAIDAN.DAT`, `OUTSTORY.DAT`, `ENDING.DAT`, `CATCH_Y.DAT`, `CATCH_G.DAT`, `CA00_00.DAT`, `SISYA_Y.DAT`, `KAREIRU.DAT`, `BT_ITEM.DAT`, `DEC.DAT`, `DBGMENU.DAT`, `JIKKEN.DAT`, `FUNC*.DAT`, `KYARA.DAT` |
-| `DSYSD.GRP` | ~192 `.DAT` files | All 2D field/dungeon map scripts (`MF*.DAT`), `MFLOAD.DAT`, `BT_ITEM.DAT`, `2DENEMY.DAT` (small 16–160 B `.DAT` files like `RUN*.DAT`/`WALK*.DAT`/`GIRL_*.DAT` are sprite animation tables, not scripts) |
-| `PACK.GRP` | 190 `MF*.DAT` inside `MF*.PCK` | **100% byte-identical copies** of `DSYSD.GRP` map scripts — must stay in sync |
+| `DSYSD.GRP` | 194 `.DAT` files | Field and dungeon scripts, `NE035.DAT`, `MFLOAD.DAT`, `BT_ITEM.DAT`, `2DENEMY.DAT`. Small `RUN*.DAT`/`WALK*.DAT`/`GIRL_*.DAT` files are sprite animation tables. |
+| `PACK.GRP` | 191 scripts | 190 `MF*` scripts and `NE035.DAT`. Use the copy map, as pack and member names sometimes differ. |
 | `WORLDD.GRP` | 4 `.DAT` files | `KAREIRU.DAT`, `TARTA.DAT`, `SETIMA.DAT`, `IFUREE.DAT` |
 | `RUTALK.GRP` | 1 `.DAT` file | `TALK.DAT` (developer roundtable / Zadankai bonus) |
 | `CATCH_Y.GRP` | 1 `.DAT` file | `CATCH_Y.DAT` (Vol. 4 Catch teaser script) |
@@ -21,7 +21,7 @@ Used across the entire story, maps, world map, shops, quizzes, minigames, staff 
 - `0x00`: `u32 tail_off` — byte offset to the label table at the end of the file. Always satisfies `(file_size - tail_off - 4) % 32 == 0`.
 - `0x04..0x0F`: 12 bytes of uninitialized compiler padding (ignore; preserve on roundtrip).
 - `0x10..string_pool_start`: VM bytecode. **Every string reference is opcode `0x03` followed by a little-endian `u32 abs_file_offset`** pointing directly into the string pool (verified 100% coverage on `BT_ITEM.DAT`, e.g. `0x3F64`–`0x4028`).
-  - Note: `SYSD.GRP/DEC.DAT` (in-game dictionary descriptions) uses `FF FF 03 <u32 abs_file_offset>` entries and has an empty label table (`tail_off = size - 4`).
+  - Some `03` operands target shared bytecode, including after the final label. `SYSD.GRP/DEC.DAT` (dictionary descriptions) uses `FF FF 03 <u32 abs_file_offset>` entries and has an empty label table (`tail_off = size - 4`).
 - `string_pool_start..tail_off`: NUL-terminated (usually 4-byte `00 00 00 00` padded) Shift-JIS strings mixed with asset path strings (`\RUGRAPH.GRP\...`, `\RUSOUND.GRP\...`, label names) — **never translate asset paths or label names!**
 - `tail_off..file_size-4`: label table of 32-byte records (`char name[24]`, `u16 f0`, `u16 f1`, `u32 bytecode_off`), terminated by `u32 0` at EOF.
 - **Relocation:** Appending/rebuilding the string pool before `tail_off` and updating `u32[0]` (`tail_off`) + every `0x03 <u32>` pointer gives unlimited text space per script (bounded only by RAM load buffer size — check buffer cap in Phase 5).
@@ -33,7 +33,7 @@ Used across the entire story, maps, world map, shops, quizzes, minigames, staff 
 | `0x80010054..0x80010C94` | Character names (`0x80010324..`), default hero name `アルフレッド`/`カタルーシ` (`0x8001045C`/`0x80010450`), system & fatal error messages | Direct `u32` pointers (e.g. `0x80076878` name table) + MIPS `lui`/`addiu` refs |
 | `0x80021CC0..0x80021D81` | Short table (`雪のうさぎ`..) | Direct `u32` ptr table at `0x80021C54` |
 | `0x800229F7..0x80022EDF` | Convert / Memory Card / system prompts (`はい`, `いいえ`, etc.) | MIPS `lui`/`addiu` refs |
-| `0x80022FB8..0x8002CCB3` | **Items, weapons, armor, accessories, skills, spells, monsters & descriptions** (~2,300 strings!) | Self-relocating relative `u32` offset tables (`0x80022FB8`, `0x80027634`, `0x800294C8`, `0x80029BA8`, `0x8002AE28`, `0x8002C764`), converted to RAM pointers at boot by `0x80022EE0` |
+| `0x80022FB8..0x8002CCB3` | Equipment, skills, spells, items and descriptions (798 nonempty records) | Two RAM directories at `0x80022FB8` and `0x8002AE28` plus a standalone table at `0x8002C764`. Relative offsets include a stripped 16-byte header. |
 | `0x8006C0B2..0x8006C98F` | CD-swap / Music CD synthesis / system UI strings | MIPS `lui`/`addiu` refs |
 
 ## 3. Code overlays (`OVERLAY.GRP`, loaded at `0x801DE4B0`) — **verified**
@@ -54,17 +54,17 @@ Used across the entire story, maps, world map, shops, quizzes, minigames, staff 
 
 ## 4. Other text files — **verified**
 
-- `SYSD.GRP/TITLE.TXT` (`2,447` B, copy in `DATA.GRP/TABLE.PCK`): CRLF-delimited Shift-JIS chapter/event titles (137 lines, used for save/recall list).
-- `SYSD.GRP/LABEL.TXT` (`1,931` B, copy in `DATA.GRP/TABLE.PCK`): internal script jump labels (keep labels intact, verify if any Japanese label names are displayed or only used for lookup!).
-- `SYSD.GRP/ENEMYDAT.TXT` (`2,452` B): CSV `id,ShiftJIS_name,params...` (78 monsters, loaded by `DIC.BIN`).
-- `SYSDATA.GRP/SL_NAME2.BIN` (`1,428` B): `u32 size`, `u32` offset table at `0x10..` -> NUL-terminated Shift-JIS save-slot chapter/location names (35 strings, note: Vol. 2 / Shisha save labels for Convert screen!).
+- `SYSD.GRP/TITLE.TXT` (`2,447` B, copy in `DATA.GRP/TABLE.PCK`): 159 nonempty chapter/event titles for save/recall.
+- `SYSD.GRP/LABEL.TXT` (`1,931` B, copy in `DATA.GRP/TABLE.PCK`): 214 internal script jump labels. Keep intact.
+- `SYSD.GRP/ENEMYDAT.TXT` (`2,452` B): CSV `id,ShiftJIS_name,params...` (84 records, loaded by `DIC.BIN`).
+- `SYSDATA.GRP/SL_NAME2.BIN` (`1,428` B): `u32 size`, `u32` offset table at `0x10..` -> 52 NUL-terminated Shift-JIS save-slot chapter/location names for the Vol. 2 Convert screen.
 - `SYSD.GRP/SUKI2.BIN` (`302,391` B) & `SYSD.GRP/ED.BIN` (`301,877` B): timed karaoke/lyrics files (`u32 xa_name_off` at `0x00`, timestamp/offset header at `0x04..0x170`/`0x1C0`, Shift-JIS lyrics with `01 08`/`01 07`/`02 0D` control codes; references `ending.xad\sukifull.xa` and `ending.xad\edfull.xa`).
 - `LBSO.BIN`: `Q01–Q50.DAT` & `A01–A50.DAT` (single-string `APS_TEXT` / `u32 end_off` + `u32 str_off=0x14` Q&A files loaded by `LBSO_O.BIN`), plus `QDAT.DAT` (50 × 50 B fixed) and `ADAT.DAT` (50 × 230 B fixed).
 - `LBSS.BIN`: `DKG01–30.DAT`, `RB01–68.DAT`, `YAKATA01–18.DAT` (single-string `APS_TEXT` gallery commentary files), plus `DDAT.DAT` (30 × 350 B), `SDAT.DAT` (18 × 350 B), `RDAT.DAT` (68 × 350 B).
 
 ## 5. Built-in debug menu (head start for Phase 2) — **verified**
 
-`SYSD.GRP/DBGMENU.DAT` (`24,204` bytes, 153 labels, 254 strings) is a full developer debug menu still on the retail disc! It includes:
+`SYSD.GRP/DBGMENU.DAT` (`24,204` bytes, 153 labels, 127 text rows) is the developer debug menu on the retail disc. Its options include
 - `デバックジャンプ` (chapter/scene jump to `RU01_00–05`, `RD_1_11`, `RD_1_12`, etc. across Chapters 1–4);
 - `いろいろフラグ立て` (story flag toggles);
 - `街に行こう` (town warps);

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract (not started). Last build was the unpatched identity image on 2026-12-31.
+- **Phase:** 5. Engine spike and marker build (not started). Last build was the unpatched identity image on 2026-12-31.
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -22,7 +22,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/build.py --identity` rebuilt 34 archives, 208 nested bundles and 8 representative LZ streams, then compared the mastered BIN byte for byte with the dump. SHA-1 `04ec209d2cf6bddea46553bb8ade154843ec6af2`. Cold boot reached the title at frame 2400 (`work/qa/identity/final.png`).
     - The extended `--identity --all-lz` run also passed for all 2,703 known LZ streams (1,783 distinct), including every tile of type 2 DIV files. Type 1 DIV files pass through unchanged. `python -X utf8 tools/check.py` passed all 16 tests.
     - Reuse `tools/archives.py` for sector archives and DATALINKER bundles (index by directory position because names repeat), and `tools/pandora_lz.py` for EXE, overlay and graphics streams. See `docs/re/archives.md` and `docs/re/compression.md`.
-- **Next:** phase 4 (Extract). Use `docs/re/text-ranges.md` and `docs/re/text-engine.md` to inventory the full text ranges, account for duplicate copies and verify byte-exact string roundtrips and coverage. Record the extraction check in `docs/status.json`.
+  - **Phase 4 (Extract):**
+    - `python -X utf8 tools/extract.py --check` passed against the original BIN. 38,457 text rows across 12 UTF-8 TSVs in `script/`, 175,317 data records in `work/extract/data.tsv`, 494 distinct sources at 717 locations. All 213,774 records roundtrip. `python -X utf8 tools/check.py` passed 20 tests.
+    - See [extraction notes](re/extraction.md), [copy map](re/text-copies.tsv) and [source coverage](re/text-coverage.tsv). The additional scan of 3,978 distinct assets found only graphics and animation coincidences. No English has been inserted.
+    - The TSV viewer now encodes named controls and splits at wait+newline for stills. Cold boot of the identity image displayed six RU01_00 rows in seven shots, inspected in `work/qa/extraction_pages/viewer_sheet.png`.
+- **Next:** phase 5. Set the phase check, test the VWF and encoding choices, measure box widths and loader capacities, and boot a marker build. Use `docs/re/extraction.md` for pointer bases, internal targets and fixed fields. Recheck which rows actually display, especially the bonus tables and debug text. Confirm symbol mappings such as `＠` (a heart in the dialogue font). Run the skill's `boxes.py` width gate before translation.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.

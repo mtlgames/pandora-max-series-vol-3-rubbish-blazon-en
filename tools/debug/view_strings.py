@@ -3,7 +3,7 @@
     python -X utf8 tools/debug/view_strings.py --rom build/rubbish_blazon_en.cue --out work/qa/viewer_demo
            --dat SYSD.GRP/RU01_00.DAT --limit 12 --sheet
     python -X utf8 tools/debug/view_strings.py --rom build/rubbish_blazon_en.cue --out work/qa/viewer_tsv
-           --tsv script/ch1.tsv --col en --limit 20 --sheet
+           --tsv script/sysd.tsv --col jp --start 5576 --limit 6 --sheet
 
 Generates a Lua table of {id, raw} entries, runs PCSX-Redux with tools/debug/string_viewer.lua (--debugger),
 logs "TEXT <id>" for textcover.py, and optionally builds a cropped 2x dialogue-box contact sheet via sheet.py.
@@ -17,6 +17,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 RUBBISH = ROOT / "work/disc/tree/RUBBISH"
+sys.path.append(str(HERE.parent))
+from text_sources import JP  # noqa: E402
 
 
 def parse_grp_member(grp_name: str, member: str) -> bytes:
@@ -108,8 +110,8 @@ def load_from_tsv(path: Path, id_col: str, text_col: str, start: int, limit: int
         tx = cols[i_tx] if i_tx < len(cols) else ""
         if not tx:
             continue
-        # Allow hex escapes \xNN or raw UTF-8 encoded to Shift-JIS
-        raw = tx.replace("\\n", "\x01\x07").encode("cp932", "replace")
+        # Extracted rows use named controls, including zero-valued arguments.
+        raw = JP.encode(tx.replace("\\n", "{nl}"))
         rows.append((sid, raw))
     return rows[start : start + limit] if limit > 0 else rows[start:]
 

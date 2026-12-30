@@ -54,7 +54,7 @@ The engine bundles preloaded copies of scripts, overlays, fonts, and UI textures
 | `LBSM_O.LZ` (main menu overlay) | `OVERLAY.GRP` and `SYSD.GRP/BOOT.PCK` | **100% identical** |
 | `MAIN.DAT` | `SYSD.GRP` and `SYSD.GRP/BOOT.PCK` | **100% identical** |
 | `filelist.txt`, `label.txt`, `title.txt` | `SYSD.GRP` and `DATA.GRP/TABLE.PCK` | **100% identical** |
-| `CATCH_Y.DAT` | `SYSD.GRP` and `CATCH_Y.GRP` | Verify in Phase 4 (same size `0x7D38`) |
+| `CATCH_Y.DAT` | `SYSD.GRP` and `CATCH_Y.GRP` | Same size `0x7D38` but 1,052 differing bytes. Patch separately. |
 | `BT_ITEM.DAT` | `SYSD.GRP` (`0x5414`) and `DSYSD.GRP` (`0x54A8`) | **Differs** — patch both |
 | `KAREIRU.DAT` | `SYSD.GRP` (`0x8244`) and `WORLDD.GRP` (`0x8314`) | **Differs** — patch both |
 | `RBFONT.BIN` | `FONT.GRP` (`120,228` B) and `LBSC/LBSE/LBSG/LBSM/LBSO/LBSS.BIN` (`119,240` B each) | **Differs** between `FONT.GRP` and `LBS*.BIN` (the 6 `LBS*` copies are identical to each other) — patch all 7 |
@@ -66,5 +66,5 @@ The engine bundles preloaded copies of scripts, overlays, fonts, and UI textures
 | `Window04/05/07.DIV`, `ber01/02.DIV` | `SYSG.GRP` and `SYSD.GRP/SHOP.PCK` | Patch both |
 | `WMWIN00–10.DIV`, `WMISTART.DIV` | `RUWGRAPH.GRP` and `WORLDD.GRP/KAREIRU.PCK` | Patch both |
 | `Ymoji00–24.DIV`, `Yyokoku*.DIV`, `sishalg.DIV` | `SYSD.GRP/SISYA00–02.PCK` and `SIGRAPHY.GRP` | Patch both |
-| `QDAT.DAT`/`ADAT.DAT` vs `Q01–50.DAT`/`A01–50.DAT` | `LBSO.BIN` | `LBSO_O.BIN` loads `A01–50.DAT` / `Q01–50.DAT`; verify whether `QDAT`/`ADAT` are unused or also loaded |
-| `DDAT/SDAT/RDAT.DAT` vs `DKG*/RB*/YAKATA*.DAT` | `LBSS.BIN` | Verify in Phase 4 which set `LBSG_O.BIN` / gallery loads |
+| `QDAT.DAT`/`ADAT.DAT` vs `Q01–50.DAT`/`A01–50.DAT` | `LBSO.BIN` | The numbered paths occur in `LBSO_O.BIN`. No literal path for either aggregate. Both formats extracted. |
+| `DDAT/SDAT/RDAT.DAT` vs `DKG*/RB*/YAKATA*.DAT` | `LBSS.BIN` | `LBSG_O.BIN` references both sets. See [extraction](extraction.md) before editing either. |

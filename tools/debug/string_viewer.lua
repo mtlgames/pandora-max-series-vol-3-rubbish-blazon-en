@@ -72,14 +72,15 @@ local function split_pages(raw)
     elseif b >= 1 and b <= 0x20 then
       local clen = b + 1
       local sub = (i + 1 <= len) and raw:byte(i + 1) or 0
-      if b == 1 and (sub == 0x06 or sub == 0x08) then
+      -- Treat wait+newline as a page boundary in stills. The running
+      -- game scrolls after the wait, hiding the first line in a final shot.
+      if b == 1 and (sub == 0x05 or sub == 0x06 or sub == 0x08) then
         if #cur > 0 then
           pages[#pages + 1] = table.concat(cur)
           cur = {}
         end
-      elseif b == 1 and (sub == 0x05 or sub == 0x09 or sub == 0x0B) then
-        -- wait+newline -> plain newline (01 07) in viewer so single-pass renders the full page
-        if sub == 0x05 then cur[#cur + 1] = "\x01\x07" end
+      elseif b == 1 and (sub == 0x09 or sub == 0x0B) then
+        -- Skip timing-only waits.
       elseif b == 2 and sub == 0x0E then
         -- strip text-speed changes in viewer so every page draws immediately
       else
