@@ -9,6 +9,12 @@ One Mode 2 data track. Boot file `SLPS_026.37` (217088 bytes, `STACK = 801fff00`
   (あなたはもう気づいているはず); pressing Start reaches a CONVERT screen (データコンバートを終了してゲームを始めますか？
   はい / いいえ). Whether the subtitles are burned into the STR or drawn at run time is not checked.
 
+- **verified** (timeline of the unpatched build, no input): black to about frame 1000; memory-card loading text in
+  Japanese at 1000-1200 (NOW LOADING, then "incomplete LOADING" with no save on the card); Pandora Box logo at 1600;
+  song title card 『好き好き勇者さま』 at 1700-1900; opening movie from 2000, with the title logo at 2400. The logo is in
+  katakana (ラビッシュブレイズン) with a small line above it that is too small to read at that zoom: a graphics-text row
+  for the phase-1 survey.
+
 Sizes in bytes. Roles are **guesses from the names only**; phase 1 has to open each file.
 
 | File in RUBBISH/ | Size | Guess |

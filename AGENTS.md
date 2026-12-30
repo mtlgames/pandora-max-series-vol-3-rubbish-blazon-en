@@ -7,7 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Tools:    `python -X utf8 tools/skill.py fetch_emu.py pcsx` (also `psx-bios`, `mkpsxiso`, `armips`, `xdelta3`; `--version` pins)
 - Build:    `python -X utf8 tools/build.py` -> `build/rubbish_blazon_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 tools/skill.py emu.py build/rubbish_blazon_en.cue --out work/qa/smoke --frames 900 --smoke`
+- Smoke:    `python -X utf8 tools/skill.py emu.py build/rubbish_blazon_en.cue --out work/qa/smoke --frames 2400 --smoke` (title logo; the original is black until ~frame 1000)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; never publish without the user)
 
 ## Paths
