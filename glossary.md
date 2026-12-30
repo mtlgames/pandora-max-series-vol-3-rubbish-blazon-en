@@ -19,6 +19,17 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| イフレー村 | Ifuree | | Official spelling on world map (`WM000.DIV`) | |
+| 迷いの洞窟 | The Cave of Delusion | | Official spelling on world map (`WM000.DIV`: "The cave of delusion") | |
+| ケイレーズの森 | Forest of Carase | | Official spelling on world map (`WM000.DIV`: "Carase") | |
+| カンウーの峠 | The Pass of Kanwoo | | Official spelling on world map (`WM000.DIV`: "The pass of kanwoo") | |
+| タータの街 | Tarta | | Official spelling on world map (`WM000.DIV`) | |
+| 呪われた水路 | Cursed Waterway | | Official spelling on world map (`WM000.DIV`: "Cursed waterway") | |
+| セティマの街 | Setima | | Official spelling on world map (`WM000.DIV`) | |
+| ブレーマ山 | Mt. Blama | | Official spelling on world map (`WM000.DIV`: "Blama") | |
+| 断崖絶壁 | Overhanging Cliff | | Official spelling on world map (`WM000.DIV`: "Overhanging cliff") | |
+| 伯爵別邸 | Count's Villa | | Official spelling on world map (`WM000.DIV`: "Count's villa") | |
+| 伯爵邸 | Count's Mansion | | Official spelling on world map (`WM000.DIV`: "Count's mansion") | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |

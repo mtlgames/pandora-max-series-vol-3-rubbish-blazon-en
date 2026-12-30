@@ -1,0 +1,71 @@
+# Graphics Formats & Graphics-Text Survey
+
+Per Decision D5, all Japanese text drawn as graphics (titles, menus, banners, cards) is in scope for English redraws; the original katakana logo stays only if there is no official English version (note: `WM000.DIV` and `OPTIONB.DIV` use official English **"Rubbish Blazon"**; the title logo `TITLESET_1` already has **"Fantasy Comedy RPG"** above `ラビッシュブレイズン`).
+
+## Image container formats — **verified**
+
+- **`.TIM`:** Standard PS1 TIM (`10 00 00 00`, 4bpp/8bpp/16bpp).
+- **`.FUS`:** Uncompressed sequence of one or more concatenated standard PS1 TIMs.
+- **`.SFL` / `.Z32`:** Pandora Box LZ-compressed `.TIM` / `.FUS` (decompresses with the exact `SLPS_026.37` LZ algorithm in `docs/re/compression.md`; verified on `TITLESET.SFL == lz(TITLESET.FUS)`, `STA.SFL`, `AC00.Z32`, `GR002.Z32`).
+- **`.DIV`:** Custom Pandora Box tiled image (`0x20`-byte header for single-tile images: `u16 w, u16 h, u16 n_img, u8 unk, u8 bpp_mode (0=4bpp, 1=8bpp, 2=16bpp), u32 data_sz, u32 (comp_type<<24)|uncomp_sz, u16 tw, u16 th, u16 tx, u16 ty, u32 data_off (0x20), u32 flags`). When `comp_type == 0`, raw pixels + CLUT follow; when `comp_type == 2`, a Pandora Box LZ stream starts at `0x20` (with its own `u32 uncomp_sz`) and the 32-byte (4bpp) or 512-byte (8bpp) CLUT sits at the end of the file. Verified across 900+ decoded `.DIV` files.
+
+## Graphics-text survey (Phase 1 static sweep + boot tour) — **verified**
+
+Every UI/system/title/menu/minigame/bonus archive (`SYSG.GRP`, `SYSDATA.GRP`, `RUWGRAPH.GRP`, `LBST.BIN`, `LBSM.BIN`, `LBSE.BIN`, `LBSC.BIN`, `LBSO.BIN`, `LBSS.BIN`, `KINGM.BIN`, `DKGD.BIN`, `RUTALK.GRP`, `SIGRAPHY.GRP`, `CATCH_Y.GRP`, `ONIDATA.GRP`, `SYSD.GRP/*.PCK`, `WORLDD.GRP/KAREIRU.PCK`, `RUGRAPH.GRP` UI subset) was unpacked, decoded to PNGs (1,091 PNGs), and inspected via contact sheets and OCR (`ocr_jp.py`).
+
+### A. Core gameplay, title, menus, shops & world map (High Priority)
+
+| Element / Screen | Source archive & file(s) | Copies to keep in sync | Japanese text observed | Format |
+|---|---|---|---|---|
+| Title logo | `LBST.BIN/TITLESET.SFL` (`_1`) | `LBST.BIN/TITLESET.FUS` | `ラビッシュブレイズン` (under `Fantasy Comedy RPG`) | LZ TIM / TIM |
+| Title menu planks | `LBST.BIN/TITLESET.SFL` (`_4`) | `LBST.BIN/TITLESET.FUS` | `はじめから / つづきから / データロード / おまけ / オプション` | LZ TIM / TIM |
+| Memory card load screens | `SYSG.GRP/AP91.DIV`, `AP91_00.DIV`, `AP91_02.DIV` | — | `スロット1をチェック中です / メモリーカードを抜き差ししないで下さい`, `ロードが終了しました`, `ロードできませんでした` | `.DIV` |
+| Now Loading banner | `SYSG.GRP/NOWLOAD.DIV` | — | `Now Loading... / 現在読み込み中` | `.DIV` |
+| Save point passed tag | `SYSG.GRP/SBHELP.DIV` | — | `セーブポイント通過` | `.DIV` |
+| Missing-image debug warning | `SYSG.GRP/WARNING.TIM` | — | `Warning!! 画像欠落 原因・画像が無い。・メモリが無い。` | `.TIM` |
+| Main menu vertical strip & icons | `LBSM.BIN/STA.SFL` (`_2`, `_5`..`_12`), `STA2.SFL`, `STA3.FUS` | — | `メニュー / アイテム / 魔法 / 装備 / ステータス / オプション / スキル / 技 / 謎 / 辞典 / ?`, `□ボタンで装備品の整頓`, `運勢`, `大吉/中吉/小吉/凶/大凶` | LZ TIM / FUS |
+| Main menu / Dictionary header plaques | `SYSG.GRP/AP50–56.DIV`, `AP67–71.DIV` | — | `メニュー`, `ステータス`, `スキル`, `技`, `魔法`, `アイテム`, `装備`, `辞典目次`, `モンスター辞典`, `女の子リスト`, `オプション`, `運勢` | `.DIV` |
+| Fortune badges | `SYSG.GRP/AP72_00–04.DIV` | `LBSM.BIN/STA.SFL` | `大吉`, `中吉`, `小吉`, `凶`, `大凶` | `.DIV` / LZ TIM |
+| Complete stamp | `SYSG.GRP/COMPLETE.DIV` | — | `(カンペキ)` | `.DIV` |
+| Options menu labels | `LBSM.BIN/OPTION.SFL` (`_0.._8`) | — | `サウンド / 振動設定 / 音量 / メッセージ速度 / ウィンドウ / 決定`, `ステレオ / モノラル`, `通常 / 半透明`, `早 / 普 / 遅`, `選択肢色変更 / ON / OFF` | LZ TIM |
+| Menu wallpaper / small logo banners | `LBSM.BIN/WALLP.TIM`, `BANAR.TIM`, `TW.TIM` | — | `ラビッシュブレイズン` logo variants | `.TIM` |
+| Shop buy/sell/confirm windows | `SYSG.GRP/WINDOW04.DIV`, `WINDOW05.DIV`, `WINDOW07.DIV` | `SYSD.GRP/SHOP.PCK`, `LBSC.BIN/WINDOW05.TIM` | `いくつ買いますか？ / 所持数 合計 所持金`, `これでいいですか？ / はい / いいえ`, `いくつ売りますか？ / 所持数 合計 所持金` | `.DIV` / `.TIM` |
+| World map location banners (11) | `RUWGRAPH.GRP/WMWIN00–10.DIV` (`WMWIN.DIV` = blank template!) | `WORLDD.GRP/KAREIRU.PCK` | `イフレー村`, `迷いの洞窟`, `ケイレーズの森`, `カンウーの峠`, `タータの街`, `呪われた水路`, `セティマの街`, `ブレーマ山`, `断崖絶壁`, `伯爵別邸`, `伯爵邸` (`WMWIN10`) | `.DIV` |
+| World map save hint | `RUWGRAPH.GRP/WMISTART.DIV` | `WORLDD.GRP/KAREIRU.PCK` | `STARTボタンでセーブ` | `.DIV` |
+| World map character callout bubbles | `LBSE.BIN/VOICE.TIM` | — | `よっしゃー！！`, `どこへ行くんですの〜？`, `お出かけかしら？`, `どこへ行く！` | `.TIM` |
+
+### B. Omake / Extras, Gallery, Minigames & Roundtable
+
+| Element / Screen | Source archive & file(s) | Copies to keep in sync | Japanese text observed | Format |
+|---|---|---|---|---|
+| Omake main menu icons | `LBSO.BIN/APSERIES.SFL` (`_0.._11`) | — | `外伝`, `予告`, `ごちゃちる チルちゃん、遭難するの巻`, `設定資料集`, `辞典`, `座談会` (`Information`, `Sound Test`, `MINI GAMES`, `GALLERY` already English) | LZ TIM |
+| Information corner headers & buttons | `LBSO.BIN/INFOICON.SFL` (`_0.._16`), `INFOMAIN.TIM`, `RIN000–011.TIM` | — | `ラビッシュブレイズンインフォメーション`, `イベント情報`, `おたよりコーナー`, `募集告知`, `応募の決まり`, `「死者の呼ぶ館」ご購入の皆様へ`, `「死者の呼ぶ館」ヒント集`, `パンドラ編集部への伝言板`, `イラストギャラリー`, `ドラゴンナイツ ヒントコーナー`, `マイちゃんを探せ！`, `あなたのまわりの変わりモノ`, `なんでも自慢！`, `こんなコーナー希望！` | LZ TIM / `.TIM` |
+| Trailer selection posters | `LBSO.BIN/YOKOKUP.FUS` (`_0.._15`) | — | `死者の呼ぶ館`, `Catch! ~気持ちセンセーション~`, `リストラの朝`, `闇の蛹`, `特報 んも/にい/さん` | `.FUS` |
+| Concept-art gallery menu titles | `LBSS.BIN/ESTFONT.TIM` | — | `設定資料集 / ドラゴンナイツ・グロリアス / 死者の呼ぶ館 / ラビッシュ ブレイズン / ？？？？？？？` | `.TIM` |
+| Minigame collection menu | `LBSC.BIN/MGMENU.SFL` (`_0.._20`), `AP79–81.TIM` | `LBSC.BIN/MGMENU.FUS` | `ミニゲーム集`, `15パズル`, `シャッフル・ゲーム`, `パズル追加！`, `脱出！` | LZ TIM / `.TIM` |
+| 15-Puzzle / Shuffle minigame UI | `KINGM.BIN/CURVIEW.TIM`, `KAN.TIM`, `KMICON.TIM`, `STB.TIM`, `STOP.TIM`, `15GRA24–27.TIM` | `LBSC.BIN/15GRA24–27.TIM` | `カーソル`, `完成！！`, `SELECT/GO!/1枚/2枚`, `STARTボタンで説明画面をスキップします`, `そこまで！ / GAME OVER`, small title logos on puzzle pictures | `.TIM` |
+| Developer roundtable help bar | `RUTALK.GRP/ZAHELP.TIM` | — | `STARTボタンで終了 / □ボタンでメッセージ消去` | `.TIM` |
+
+### C. Bonus teaser previews for other Pandora Max Series titles
+
+| Teaser | Source archive & file(s) | Copies to keep in sync | Japanese text observed | Format |
+|---|---|---|---|---|
+| Vol. 2 *Shisha no Yobu Yakata* preview | `SYSD.GRP/SISYA00–02.PCK` (`Ymoji00–24.DIV`, `Yyokoku0–3.DIV`, `sishalg.DIV`) | `SIGRAPHY.GRP`, `RUGRAPH.GRP/YMOJI24.DIV` | 25 Japanese teaser title cards (`迷いの森`, `恐怖`, `苦痛`, `常世`, `絶賛発売中`, `標準価格1,980円`, logo) | `.DIV` |
+| Vol. 4 *Catch!* preview | `CATCH_Y.GRP` (`CYOKOKU*`, `CYOKO*`, `CYOKC*`, `CATCH.DIV`), `LBSM.BIN` (`CA/CA2/CK01–05/KIMO.TIM`) | `DKGD.BIN` (`CYOKOKU*`, `CATCH.TIM`) | `近日発売`, Japanese comic-style tagline cards, preview screenshots with JP dialogue | `.DIV` / `.TIM` |
+| Vol. 5 *Risutora no Asa* & *Yami no Sanagi* previews | `DKGD.BIN` (`LIFONT*.FUS`, `LAFONT.FUS`, `TIT.TIM`, `TITL.TIM`, `Y0000–12.TIM`, `MS_0–3.TIM`, `YAM_0–5.TIM`) | — | Full-screen teaser title cards (`政治が悪い`, `ニッポンが悪い`, `リストラの朝`, `闇の蛹`, `私は、誰だ…`, `ここは、どこだ…`, etc.) | `.FUS` / `.TIM` |
+| *ONI Zero* teaser | `ONIDATA.GRP` (`ONE00–18.DIV`, `ONI01.DIV`) | — | `特報 4年間の沈黙を破り…`, `1990年 鬼忍降魔録ONI`…, `70万本`, `降臨` | `.DIV` |
+
+### D. `.STR` FMV movies — **verified**
+
+Extracted and visually checked all 12 `.STR` files via `str2352.py` + `ffmpeg`:
+
+| File | Size | Contents & Japanese text status |
+|---|---:|---|
+| `PANDORA.STR` | 2.6 MB | Pandora Box logo animation — English only, no Japanese |
+| `MV00.STR`–`MV07.STR` | 1.9–7.2 MB | Battle magic / summon VFX animations — no text |
+| `RBOP.STR` | 32.4 MB | Opening song movie (*Sukisuki Yuusha-sama*, 320×240 MDEC + XA audio) — **has hard-burned Japanese lyric subtitles** (`『好き好き勇者さま』`, `いつでもあなたを見てる私`, etc.) and Japanese title logo |
+| `DKG.STR` | 89.9 MB | Vol. 1 *Dragon Knights Glorious* trailer — **has hard-burned red Japanese narration text** |
+| `RISUTORA.STR` | 33.7 MB | Vol. 5 *Risutora no Asa* trailer — **has full-screen Japanese title cards** (`平成不況、大ニッポン`, `サラリーマンが危ない！！`) |
+
+- **Note on `patchaudit.py` for Phase 6/7:** Re-encoding full `.STR` movies carries original video footage over `patchaudit.py`'s 16 MB `MAX_CARRY_MB` cap. Options to decide/implement in Phase 6–7: (1) runtime subtitle overlay / black-bar cover drawn by the PS1 GPU during STR playback (zero carried footage), (2) macroblock-only MDEC patching of subtitle bands, or (3) ask owner permission if full STR re-encoding is desired.
+- **Note on remaining large CG/background archives (`RUGRAPH.GRP`, `RUDGRAPH.GRP`, `TGRAPH.GRP`, `DIC.GRP`):** Ending CGs `SYSD.GRP/ENDING.PCK` (`ED00–ED20.DIV`) were verified to have zero Japanese text. Any remaining chapter cards, battle banners, or in-scene graphic signs uncovered when touring chapters in Phase 2/5 will be appended to this list before Phase 6 redraws.
