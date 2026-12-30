@@ -1,0 +1,74 @@
+group	wrap	line_max	shot	note
+dialogue	px	272	work/qa/marker/ch4_start/final.png	1 4 ch4_start 289x70, leave 17 for the wait flag
+narration	px	272	work/qa/marker/ch2_start/final.png	1 8 ch2_start 289x184 with 24px pitch
+bonus-talk	px	272	work/qa/marker/catch/final.png	1 7 catch 289x184, allow leading changes
+field	px	244	work/qa/marker/dungeon_cave/final.png	1 4 dungeon_cave 260x70 with flag
+pickup	px	128	work/qa/marker/limits/pickup.png	1 1 Field item substitution, also enforce the equipment column
+choice	px	240	work/qa/marker/roundtable/final.png	1 1 roundtable and dbg_menu 304x208 including pointer and margin
+time-card	px	64	work/qa/marker/limits/time-card.png	1 1 VM 12 00, 64x16 at 128,112
+name-prompt	px	184	work/qa/marker/name_entry/f001200.png	1 3 name_entry 200x70
+speaker	px	80	work/qa/marker/ch4_start/final.png	1 1 Speaker name, reserve for suffix and message
+party	px	80	work/qa/marker/menu_equip/final.png	1 1 save_screen and menu_equip, eight fixed name cells
+status-name	px	200	work/qa/marker/limits/status-name.png	0 1 menu_status 264x18 including joiner
+title	px	160	work/qa/marker/save_screen/final.png	0 1 save_screen left of x=176 level field
+credits	px	280	work/qa/marker/credits/f001530.png	1 14 credits 300x256, preserve positioned blank rows
+credit-caption	px	240	work/qa/marker/limits/credit-caption.png	1 3 credits 240x64
+lyrics	px	272	work/qa/marker/limits/lyrics.png	1 4 Ending captions, reserve both margins on the 320 canvas
+battle	px	272	work/qa/marker/battlelog/f001900.png	1 1 battle_field 288x16 log, each newline scrolls
+stats	px	128	work/qa/marker/limits/stats.png	0 1 Level up 288x16 at EXE+10f44, leave room for value
+enemy	px	144	work/qa/marker/enemies/final.png	1 1 enemies 256x20, battle column 160x96
+enemy-profile	px	280	work/qa/marker/enemies/final.png	1 5 enemies 320x80, allow side margins
+equipment	px	128	work/qa/marker/menu_equip/final.png	0 1 menu_equip 128x18
+shop	px	128	work/qa/marker/shop_general/final.png	0 1 shop_general list before price
+item-info	px	256	work/qa/marker/menu_equip/final.png	0 3 menu_equip 256x48
+shop-info	px	280	work/qa/marker/shop_general/final.png	0 4 shop_general 312x64, gutter allowance
+skill	px	144	work/qa/marker/menu_dic_skills/final.png	0 1 menu_status 144x18
+skill-info	px	256	work/qa/marker/limits/skill-info.png	0 3 menu_status 256x64, 18px pitch
+dic-name	px	128	work/qa/marker/dic_items_entry/final.png	1 1 dic_items_entry and menu_dic_skills, left list
+dic-info	px	256	work/qa/marker/dic_items_entry/final.png	0 3 dic_items_entry and menu_dic_skills 256x80
+dic-heading	px	256	work/qa/marker/dic_hub/final.png	1 1 dic_hub 256x20
+help	px	256	work/qa/marker/menu_item/final.png	0 2 menu_item and menu_magic 256x40
+command	px	144	work/qa/marker/menu_item/final.png	0 1 menu_item and menu_magic 144x18
+slot	px	60	work/qa/marker/menu_equip/final.png	0 1 menu_equip 60x18
+detail-label	px	128	work/qa/marker/limits/detail-label.png	0 1 menu_equip right column, one label per field
+stat-label	px	56	work/qa/marker/menu_equip/final.png	0 1 menu_equip and menu_status before values, per XY
+status-tab	px	80	work/qa/marker/menu_status/final.png	0 1 menu_status 296x18, per tab, last at x=205
+grid	px	288	work/qa/marker/typing/final.png	3 1 name_entry 24 fixed cells of 9+3 per row
+keyboard-help	px	288	work/qa/marker/name_entry/final.png	1 2 name_entry 288x32
+name-confirm	px	272	work/qa/marker/limits/name-confirm.png	1 1 NAME+5e4 288x16
+convert	px	288	work/qa/marker/convert/final.png	0 4 convert 288x64
+convert-heading	px	112	work/qa/marker/convert/final.png	1 1 convert 112x16
+convert-choice	px	64	work/qa/marker/convert/final.png	1 2 convert 64x32
+convert-slot	px	80	work/qa/marker/manual/final.png	0 1 manual 80x16, live digit at byte 8
+convert-file	px	192	work/qa/marker/limits/convert-file.png	0 1 EXE+128c0 counter starts at 200
+convert-help	px	288	work/qa/marker/instructions/final.png	1 10 instructions 288x160, prefix precedes the main help text
+save	px	288	work/qa/marker/save_screen/final.png	0 2 load_screen and save_screen 288x32
+save-heading	px	64	work/qa/marker/save_screen/final.png	1 1 save_screen 64x16 or 64x32 per slot
+save-stats	px	48	work/qa/marker/save_screen/final.png	0 1 savefile 288x48 right column per XY with digits
+yes-no	px	48	work/qa/marker/savefile/final.png	1 2 savefile 48x32
+card	px	184	work/qa/marker/limits/card.png	0 1 Card browser title field 23 double-byte glyphs before clock
+disc	px	288	work/qa/marker/limits/disc.png	0 2 EXE+8bd8 288x32
+error	px	240	work/qa/marker/limits/error.png	1 1 Diagnostic text, cap at 30 BIOS console cells
+map	px	280	work/qa/marker/limits/map.png	1 1 LBSE_O+3694 and +398c 280x18
+question	px	272	work/qa/marker/questions/final.png	0 1 questions 288x18
+answer	px	288	work/qa/marker/questions/final.png	0 6 questions 288x128 at 20px pitch
+question-no	px	64	work/qa/marker/question/final.png	0 1 question 64x18
+qa-heading	px	72	work/qa/marker/questions/final.png	0 1 questions 80x18 before the number
+qa-guide	px	240	work/qa/marker/questions/final.png	0 1 questions 250x18 and LBSO_O+c794 240x18
+notice	px	256	work/qa/marker/qa2/final.png	0 1 qa2 256x18
+notice-body	px	288	work/qa/marker/qa2/final.png	0 11 qa2 288x208, 18px pitch
+rules	px	288	work/qa/marker/qa3/final.png	0 13 qa3 288x240, 17px pitch
+letters	px	288	work/qa/marker/omake_qa_entry/final.png	2 14 omake_qa_entry 288x256, 18px pitch
+postcard	px	180	work/qa/marker/manga/final.png	1 11 manga 180x220, 19px pitch
+concept	px	288	work/qa/marker/concept/final.png	0 10 concept and concept2 288x240, 24px pitch
+gallery-help	px	220	work/qa/marker/gallery_cg_entry/final.png	0 3 gallery_cg_entry 220x64
+counter	px	64	work/qa/marker/concept/final.png	0 1 concept 64x18
+girl	px	100	work/qa/marker/girls/final.png	0 1 girls 100x18
+place	px	144	work/qa/marker/girls/f001700.png	0 1 girls 144x18
+profile	px	220	work/qa/marker/girls/final.png	0 7 girls 220x128
+minigame	px	240	work/qa/marker/king/final.png	0 3 king 260x80 and LBSG_O+b830 240x54
+timer	px	20	work/qa/marker/minigame_15puzzle/final.png	1 1 minigame_15puzzle 20x36 per XY
+king-guide	px	256	work/qa/marker/limits/king-guide.png	1 1 KNGM_0+39c4 256x20
+king-help	px	280	work/qa/marker/limits/king-help.png	1 10 KNGM_0+5728 280x240
+retire	px	128	work/qa/marker/limits/retire.png	1 1 KNGM_0+48d4 128x64, per XY
+dkg	px	248	work/qa/marker/limits/dkg.png	1 3 DKGD_O+243c 250x80 and +6864 255x72

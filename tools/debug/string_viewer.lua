@@ -69,7 +69,7 @@ local function split_pages(raw)
     local b = raw:byte(i)
     if b == 0 then
       break
-    elseif b >= 1 and b <= 0x20 then
+    elseif b >= 1 and (b < 0x20 or (b == 0x20 and not LATIN)) then
       local clen = b + 1
       local sub = (i + 1 <= len) and raw:byte(i + 1) or 0
       -- Treat wait+newline as a page boundary in stills. The running
@@ -87,6 +87,9 @@ local function split_pages(raw)
         cur[#cur + 1] = raw:sub(i, math.min(len, i + clen - 1))
       end
       i = i + clen
+    elseif LATIN and b < 0x80 then
+      cur[#cur + 1] = raw:sub(i, i)
+      i = i + 1
     else
       cur[#cur + 1] = raw:sub(i, math.min(len, i + 1))
       i = i + 2
@@ -178,6 +181,8 @@ L.on_frame(function(n)
     local entry = STRINGS[idx]
     local safe = entry.id:gsub("[^%w_%-]", "_")
     L.shot(string.format("s%04d_%s_p%02d.png", idx, safe, page_idx))
+    L.log(string.format("CURSOR %s %d %d %d %d", safe, page_idx, r32(BOX_ADDR+0x50)%65536,
+      r32(BOX_ADDR+0x52)%65536, r8(BOX_ADDR+0x63)))
     page_idx = page_idx + 1
     if page_idx > #cur_pages then
       cur_pages = nil

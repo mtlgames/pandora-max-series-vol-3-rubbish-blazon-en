@@ -8,3 +8,6 @@ One line each: the reference file it belongs in, then the fact.
 - `references/pipeline.md` §Extract — Pandora Box VM opcode 03 also targets shared code after the last label in 13 maps. Split out those branches and allow 24-byte label names with no NUL.
 - `references/pipeline.md` §Extract — an EXE offset array can retain offsets from a stripped 16-byte header. Check that the first target meets the pointer terminator and the others meet every four-zero string boundary.
 - `references/emulator-qa.md` §Debug tool — replacing wait-and-scroll with a newline hid the top of long dialogue in stills. Take another viewer shot at the wait.
+- `references/platform-ps1.md` — trace signed font slots as well as external fonts. Slot -1 has its own fixed 9px font in SLPS_026.37. Updating every archive font still left striped fallback cells on the keyboard.
+- `references/emulator-qa.md` — `KEYS` is reserved by the driver. Use `BOX_KEYS` for extra inputs queued after a warp. An overlay flag alone also cannot distinguish the letters page from the Q&A screen.
+- `references/platform-ps1.md` — watch for stores to the second byte of a Shift-JIS digit in text. Convert writes 50/51 at byte 9 in seven messages. A marker there changed to a literal P instead of slot 1.

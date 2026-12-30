@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build (not started). Last build was the unpatched identity image on 2026-12-31.
+- **Phase:** 6. Translation batches and graphics redraws ready to start. Last build was the diagnostic marker disc on 2026-12-31.
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -26,7 +26,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/extract.py --check` passed against the original BIN. 38,457 text rows across 12 UTF-8 TSVs in `script/`, 175,317 data records in `work/extract/data.tsv`, 494 distinct sources at 717 locations. All 213,774 records roundtrip. `python -X utf8 tools/check.py` passed 20 tests.
     - See [extraction notes](re/extraction.md), [copy map](re/text-copies.tsv) and [source coverage](re/text-coverage.tsv). The additional scan of 3,978 distinct assets found only graphics and animation coincidences. No English has been inserted.
     - The TSV viewer now encodes named controls and splits at wait+newline for stills. Cold boot of the identity image displayed six RU01_00 rows in seven shots, inspected in `work/qa/extraction_pages/viewer_sheet.png`.
-- **Next:** phase 5. Set the phase check, test the VWF and encoding choices, measure box widths and loader capacities, and boot a marker build. Use `docs/re/extraction.md` for pointer bases, internal targets and fixed fields. Recheck which rows actually display, especially the bonus tables and debug text. Confirm symbol mappings such as `＠` (a heart in the dialogue font). Run the skill's `boxes.py` width gate before translation.
+  - **Phase 5 (Engine spike and marker build):**
+    - `python -X utf8 tools/marker.py --check` passed. `build/marker.cue` and BIN built at 03:32 Sydney time on 2026-12-31. BIN SHA-1 `1ec2c065c7407a06e639e5fe1be771516ec57380`. Title smoke passed at frame 2400. `python -X utf8 tools/check.py` passed 25 tests.
+    - Single-byte printable ASCII uses the native VWF and all 21 external font copies. The fixed keyboard font is embedded in the EXE. Tested all printable glyphs, double spaces, the heart, input, two four-line pages and the live Convert slot number. The measured disc has no English translation yet.
+    - 38,443 markers after excluding 14 layout records, 41,884 display contexts, 73 width groups. `boxes.py` found zero problems. 71 cold-boot routes including the real Q&A browser. See [marker notes](re/marker.md), [window budgets](boxes.tsv) and `work/qa/marker/` for the index, traces and shots. 55 groups link to native frames and 18 to in-game viewer measurements. The Japanese scan covers marked slots only.
+- **Next:** phase 6. Set the full phase check, adapt the skill's batch tools to the eight-column TSVs and `tools/windows.py`, then translate and review text and graphics per the skill. Preserve the 14 format-only rows, match all uses of shared IDs and account for the live digit in seven Convert strings. Use the numbered Q&A and gallery records as the reference for the parallel arrays. Keep byte growth separate from pixel fit. Recheck the viewer-only layouts with translated content at insertion. Independent reviews use Codex through `review_agent.py`.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.

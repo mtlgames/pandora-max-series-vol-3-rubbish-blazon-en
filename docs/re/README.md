@@ -19,4 +19,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text-engine.md](text-engine.md) | Shift-JIS reader, VWF layout, all 37 control codes (`0x00`–`0x24`), RAM/overlay/free-space map | **verified** (disassembled `0x8001446C`, `0x80017204`–`0x80017F70`, `0x8001E874`) |
 | [text-ranges.md](text-ranges.md) | all text files, pointer formats (`.DAT` `03 <u32>`, EXE reloc tables, overlays, aux), `DBGMENU.DAT` | **verified** (100% string-pointer coverage checked on `BT_ITEM.DAT`, EXE tables & all 68 `SYSD.GRP` `.DAT`s) |
 | [extraction.md](extraction.md) | Phase 4 inventories, exclusions, interior pointers and corrected counts | **verified** by `python -X utf8 tools/extract.py --check` on the original BIN |
+| [marker.md](marker.md) | Phase 5 ASCII, embedded font, fixed slot writes and [window budgets](../boxes.tsv) | In-game ruler and native trace coverage documented separately |
 | [graphics.md](graphics.md) | `.TIM`/`.FUS`/`.SFL`/`.Z32`/`.DIV` formats, static graphics-text survey, `.STR` FMV audit | **verified** (1,091 UI/bonus PNGs decoded & inspected; all 12 `.STR` files checked) |
