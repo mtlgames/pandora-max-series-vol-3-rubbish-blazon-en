@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool: not started. Last build: unpatched, equal to the dump (2026-12-31).
+- **Phase:** 3. Identity build: not started (disc identity already verified in phase 0; add archive/LZ roundtrip tests or verify phase 3 done-when). Last build: unpatched, equal to the dump (2026-12-31).
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -13,7 +13,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text engine, Shift-JIS encoding, all 37 self-framing control codes (`0x00`–`0x24`), memory/overlay map (`0x801DE4B0`), and free-space candidates (`docs/re/text-engine.md`).
     - All text ranges & pointer formats (`.DAT` bytecode `03 <u32>`, EXE self-relocating offset tables `0x80022FB8`–`0x8002CCB3`, 21 overlays, `TITLE.TXT`/`ENEMYDAT.TXT`/`SL_NAME2.BIN`/`SUKI2.BIN`/`ED.BIN`, `LBSO`/`LBSS`) plus retail `SYSD.GRP/DBGMENU.DAT` (`docs/re/text-ranges.md`).
     - Graphics-text survey (`docs/re/graphics.md`): 1,091 UI/menu/title/world-map/minigame/gallery/omake/teaser PNGs decoded and inspected, official English world-map place names recorded in `glossary.md`, and all 12 `.STR` movies checked.
-- **Next:** phase 2 (Debug tool). Use `SYSD.GRP/DBGMENU.DAT` (retail debug menu with chapter/event warps and flag editor) and/or the script/overlay dispatcher (`0x80014410`, `0x8006986C`, `FILELIST.TXT`/`LABEL.TXT`) to build `tools/debug/warp.lua`, `tools/debug/scenes.tsv`, the string viewer, and a memory-card save editor, then run `scene_states.py regen` to exit 0.
+  - **Phase 2 (Debug tool):**
+    - Cold-boot warp tool (`tools/debug/warp.lua`, `tools/debug/scenes.tsv`): warps from `MAIN.DAT` (`0x80076C68`/`0x80076C88` + `0x8008654D`, no `--debugger` needed) to **55 distinct scenes** covering Title, Convert, Name Entry, Save/Load, Prologue–Ch4, World Map, all 3 Towns, Shops & Weapon Synth, 2D Dungeon, Main Menu + all 6 submenus/entries, Battles + 3D command ring, Game Over, all 4 Minigames, Omake Hub/Theater/DKG/Info/Q&A, Sound Test, Concept & CG Galleries, Encyclopedia (Items/Skills 100% unlocked), Roundtable, Side Story, Gochachiru, all 3 game teasers, Staff Roll Credits, and Retail Debug Menu; includes opt-in `GOD`, `NOENC`, and `FAST` cheats.
+    - PS1 memory-card save editor (`tools/debug/save.py`, `tools/debug/save_layout.json`, `tests/test_save.py`): decoded full `0x8006C990` PandoraBox950Sys self-describing save schema (`0xAEF` bytes), edits stage/location (`TITLE/FILELIST/LABEL.TXT`), money, party, stats, items, unlocks, custom names, playtime + PS1 MC directory XOR checksums; all 3 edited save cases (`case_tarta_mid`, `case_setima_max`, `case_custom_name`) pass cold-boot Continue load to 2D field (`0x801DE4B0=0x06`).
+    - In-game string viewer (`tools/debug/string_viewer.lua`, `tools/debug/view_strings.py`): hooks `TextBox_Init` (`0x8001781C`) to inject arbitrary strings (`.DAT` or TSV) into the real dialogue box via scratch RAM (`0x801F8000`), renders multi-line VWF pages instantly, logs `TEXT <id>` for `textcover.py`, and generates 2× cropped dialogue contact sheets.
+    - Full `scene_states.py regen` passed **58/58** (55 cold-boot states + proof shots in `work/states/`, 0 duplicate pictures, 3/3 edited saves) plus 6/6 string-viewer verification.
+- **Next:** phase 3 (Identity build). Confirm disc identity build test (`tests/test_build.py` / `tools/build.py --identity`) and record its check in `docs/status.json`, plus any reusable `.GRP`/`.PCK`/LZSS unpack-repack identity tests needed before phase 4 (Extract).
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.

@@ -1,0 +1,73 @@
+{
+  "format": "PS1 Memory Card (.mcd, 131072 bytes) with Pandora Box 950Sys self-describing save schema",
+  "verified_from": "SLPS_026.37 schema @ 0x8006C990, serializer @ 0x8001A244, loader @ 0x8001A6A8/0x8001A098, live memcard1.mcd",
+  "card": {
+    "size": 131072,
+    "block_size": 8192,
+    "frame_size": 128,
+    "dir_entry_xor_offset": 127,
+    "product_filename": "BISLPS-02637-950RBS0"
+  },
+  "slot_header": {
+    "sc_magic_off": "0x0000",
+    "sc_title_off": "0x0004",
+    "sc_title_len": 64,
+    "sc_playtime_off": "0x0022",
+    "payload_magic_off": "0x0200",
+    "payload_magic": "PandoraBox950Sys",
+    "game_tag_off": "0x0210",
+    "game_tag": "RBS0",
+    "schema_len_off": "0x0214",
+    "schema_len": 1372,
+    "schema_off": "0x0218",
+    "data_off": "0x0774",
+    "data_len": 2799
+  },
+  "fields": {
+    "playtime_frames": { "cat": -2, "field": "0x05", "off": "0x0000", "type": "u32", "note": "60 fps" },
+    "title_idx":       { "cat": -2, "field": "0x07", "off": "0x0006", "type": "u16", "note": "0-based non-empty line in SYSD.GRP/TITLE.TXT" },
+    "file_idx":        { "cat": -2, "field": "0x08", "off": "0x0008", "type": "u16", "note": "0-based non-empty line in SYSD.GRP/FILELIST.TXT" },
+    "label_idx":       { "cat": -2, "field": "0x09", "off": "0x000A", "type": "u32", "note": "0-based non-empty line in SYSD.GRP/LABEL.TXT" },
+    "options_raw":     { "cat": -2, "field": "0x0A", "off": "0x000E", "type": "bytes", "len": 28 },
+    "money":           { "cat": -1, "field": "0x01", "off": "0x002A", "type": "u32", "max": 9999999 },
+    "party":           { "cat": -1, "field": "0x02", "off": "0x002E", "type": "s8[4]", "note": "-1=empty, 0=Alfred, 1=Elisha, 2=Folcuas, 3=Kadokawa, 4=Ariel" },
+    "items":           { "cat": -1, "field": "0x03", "off": "0x0032", "type": "u8[1152]" },
+    "story_flags":     { "cat": -1, "field": "0x04", "off": "0x04B2", "type": "bits[1024]", "bytes": 128 },
+    "chapter_state":   { "cat": -1, "field": "0x20", "off": "0x0532", "type": "s8" },
+    "seen_items":      { "cat": -1, "field": "0x0D", "off": "0x0534", "type": "bits[1000]", "bytes": 125 },
+    "gallery_flags":   { "cat": -1, "field": "0x0E", "off": "0x05B1", "type": "bits[1024]", "bytes": 128 },
+    "monster_flags":   { "cat": -1, "field": "0x0F", "off": "0x0631", "type": "bits[512]", "bytes": 64 },
+    "script_vars":     { "cat": -1, "field": "0xE0", "off": "0x0671", "type": "s32[192]" },
+    "mode":            { "cat": -1, "field": "0xE6", "off": "0x0977", "type": "u8" },
+    "event_flags":     { "cat": -1, "field": "0xE7", "off": "0x0978", "type": "bits[1024]", "bytes": 128 },
+    "hero_name":       { "cat": 0,  "field": "0x10", "off": "0x09FC", "type": "tagged_sjis", "len": 36, "note": "byte 0 = 0x01 tag, then NUL-terminated Shift-JIS" },
+    "hero_nick":       { "cat": 0,  "field": "0x22", "off": "0x0A20", "type": "tagged_sjis", "len": 36, "note": "byte 0 = 0x01 tag, then NUL-terminated Shift-JIS" },
+    "pril_name":       { "cat": 5,  "field": "0x10", "off": "0x0ACB", "type": "tagged_sjis", "len": 36, "note": "byte 0 = 0x01 tag, then NUL-terminated Shift-JIS" }
+  },
+  "characters": [
+    { "id": 0, "name": "Alfred",   "base": "0x0A44" },
+    { "id": 1, "name": "Elisha",   "base": "0x0A5F" },
+    { "id": 2, "name": "Folcuas",  "base": "0x0A7A" },
+    { "id": 3, "name": "Kadokawa", "base": "0x0A95" },
+    { "id": 4, "name": "Ariel",    "base": "0x0AB0" }
+  ],
+  "character_stride_fields": {
+    "level":  { "rel": 0,  "type": "u8",  "max": 99 },
+    "exp":    { "rel": 1,  "type": "u32", "max": 99999999 },
+    "max_hp": { "rel": 5,  "type": "u16", "min": 1, "max": 999 },
+    "hp":     { "rel": 7,  "type": "u16", "min": 1, "max": 999 },
+    "max_mp": { "rel": 9,  "type": "u16", "max": 999 },
+    "mp":     { "rel": 11, "type": "u16", "max": 999 },
+    "str":    { "rel": 13, "type": "u16", "max": 500 },
+    "def":    { "rel": 15, "type": "u16", "max": 500 },
+    "int":    { "rel": 17, "type": "u16", "max": 500 },
+    "agi":    { "rel": 19, "type": "u16", "max": 500 },
+    "equip":  { "rel": 21, "type": "u16[3]", "max": 9999 }
+  },
+  "location_presets": {
+    "tarta":         { "title_idx": 52,  "file_idx": 86, "label_idx": 212, "note": "Tarta Town 2D field (MOVE2D.BIN)" },
+    "setima":        { "title_idx": 53,  "file_idx": 86, "label_idx": 211, "note": "Setima Town 2D field (MOVE2D.BIN)" },
+    "dungeon_mf119": { "title_idx": 152, "file_idx": 0,  "label_idx": 204, "note": "Mansion dungeon MF119 2D field (MOVE2D.BIN)" },
+    "ch1_house":     { "title_idx": 3,   "file_idx": 87, "label_idx": 213, "note": "Village Chief House event (ADVMain.bin)" }
+  }
+}

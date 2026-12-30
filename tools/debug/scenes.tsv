@@ -1,0 +1,77 @@
+# Scene list for scene_states.py regen (Pandora Max Series Vol. 3: Rubbish Blazon)
+# Format: scene<TAB>addr=val[<TAB>frames]
+# Proof flag 0x801DE4B0 is the loaded overlay's unique 1-byte ID at overlay base:
+#   0x05=ADVMAIN  0x06=MOVE2D  0x08=NAME     0x09=SNDTEST  0x0A=LBST_O (Title)
+#   0x0B=LBSE_O   0x0C=LBSM_O  0x0D=LBSO_O   0x0E=LBSG_O   0x0F=DKGD_O
+#   0x10=KNGM_0   0x11=BATTLE  0x12=RECALL/SHOP  0x13=DIC
+
+# Boot / Title / System
+title	0x801DE4B0=0x0A	1450
+convert	0x801DE4B0=0x05	1500
+name_entry	0x801DE4B0=0x08	1600
+save_screen	0x801DE4B0=0x05	1450
+load_screen	0x801DE4B0=0x05	1500
+
+# Chapters & Story
+prologue	0x801DE4B0=0x05	1500
+ch1_start	0x801DE4B0=0x05	1600
+ch1_sahagin	0x801DE4B0=0x05	1600
+ch2_start	0x801DE4B0=0x05	1600
+ch3_start	0x801DE4B0=0x05	1600
+ch4_start	0x801DE4B0=0x05	1600
+ch4_climax	0x801DE4B0=0x05	1600
+
+# World Map, Towns, Shops & Dungeons
+world_map	0x801DE4B0=0x06	1600
+town_ifuree	0x801DE4B0=0x06	1600
+town_tarta	0x801DE4B0=0x06	1600
+town_setima	0x801DE4B0=0x06	1600
+shop_general	0x801DE4B0=0x12	1500
+shop_weapon	0x801DE4B0=0x12	1500
+shop_smith	0x801DE4B0=0x05	1500
+dungeon_cave	0x801DE4B0=0x06	1600
+
+# Main Menu & Submenus + List Entries
+menu_main	0x801DE4B0=0x0C	1600
+menu_item	0x801DE4B0=0x0C	1850
+menu_magic	0x801DE4B0=0x0C	1850
+menu_equip	0x801DE4B0=0x0C	1850
+menu_status	0x801DE4B0=0x0C	1850
+options	0x801DE4B0=0x0C	1500
+menu_dic_skills	0x801DE4B0=0x13	2000
+
+# Battles & Game Over
+battle_field	0x801DE4B0=0x11	1600
+battle_mansion	0x801DE4B0=0x11	1900
+battle_cmd_item	0x801DE4B0=0x11	1850
+battle_cmd_atk	0x801DE4B0=0x11	1700
+gameover	0x801DE4B0=0x05	1700
+
+# Minigames
+minigame_hub	0x801DE4B0=0x0E	1600
+minigame_shuffle	0x801DE4B0=0x06	1600
+minigame_15puzzle	0x801DE4B0=0x10	1600
+minigame_escape	0x801DE4B0=0x0B	1600
+
+# Omake, Galleries, Encyclopedia, Sound Test, Bonus Modes & Teasers
+omake_hub	0x801DE4B0=0x0D	1600
+omake_theater	0x801DE4B0=0x0D	1600
+omake_dkg	0x801DE4B0=0x0D	1750
+omake_info	0x801DE4B0=0x0D	1600
+omake_qa_entry	0x801DE4B0=0x0D	1850
+sound_test	0x801DE4B0=0x09	1600
+gallery_concept	0x801DE4B0=0x0E	1600
+gallery_cg_help	0x801DE4B0=0x0E	1600
+gallery_cg_entry	0x801DE4B0=0x0E	1750
+dic_hub	0x801DE4B0=0x13	1600
+dic_items_entry	0x801DE4B0=0x13	1800
+roundtable	0x801DE4B0=0x05	1600
+outstory	0x801DE4B0=0x05	1600
+gochachiru	0x801DE4B0=0x05	1600
+teaser_shisha	0x801DE4B0=0x05	1600
+teaser_catch	0x801DE4B0=0x05	1600
+teaser_oni	0x801DE4B0=0x05	1600
+
+# Credits & Retail Debug Menu
+credits	0x801DE4B0=0x05	1800
+dbg_menu	0x801DE4B0=0x05	1450

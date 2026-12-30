@@ -8,6 +8,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> `build/rubbish_blazon_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/rubbish_blazon_en.cue --out work/qa/smoke --frames 2400 --smoke` (title logo; the original is black until ~frame 1000)
+- States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/rubbish_blazon_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --resume --sav-cases "work/saves/case_*.mcd" --sav-route "1550 -;8 start;150 -;8 start;650 -;8 circle;600 -" --sav-flag 0x801DE4B0=0x06`
+- Saves:    `python -X utf8 tools/debug/save.py make-cases` (or `inspect`/`edit`; layout in `tools/debug/save_layout.json`)
+- Viewer:   `python -X utf8 tools/debug/view_strings.py --rom build/rubbish_blazon_en.cue --out work/qa/viewer --dat SYSD.GRP/RU01_00.DAT --limit 12 --sheet`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; never publish without the user)
 
 ## Paths
