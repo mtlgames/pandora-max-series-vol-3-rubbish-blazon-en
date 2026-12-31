@@ -75,7 +75,14 @@ Extracted and visually checked all 12 `.STR` files via `str2352.py` + `ffmpeg`:
 | `DKG.STR` | 89.9 MB | Vol. 1 *Dragon Knights Glorious* trailer — **has hard-burned red Japanese narration text** |
 | `RISUTORA.STR` | 33.7 MB | Vol. 5 *Risutora no Asa* trailer — **has full-screen Japanese title cards** (`平成不況、大ニッポン`, `サラリーマンが危ない！！`) |
 
-- **Movie text (D9):** re-encoding a full `.STR` carries more original footage than `patchaudit.py`'s 16 MB `MAX_CARRY_MB` cap, so phase 7 draws timed English over the running movie. The cues are ready in `tbl/rbop_subs.tsv`, `tbl/dkg_subs.tsv` and `tbl/risutora_subs.tsv`: first and last frame, y, JP, English with `|` line breaks, source.
+- **Movie text (D9):** re-encoding a full `.STR` carries more original footage than `patchaudit.py`'s 16 MB `MAX_CARRY_MB` cap, so phase 7 draws timed English over the running movie (`tools/subs.py`, `tools/subs.asm`). The cues are ready in `tbl/rbop_subs.tsv`, `tbl/dkg_subs.tsv` and `tbl/risutora_subs.tsv`: first and last frame, y, JP, English with `|` line breaks, source.
+  - **EXE hook sites** (`tools/subs.py`, `HOOKS`; code assembled into vacated item-text space at `0x80025AA0`, file `0x15AA0`, max `0x330` bytes):
+    - `0x80013428` (`jal 0x80018F38` -> `Start`): `DKG.STR` and `RISUTORA.STR` playback call.
+    - `0x80013CD8` (`jal 0x80018F38` -> `Start`): `RBOP.STR` playback call.
+    - `0x8001947C` (`jal 0x8006942C` -> `Frame`): `DecDCTvlc` — records 0-based `StHEADER.frameCount - 1` per double buffer.
+    - `0x800191F4` (`jal 0x80068ED0` -> `Decode`): `DecDCTin` — latches active frame number and resets MDEC column counter `0..19`.
+    - `0x800193BC` (`jal 0x8004D104` -> `Blend`): `LoadImage` — composites the active cue's 2bpp column into the 16×240 24bpp MDEC strip before upload.
+  - **Cue overlay storage & binary format** (verified live on all three movies in PCSX-Redux and by `tests/test_patch_ranges.py`): LZ-compressed into the three unused 4-byte placeholder overlays in `OVERLAY.GRP` (`MSTATUS.BIN` = `RBOP.STR`, `MAGIC.BIN` = `DKG.STR`, `OPTION.BIN` = `RISUTORA.STR`) and loaded via `0x8001AC30` + `malloc`/`free` (`0x8001954C`/`0x80019808`). Uncompressed layout: `u32 count`, `count` × 12-byte records (`u16 first, u16 last, u16 top, u16 rows, u32 bitmap_off`), followed by row-major 320 px wide 2bpp bitmaps (`80` bytes/row: `0` clear, `1` 50% shadow, `2` `0x10` outline, `3` `0xFF` letter).
 - **Note on remaining large CG/background archives (`RUGRAPH.GRP`, `RUDGRAPH.GRP`, `TGRAPH.GRP`, `DIC.GRP`):** Ending CGs `SYSD.GRP/ENDING.PCK` (`ED00–ED20.DIV`) were verified to have zero Japanese text. The scene, map and teaser pictures of the other archives were all viewed in phase 6; the ones with text are in `gfx/*.tsv`.
 
 ### E. Containers the first survey missed (found in phase 6) — **verified**

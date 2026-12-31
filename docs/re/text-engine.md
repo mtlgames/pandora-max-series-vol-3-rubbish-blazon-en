@@ -71,3 +71,13 @@ Disassembled directly from jump table `0x8001723C` (return-action jump table at 
 Insertions (`0x1B`-`0x1F`, `0x24`) nest one level only: each stores its return address in `0x1C($s0)`, and `0x80017EA4` clears it. A name inside a string that itself came through `0x1F` returns to that string, and the outer message ends with it, its `{waitpage}` lost. Put the outer message's tail into the inner string (`SYSD_RD_0_11_12558`, verified with a renamed hero in `work/qa/rename_hp/`).
 
 `0x80019E68(person, field)` points `name_table` at the typed name after name entry and on loading a save; before that it holds the defaults.
+
+## Phase 7 overlay findings — **verified**
+
+- **Writable `LBSM_O.LZ` runtime name buffers** (verified via PCSX-Redux write watchpoint on `0x801F4800` / `LBSM_O+0x0FD8` and live Items/Status screen check): `OVERLAY.GRP/LBSM_O.LZ` pools `0x1142C..0x11565` and `0x118E0..0x11A19` (`names` group, including the two `0x30`-byte full-name slots at `0x1155C..0x1158C` and `0x11A10..0x11A40`) are overwritten in RAM via `memcpy` at `LBSM_O+0x0FD8` when assembling party full names. They must stay in place and never release trailing zero slack to the string pool (`writable()` in `tools/insert.py`). Four `0x81 0x45` (`・`) joiner immediates sit at `0x0E74`/`0x0E90`, `0x0F04`/`0x0F20`, `0x0F94`/`0x0FB0`, and `0x1024`/`0x1040`; the Arts-tab `Details` X offset sits at `0x5E80`.
+- **`NAME.BIN` name-entry routines** (loaded at `0x801DE4B0`; verified in `tools/name.asm`, live PCSX-Redux name-entry checks and `tests/test_patch_ranges.py`):
+  - `0x801DF24C..0x801DF378` (file `0xD9C..0xEC8`): 6×24 two-byte character grid (`0x81 0x40` = skipped blank, `0x80 xx` = 9 px fixed ASCII cell, `0x01 0x07` row break).
+  - `0x801DEB40` (file `0x690..0x6E4`): `trim(a0=buf)` — strips leading/trailing `81 40`, maps interior `81 40` to ASCII space, and packs `80 xx` cells to 1-byte ASCII before validation/`strcmp`.
+  - `0x801DEE34` (file `0x984..0x9BC`): `non_empty(a0=buf)` — returns `1` if non-empty after `trim`, `-1` if empty.
+  - `0x801DF0F0` (file `0xC40..0xC98`): `load(a0=src, a1=dst)` — expands NUL-terminated 1-byte ASCII (≤8 chars) into 8 two-byte edit cells (`0x80 xx` / `0x81 0x40` + `00 00`).
+  - `0x801DF148` (file `0xC98..0xCD0`): `untrim(a0=buf)` — expands trimmed 1-byte ASCII back into 8 two-byte edit cells in place when the player chooses "No" to re-edit.
