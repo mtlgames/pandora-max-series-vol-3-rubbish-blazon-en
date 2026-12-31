@@ -75,6 +75,26 @@ class Place(unittest.TestCase):
         self.assertEqual(data[0:16], b"12345678" + bytes(8))
         self.assertEqual(data[16:32], b"abcdefgh" + bytes(8))
 
+    def test_table_writes_english_and_updates_pointers(self):
+        # Header + 2-entry offset table at 0x10..0x18 pointing to two 4-NUL-terminated strings.
+        s0_off, s1_off = 0x18, 0x2C
+        original = (
+            struct.pack("<IIIIII", 0x44, 0, 0, 0, s0_off, s1_off)
+            + b"OLD_STRING_ONE\0\0\0\0\0\0"
+            + b"OLD_STRING_TWO_PAD\0\0\0\0\0\0"
+        )
+        rows = [
+            Row("s0", s0_off, 14, b"Prologue: Park", [("abs", "10")]),
+            Row("s1", s1_off, 18, b"Day 1: Station", [("abs", "14")]),
+        ]
+        out, left = insert.table(original, rows)
+        self.assertEqual(left, [])
+        self.assertEqual(len(out), len(original))
+        self.assertNotEqual(out, original)
+        for r in rows:
+            ptr = struct.unpack_from("<I", out, int(r.refs[0][1], 16))[0]
+            self.assertEqual(out[ptr:ptr + len(r.new) + 4], r.new + bytes(4))
+
 
 class Cheapest(unittest.TestCase):
     def test_roundtrip_and_never_larger(self):

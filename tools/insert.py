@@ -216,7 +216,8 @@ def lists(original, rows):
 
 def table(original, rows):
     data = bytearray(original)
-    return bytes(data), place(data, rows, lambda r: 4, pointer(data))
+    left = place(data, rows, lambda r: 4, pointer(data))
+    return bytes(data), left
 
 
 def pair(data, where, base):
@@ -332,11 +333,6 @@ def code(original, rows, base):
             else:
                 a, b, _ = pair(data, where, base)
                 set_pair(data, a, b, base+at)
-        if base == EXE_BASE and r.off in SLOT_DIGIT:
-            sb = SLOT_DIGIT[r.off]
-            digit = re.search(rb"[Ss]lot 1", r.value())
-            require(digit, r.id)
-            set_pair(data, sb-4, sb, base+at+digit.end()-1)
 
     # a string that code loads, followed by one without a pointer, can be the base of an array: it stays
     order = sorted(rows, key=lambda r: r.off)
@@ -359,6 +355,14 @@ def code(original, rows, base):
         return True
 
     left = place(data, rows, lambda r: 4 if refs_of[r.id][0][0] == "rel" else 1, point, movable, writable)
+    if base == EXE_BASE:
+        for r in rows:
+            if r.off in SLOT_DIGIT:
+                sb = SLOT_DIGIT[r.off]
+                at = moved.get(r.off, r.off)
+                digit = re.search(rb"[Ss]lot 1", r.value())
+                require(digit, r.id)
+                set_pair(data, sb-4, sb, base+at+digit.end()-1)
     vacated = {off for off, at in moved.items() if at != off and off not in moved.values()}
     if vacated:
         stale = {off: refs for off, refs in scan_refs(bytes(data), base, vacated).items()

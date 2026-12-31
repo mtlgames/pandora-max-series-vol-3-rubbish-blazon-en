@@ -26,6 +26,7 @@ import pandora_lz  # noqa: E402
 import patches  # noqa: E402
 import romdiff  # noqa: E402
 import subs  # noqa: E402
+import text_ranges  # noqa: E402
 from text_sources import EXE, u32  # noqa: E402
 
 TREE = ROOT / "work/disc/tree"
@@ -225,9 +226,75 @@ def verify_battle_bin(orig, new, redrawn_keys, label, seen_pics=None):
     assert matched > 0, f"{label}: changed battle BIN had no redrawn block"
 
 
+def resolve_hi(data, where, base):
+    """Resolve a MIPS LUI + ADDIU/ORI/SB pair to a file offset."""
+    a, b = (int(x, 16) for x in where.split("+"))
+    hi = (u32(data, a) & 0xFFFF) << 16
+    lo_w = u32(data, b)
+    op = lo_w >> 26
+    low = lo_w & 0xFFFF
+    if op in (9, 40):  # addiu / sb (signed imm16)
+        imm = low - 0x10000 if low >= 0x8000 else low
+    elif op == 13:  # ori (unsigned imm16)
+        imm = low
+    else:
+        raise AssertionError(f"unexpected hi/lo op {op:#x} at {where}")
+    return hi + imm - base
+
+
+def verify_code_rows_resolved(key, orig, new, rows, base):
+    """Assert every row with English in EXE or an overlay resolves via every ref (or r.off) to its English bytes."""
+    rel_bases = {}
+    if base == insert.EXE_BASE:
+        for targets, _ in text_ranges.tables(orig):
+            rel_bases.update({where: target - u32(orig, where) for target, where in targets.items()})
+    extra = insert.scan_refs(orig, base, {r.off for r in rows})
+    expected = sum(1 for r in rows if r.value() is not None)
+    checked = 0
+    for r in rows:
+        v = r.value()
+        if v is None:
+            continue
+        merged = list(r.refs)
+        seen = {(k, w) for k, w in merged}
+        for k, w in extra.get(r.off, ()):
+            if (k, w) not in seen:
+                merged.append([k, w])
+                seen.add((k, w))
+        if merged:
+            for kind, where in merged:
+                if kind == "rel":
+                    w_off = int(where, 16)
+                    at = (u32(new, w_off) + rel_bases[w_off]) & 0xFFFFFFFF
+                elif kind == "ptr":
+                    at = u32(new, int(where, 16)) - base
+                elif kind == "hi":
+                    at = resolve_hi(new, where, base)
+                else:
+                    raise AssertionError(f"{key}: unexpected ref kind {kind} for {r.id}")
+                assert 0 <= at <= len(new) - len(v) - 1, f"{key}: {r.id} ref {kind}:{where} -> out of range {at:#x}"
+                assert new[at:at + len(v) + 1] == v + b"\x00", (
+                    f"{key}: {r.id} ref {kind}:{where} -> {new[at:at + len(v) + 1]!r}, expected {v + b'\\x00'!r}"
+                )
+        else:
+            assert new[r.off:r.off + len(v) + 1] == v + b"\x00", (
+                f"{key}: {r.id} at {r.off:#x} -> {new[r.off:r.off + len(v) + 1]!r}, expected {v + b'\\x00'!r}"
+            )
+        if base == insert.EXE_BASE and r.off in insert.SLOT_DIGIT:
+            sb = insert.SLOT_DIGIT[r.off]
+            d_at = resolve_hi(new, f"{sb - 4:X}+{sb:X}", base)
+            assert new[d_at:d_at + 1] == b"1" and new[d_at - 5:d_at] in (b"Slot ", b"slot "), (
+                f"{key}: SLOT_DIGIT for {r.id} points to {new[d_at - 5:d_at + 2]!r}"
+            )
+        checked += 1
+    assert checked == expected, f"{key}: checked {checked} rows, expected {expected}"
+    return checked
+
+
 def verify_text_leaf(key, orig, new, rows):
-    """Verify a decoded text leaf against its original bytes with tight romdiff/structural checks."""
+    """Verify a decoded text leaf against its original bytes with tight romdiff/structural checks and English resolution."""
     stem = Path(key).stem
+    expected = sum(1 for r in rows if r.value() is not None)
     if key.startswith("OVERLAY."):
         allowed = row_slot_spans(orig, rows, lambda r: 1,
                                  writable=lambda r: key == "OVERLAY.GRP/LBSM_O.LZ" and r.kind == "names")
@@ -262,27 +329,43 @@ def verify_text_leaf(key, orig, new, rows):
         assert_romdiff(orig, new, allowed, writes, key)
         if hook_spans:
             check_no_interior_branches(orig, insert.OVERLAY_BASE, hook_spans, key)
-        return
+        return verify_code_rows_resolved(key, orig, new, rows, insert.OVERLAY_BASE)
 
     if key.startswith(("LBSS.", "LBSO.")):
         width = {"QDAT": 50, "ADAT": 230, "DDAT": 350, "SDAT": 350, "RDAT": 350}.get(stem)
+        checked = 0
         if width:
             allowed = [(r.off, r.off + width) for r in rows]
             assert_romdiff(orig, new, allowed, [], key)
+            for r in rows:
+                v = r.value()
+                if v is None:
+                    continue
+                cut = v[:v.rindex(b" ", 0, width - 1)] if len(v) >= width else v
+                assert new[r.off:r.off + width] == cut.ljust(width, b"\x00"), f"{key}: {r.id} record mismatch"
+                checked += 1
         else:
             r, = rows
             assert r.off == 20 and u32(new, 0) == len(new) - 4, f"{key}: bad bonus size header"
             assert new[4:20] == orig[4:20], f"{key}: bonus header 4..20 modified"
             assert new[-4:] == b"\x00\x00\x00\x00", f"{key}: missing bonus trailer"
-            v = r.value() + bytes(4)
-            expected_body = orig[4:20] + v + bytes(-len(v) % 4)
+            v = r.value()
+            expected_body = orig[4:20] + v + bytes(4) + bytes(-(len(v) + 4) % 4)
             assert new == struct.pack("<I", len(expected_body) + 4) + expected_body + bytes(4), f"{key}: bonus mismatch"
-        return
+            assert r.refs, f"{key}: {r.id} missing abs ref"
+            for kind, where in r.refs:
+                assert kind == "abs"
+                ptr = u32(new, int(where, 16))
+                assert new[ptr:ptr + len(v) + 4] == v + bytes(4), f"{key}: {r.id} ref mismatch"
+            checked += 1
+        assert checked == expected, f"{key}: checked {checked} rows, expected {expected}"
+        return checked
 
     if key.endswith(".TXT"):
-        # Verify every byte outside the row spans matches orig verbatim.
+        # Verify every byte outside the row spans matches orig verbatim, and every row holds its English.
         pos = 0
         o_at = 0
+        checked = 0
         for r in sorted(rows, key=lambda r: r.off):
             gap = orig[o_at:r.off]
             assert new[pos:pos + len(gap)] == gap, f"{key}: non-text gap before {r.id} modified"
@@ -290,10 +373,13 @@ def verify_text_leaf(key, orig, new, rows):
             v = r.value()
             val = orig[r.off:r.off + r.size] if v is None else v
             assert new[pos:pos + len(val)] == val, f"{key}: row {r.id} mismatch"
+            if v is not None:
+                checked += 1
             pos += len(val)
             o_at = r.off + r.size
         assert new[pos:] == orig[o_at:], f"{key}: trailing bytes modified"
-        return
+        assert checked == expected, f"{key}: checked {checked} rows, expected {expected}"
+        return checked
 
     if key.endswith("SL_NAME2.BIN"):
         allowed = row_slot_spans(orig, rows, lambda r: 4)
@@ -303,7 +389,21 @@ def verify_text_leaf(key, orig, new, rows):
                 a = int(where, 16)
                 allowed.append((a, a + 4))
         assert_romdiff(orig, new, allowed, [], key)
-        return
+        checked = 0
+        for r in rows:
+            v = r.value()
+            if v is None:
+                continue
+            assert r.refs, f"{key}: {r.id} missing abs ref"
+            for kind, where in r.refs:
+                assert kind == "abs"
+                ptr = u32(new, int(where, 16))
+                assert new[ptr:ptr + len(v) + 4] == v + bytes(4), (
+                    f"{key}: {r.id} ref {where} -> {new[ptr:ptr + len(v) + 4]!r}, expected {v + bytes(4)!r}"
+                )
+            checked += 1
+        assert checked == expected, f"{key}: checked {checked} rows, expected {expected}"
+        return checked
 
     if key.endswith(".BIN"):  # ending song files (SUKI2.BIN, ED.BIN)
         assert len(new) >= len(orig), f"{key}: song shrank"
@@ -314,11 +414,24 @@ def verify_text_leaf(key, orig, new, rows):
                 a = int(where, 16)
                 allowed.append((a, a + 4))
         assert_romdiff(orig, new[:len(orig)], allowed, [], f"{key}:prefix")
+        checked = 0
         for r in rows:
-            for _, where in r.refs:
-                ptr = u32(new, int(where, 16))
-                assert 0 <= ptr < len(new), f"{key}: out-of-range pointer {ptr:#x} at {where}"
-        return
+            v = r.value()
+            if v is None:
+                continue
+            if r.refs:
+                for kind, where in r.refs:
+                    assert kind == "abs"
+                    ptr = u32(new, int(where, 16))
+                    assert 0 <= ptr <= len(new) - len(v) - 1, f"{key}: out-of-range pointer {ptr:#x} at {where}"
+                    assert new[ptr:ptr + len(v) + 1] == v + b"\x00", (
+                        f"{key}: {r.id} ref {where} -> {new[ptr:ptr + len(v) + 1]!r}, expected {v + b'\\x00'!r}"
+                    )
+            else:
+                assert (v + b"\x00") in new, f"{key}: unreferenced row {r.id} missing from built file"
+            checked += 1
+        assert checked == expected, f"{key}: checked {checked} rows, expected {expected}"
+        return checked
 
     # VM .DAT scripts
     orig_tail, new_tail = u32(orig, 0), u32(new, 0)
@@ -335,6 +448,23 @@ def verify_text_leaf(key, orig, new, rows):
     writes = [(at, insert.TIME_CARD_OLD, insert.TIME_CARD_NEW, f"time_card@{at:#x}")
               for at in insert.TIME_CARDS.get(key, ())]
     assert_romdiff(orig[:orig_tail], new[:orig_tail], allowed, writes, key)
+    checked = 0
+    for r in rows:
+        v = r.value()
+        if v is None:
+            continue
+        end_n = 4 if r.kind == "dialogue" else 1
+        assert r.refs, f"{key}: {r.id} missing abs ref"
+        for kind, where in r.refs:
+            assert kind == "abs"
+            ptr = u32(new, int(where, 16))
+            assert ptr + len(v) + end_n <= new_tail, f"{key}: {r.id} overflows string pool"
+            assert new[ptr:ptr + len(v) + end_n] == v + bytes(end_n), (
+                f"{key}: {r.id} ref {where} -> {new[ptr:ptr + len(v) + end_n]!r}, expected {v + bytes(end_n)!r}"
+            )
+        checked += 1
+    assert checked == expected, f"{key}: checked {checked} rows, expected {expected}"
+    return checked
 
 
 @pytest.fixture(scope="module")
@@ -445,6 +575,7 @@ def test_built_disc_exe_allowed_ranges(built_disc):
 
     assert_romdiff(orig, new, allowed, writes, EXE)
     check_no_interior_branches(orig, insert.EXE_BASE, [(0x7F70, 0x7FC8)], EXE)
+    verify_code_rows_resolved(EXE, orig, new, rows, insert.EXE_BASE)
 
 
 def test_built_disc_all_files_and_leaves(built_disc):
@@ -463,6 +594,7 @@ def test_built_disc_all_files_and_leaves(built_disc):
     expected_subs = {m: subs.cue_file(movie, path) for m, (movie, path) in subs.MOVIES.items()}
 
     checked_texts = {}
+    checked_rows = {}
     seen_locations = set()
     seen_fonts = 0
     seen_subs = set()
@@ -490,7 +622,11 @@ def test_built_disc_all_files_and_leaves(built_disc):
                     a = archives.Archive(a.read(idx))
                 raw = a.read(pos[-1])
                 raw = pandora_lz.decompress(raw)[0] if key.endswith(".LZ") else raw
-                verify_text_leaf(key, raw, raw, rows_by_key[key])
+                if key in checked_texts:
+                    assert raw == checked_texts[key], f"{arch}{pos}: duplicate copy of {key} differs"
+                else:
+                    checked_rows[key] = verify_text_leaf(key, raw, raw, rows_by_key[key])
+                    checked_texts[key] = raw
             continue
 
         for pos, mname, od, nd in walk_leaves(top_name, od_arch, nd_arch):
@@ -501,7 +637,7 @@ def test_built_disc_all_files_and_leaves(built_disc):
             if top_name == "OVERLAY.GRP" and mname.upper() in expected_subs:
                 assert len(od) == 4, f"{label}: expected 4-byte original dummy overlay"
                 if loc in locations:
-                    assert not rows_by_key[locations[loc]], f"{label}: subtitle dummy overlay unexpectedly has text rows"
+                    assert not rows_by_key.get(locations[loc]), f"{label}: subtitle dummy overlay unexpectedly has text rows"
                     seen_locations.add(loc)
                 raw, _ = pandora_lz.decompress(nd)
                 assert raw == expected_subs[mname.upper()], f"{label}: subtitle cue payload mismatch"
@@ -517,7 +653,7 @@ def test_built_disc_all_files_and_leaves(built_disc):
                 if key in checked_texts:
                     assert n_raw == checked_texts[key], f"{label}: duplicate copy of {key} differs"
                 else:
-                    verify_text_leaf(key, o_raw, n_raw, rows_by_key[key])
+                    checked_rows[key] = verify_text_leaf(key, o_raw, n_raw, rows_by_key[key])
                     checked_texts[key] = n_raw
                 continue
 
@@ -550,6 +686,12 @@ def test_built_disc_all_files_and_leaves(built_disc):
                 raise AssertionError(f"unexpected changed leaf: {label}")
 
     assert seen_locations == set(locations), f"missed text locations: {set(locations) - seen_locations}"
+    non_exe_keys = {k for k in rows_by_key if k != EXE}
+    assert set(checked_rows) == non_exe_keys, f"missed text keys: {non_exe_keys - set(checked_rows)}"
+    expected_non_exe = sum(1 for k in non_exe_keys for r in rows_by_key[k] if r.value() is not None)
+    assert sum(checked_rows.values()) == expected_non_exe, (
+        f"checked {sum(checked_rows.values())} non-EXE English rows, expected {expected_non_exe}"
+    )
     assert seen_subs == set(expected_subs), f"missed subtitle overlays: {set(expected_subs) - seen_subs}"
     assert seen_fonts == 21, f"expected 21 patched fonts, got {seen_fonts}"
     assert seen_pics == set(redrawn_pics), f"redrawn pictures missing from built disc: {[redrawn_pics[k][1] for k in set(redrawn_pics) - seen_pics]}"
