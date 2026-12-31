@@ -21,7 +21,7 @@ enemy	px	144	work/qa/marker/enemies/final.png	1 1 enemies 256x20, battle column 
 enemy-profile	px	280	work/qa/marker/enemies/final.png	1 5 enemies 320x80, allow side margins
 equipment	px	128	work/qa/marker/menu_equip/final.png	0 1 menu_equip 128x18
 shop	px	128	work/qa/marker/shop_general/final.png	0 1 shop_general list before price
-item-info	px	256	work/qa/marker/menu_equip/final.png	0 3 menu_equip 256x48
+item-info	px	256	work/qa/marker/menu_equip/final.png	0 3 menu_equip 256x48 and Triangle details 250x48 (auto-wrapped by latin.asm)
 shop-info	px	280	work/qa/marker/shop_general/final.png	0 4 shop_general 312x64, gutter allowance
 skill	px	144	work/qa/marker/menu_dic_skills/final.png	0 1 menu_status 144x18
 skill-info	px	256	work/qa/marker/limits/skill-info.png	0 3 menu_status 256x64, 18px pitch
@@ -60,13 +60,13 @@ notice	px	256	work/qa/marker/qa2/final.png	0 1 qa2 256x18
 notice-body	px	288	work/qa/marker/qa2/final.png	0 11 qa2 288x208, 18px pitch
 rules	px	288	work/qa/marker/qa3/final.png	0 13 qa3 288x240, 17px pitch
 letters	px	288	work/qa/marker/omake_qa_entry/final.png	2 14 omake_qa_entry 288x256, 18px pitch
-postcard	px	180	work/qa/marker/manga/final.png	1 11 manga 180x220, 19px pitch
+postcard	px	144	work/qa/marker/manga/final.png	1 11 manga 144x220 visible right of frame (x=168..312), 19px pitch
 concept	px	288	work/qa/marker/concept/final.png	0 10 concept and concept2 288x240, 24px pitch
 gallery-help	px	220	work/qa/marker/gallery_cg_entry/final.png	0 3 gallery_cg_entry 220x64
 counter	px	64	work/qa/marker/concept/final.png	0 1 concept 64x18
 girl	px	100	work/qa/marker/girls/final.png	0 1 girls 100x18
 place	px	144	work/qa/marker/girls/f001700.png	0 1 girls 144x18
-profile	px	220	work/qa/marker/girls/final.png	0 7 girls 220x128
+profile	px	120	work/qa/marker/girls/final.png	0 7 girls 120x128 clear left of portrait (x=40..160)
 minigame	px	240	work/qa/marker/king/final.png	0 3 king 260x80 and LBSG_O+b830 240x54
 timer	px	20	work/qa/marker/minigame_15puzzle/final.png	1 1 minigame_15puzzle 20x36 per XY
 king-guide	px	256	work/qa/marker/limits/king-guide.png	1 1 KNGM_0+39c4 256x20

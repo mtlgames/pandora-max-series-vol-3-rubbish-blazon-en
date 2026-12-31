@@ -158,7 +158,9 @@ def edit_save(
     mp: int | None = None,
     stats: int | None = None,
     all_items: int | None = None,
+    all_categories: int | None = None,
     items: dict[int, int] | None = None,
+    equip_map: dict[int, tuple[int, int, int]] | None = None,
     story_flags: dict[int, int] | None = None,
     unlock_all: bool = False,
     hero_name: str | None = None,
@@ -202,6 +204,11 @@ def edit_save(
         qty = max(0, min(99, all_items))
         for i in range(1, 200):
             card[sd + 0x0032 + i] = qty
+    if all_categories is not None:
+        qty = max(0, min(99, all_categories))
+        for lo, hi in ((1, 100), (100, 124), (200, 227), (300, 346), (400, 412), (500, 512), (600, 615), (700, 752), (900, 956)):
+            for i in range(lo, hi):
+                card[sd + 0x0032 + i] = qty
     if items:
         for idx, qty in items.items():
             card[sd + 0x0032 + idx] = max(0, min(99, qty))
@@ -215,7 +222,7 @@ def edit_save(
         for idx, val in story_flags.items():
             _set_bit(card, sd + 0x04B2, idx, val)
 
-    for base in CHAR_BASES:
+    for cid, base in enumerate(CHAR_BASES):
         lv, exp, mhp, chp, mmp, cmp_, st, df, it, ag = struct.unpack_from("<BIHHHHHHHH", card, sd + base)
         if level is not None:
             lv = max(1, min(99, level))
@@ -227,6 +234,8 @@ def edit_save(
         if stats is not None:
             st = df = it = ag = max(1, min(500, stats))
         struct.pack_into("<BIHHHHHHHH", card, sd + base, lv, exp, mhp, chp, mmp, cmp_, st, df, it, ag)
+        if equip_map and cid in equip_map:
+            struct.pack_into("<HHH", card, sd + base + 21, *equip_map[cid])
 
     if hero_name is not None:
         _set_tagged_sjis(card, sd + 0x09FC, 36, hero_name)
@@ -289,6 +298,43 @@ def make_cases(rom: Path, out_dir: Path) -> list[Path]:
     return made
 
 
+def make_stress(rom: Path, out_dir: Path) -> list[Path]:
+    base = ensure_base_mcd(out_dir / "base.mcd", rom)
+    made = []
+    # 1. Widest names, equipment, title, max numbers, full inventory & encyclopedia
+    made.append(edit_save(
+        base, out_dir / "stress_widest.mcd",
+        loc="tarta", title_idx=7, money=9999999, party=[0, 1, 2, -1],
+        level=99, hp=999, mp=999, stats=500, all_categories=99, unlock_all=True,
+        equip_map={
+            0: (89, 216, 337),  # Sacred Tree Staff, Matador's Muleta, Hero-Brand Cloak
+            1: (122, 0, 314),   # Earth Dragon Fang, Great Tree Armor
+            2: (57, 210, 331),  # Sword of Madness, Battle Umbrella, Cinderella Dress
+            3: (115, 0, 337),   # Thunder God Drum, Hero-Brand Cloak
+            4: (40, 217, 314),  # Dragon Fauchard, Shoulder Shield, Great Tree Armor
+        },
+        hero_name="WWWWWWWW", hero_nick="WWWWWWWW", pril_name="WWWWWWWW",
+        playtime_frames=60 * 3600 * 999 + 60 * 60 * 59 + 60 * 59,
+    ))
+    # 2. Singular values (1 dawa, qty 1, Lv 1, 1-letter name, 1 party member)
+    made.append(edit_save(
+        base, out_dir / "stress_singular.mcd",
+        loc="setima", money=1, party=[0, -1, -1, -1],
+        level=1, hp=10, mp=0, stats=1, all_categories=1, unlock_all=False,
+        hero_name="A", hero_nick="A", pril_name="A",
+        playtime_frames=60,
+    ))
+    # 3. Normal mid-game 3-member party (Alfred, Irisha, Phorkyas) & standard English names
+    made.append(edit_save(
+        base, out_dir / "stress_mid.mcd",
+        loc="tarta", money=54321, party=[0, 1, 2, -1],
+        level=50, hp=500, mp=250, stats=150, all_categories=10, unlock_all=True,
+        hero_name="Alfred", hero_nick="Al", pril_name="Prill",
+        playtime_frames=60 * 3600 * 12 + 60 * 60 * 34 + 60 * 56,
+    ))
+    return made
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -320,6 +366,10 @@ def main():
     p_mc.add_argument("--rom", type=Path, default=ROOT / "build/rubbish_blazon_en.cue")
     p_mc.add_argument("--out-dir", type=Path, default=ROOT / "work/saves")
 
+    p_ms = sub.add_parser("make-stress", help="generate Phase 8 stress saves in work/saves/stress_*.mcd")
+    p_ms.add_argument("--rom", type=Path, default=ROOT / "build/rubbish_blazon_en.cue")
+    p_ms.add_argument("--out-dir", type=Path, default=ROOT / "work/saves")
+
     a = ap.parse_args()
     if a.cmd == "inspect":
         print(json.dumps(inspect_save(a.mcd), ensure_ascii=False, indent=2))
@@ -336,6 +386,9 @@ def main():
         print(f"wrote {out}")
     elif a.cmd == "make-cases":
         for p in make_cases(a.rom, a.out_dir):
+            print(f"wrote {p}")
+    elif a.cmd == "make-stress":
+        for p in make_stress(a.rom, a.out_dir):
             print(f"wrote {p}")
 
 

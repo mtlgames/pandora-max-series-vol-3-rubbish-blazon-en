@@ -273,7 +273,7 @@ def title_thumbnails():
             for x in range(2, 58):
                 px[x, y] = tuple(round(s + (255 - s) * t) for s in start) + (255,)
         ink, edge = ((52, 46, 40, 255), (16, 14, 12, 255)) if grey else ((198, 0, 24, 255), (24, 0, 0, 255))
-        for text, size, y in (("Shisha no", 12, 54), ("Yobu", 13, 66), ("Yakata", 15, 78)):
+        for text, size, y in (("Shisha no", 11, 47), ("Yobu", 12, 57), ("Yakata", 13, 67)):
             put(im, squeeze(word(text, NARROW, size, ink, edge, 1), 53), 30, y)
         done(name, im, "死者の呼ぶ館", TITLE, "Vol. 2 title card")
 
@@ -440,36 +440,58 @@ def help_panel():
 # ---- Gocha Chill ------------------------------------------------------------------------------------------------------
 
 def title_pieces():
-    """The same cut and lettering as the first game's episode titles (white, thick blue outline, one baseline)."""
+    """The same cut and lettering as the first game's episode titles (white, thick blue outline, one baseline).
+    Places the three phrases across the 5 sprite slots (screen x=38..276) so word spaces fall cleanly on the 1-2px
+    hardware seams between M022/M023 (dx=108..109) and M024/M025 (dx=194..196), eliminating all mid-letter slits."""
     scale, size, outline, base = 8, 19, 2.5, 4
-    for n, jp, en in (("021", "チル", "Chill"), ("022", "ちゃん、", "-chan"), ("023", "遭難", "Gets"),
-                      ("024", "する", "Lost"), ("025", "の巻", "!")):
+    text = "Chill-chan Gets Very Lost!"
+    # Exact screen x-offsets relative to M021_0's left edge (x=38 on 320px screen): total span 238px
+    pieces = (("021", "チル", 0), ("022", "ちゃん、", 42), ("023", "遭難", 109),
+              ("024", "する", 154), ("025", "の巻", 196))
+    ref = original("TGRAPH.GRP/M021_0.DIV")
+    seen = Counter(c[:3] for c in ref.getdata() if c[3])
+    white = max(seen, key=sum)
+    blue = max((c for c in seen if c[2] > c[0] + 80), key=seen.get)
+    full_w, full_h = 238, 23
+    f = font(ROUND, size * scale)
+    stroke = round(outline * scale)
+
+    def render_phrase(phrase, max_w):
+        left, _, right, _ = f.getbbox(phrase, stroke_width=stroke, anchor="ls")
+        pw = right - left
+        m_in = Image.new("L", (pw, full_h * scale))
+        m_out = Image.new("L", (pw, full_h * scale))
+        ImageDraw.Draw(m_in).text((-left, (22 - base) * scale), phrase, font=f, fill=255, anchor="ls", stroke_width=0)
+        ImageDraw.Draw(m_out).text((-left, (22 - base) * scale), phrase, font=f, fill=255, anchor="ls",
+                                   stroke_width=stroke, stroke_fill=255)
+        tw = min(round(pw / scale), max_w)
+        return m_in.resize((tw, full_h), Image.BOX), m_out.resize((tw, full_h), Image.BOX)
+
+    inner = Image.new("L", (full_w, full_h))
+    outer = Image.new("L", (full_w, full_h))
+    # Place each phrase with uniform ~5px word spacing so gaps at dx=108..109 and dx=194..196 sit inside spaces
+    p1_in, p1_out = render_phrase("Chill-chan", 92)
+    p2_in, p2_out = render_phrase("Gets Very", 80)
+    p3_in, p3_out = render_phrase("Lost!", 42)
+    for (mi, mo), dx in (((p1_in, p1_out), 107 - p1_in.width),
+                         ((p2_in, p2_out), 112),
+                         ((p3_in, p3_out), 196)):
+        inner.paste(mi, (dx, 0))
+        outer.paste(mo, (dx, 0))
+
+    banner = Image.composite(Image.new("RGB", (full_w, full_h), white),
+                             Image.new("RGB", (full_w, full_h), blue), inner).convert("RGBA")
+    solid = outer.point(lambda a: 255 if a >= 110 else 0)
+    outside = Image.new("L", (full_w + 2, full_h + 2))
+    outside.paste(solid, (1, 1))
+    ImageDraw.floodfill(outside, (0, 0), 128)
+    banner.putalpha(outside.crop((1, 1, full_w + 1, full_h + 1)).point(lambda a: 0 if a == 128 else 255))
+
+    for n, jp, dx in pieces:
         name = f"TGRAPH.GRP/M{n}_0.DIV"
-        was = original(name)
-        w, h = was.size
-        seen = Counter(c[:3] for c in was.getdata() if c[3])
-        white = max(seen, key=sum)
-        blue = max((c for c in seen if c[2] > c[0] + 80), key=seen.get)
-        f = font(ROUND, size * scale)
-        stroke = round(outline * scale)
-        left, _, right, _ = f.getbbox(en, stroke_width=stroke, anchor="ls")
-        big = (max(right - left, w * scale), h * scale)
-        slack = big[0] - (right - left)
-        x = {"021": slack, "022": 0}.get(n, slack // 2) - left
-
-        def mask(width):
-            m = Image.new("L", big)
-            ImageDraw.Draw(m).text((x, (h - base) * scale), en, font=f, fill=255, anchor="ls", stroke_width=width,
-                                   stroke_fill=255)
-            return m.resize((w, h), Image.BOX)
-
-        out = Image.composite(Image.new("RGB", (w, h), white), Image.new("RGB", (w, h), blue), mask(0)).convert("RGBA")
-        solid = mask(stroke).point(lambda a: 255 if a >= 110 else 0)
-        outside = Image.new("L", (w + 2, h + 2))
-        outside.paste(solid, (1, 1))
-        ImageDraw.floodfill(outside, (0, 0), 128)
-        out.putalpha(outside.crop((1, 1, w + 1, h + 1)).point(lambda a: 0 if a == 128 else 255))
-        done(name, out, jp, en, "episode title, five pieces: Chill-chan Gets Lost!")
+        w, h = original(name).size
+        piece = banner.crop((dx, 0, dx + w, h))
+        done(name, piece, jp, text, "episode title, five pieces: Chill-chan Gets Very Lost!")
 
 
 S = 4

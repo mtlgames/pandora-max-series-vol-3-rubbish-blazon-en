@@ -1,0 +1,9 @@
+# Strings genuinely unreachable or not rendered by the game's TextBox engine
+EXE_5CEF4	PS1 BIOS memory card manager title header; read by PS1 BIOS, not game TextBox (verified by tests/test_patch_ranges.py and save.py)
+SYSD_SUKI2_004E6	Unreachable ending song lyric: no entry in SUKI2.BIN's timing table points to it (verified in Phase 6)
+OVERLAY_NAME_00D9C	NAME.BIN keyboard grid row 1; drawn cell-by-cell by NAME.BIN, not TextBox (verified in name_entry visual QA sheet)
+OVERLAY_NAME_00DCE	NAME.BIN keyboard grid row 2; drawn cell-by-cell by NAME.BIN, not TextBox (verified in name_entry visual QA sheet)
+OVERLAY_NAME_00E00	NAME.BIN keyboard grid row 3; drawn cell-by-cell by NAME.BIN, not TextBox (verified in name_entry visual QA sheet)
+OVERLAY_NAME_00E32	NAME.BIN keyboard grid row 4; drawn cell-by-cell by NAME.BIN, not TextBox (verified in name_entry visual QA sheet)
+OVERLAY_NAME_00E64	NAME.BIN keyboard grid row 5; drawn cell-by-cell by NAME.BIN, not TextBox (verified in name_entry visual QA sheet)
+OVERLAY_NAME_00E96	NAME.BIN keyboard grid row 6; drawn cell-by-cell by NAME.BIN, not TextBox (verified in name_entry visual QA sheet)

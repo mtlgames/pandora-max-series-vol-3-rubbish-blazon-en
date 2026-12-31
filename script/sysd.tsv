@@ -5,8 +5,8 @@ SYSD_BT_ITEM_03EDE	dialogue	Fair Luck	小吉	SYSD.GRP/BT_ITEM.DAT	3EDE	4	abs:183
 SYSD_BT_ITEM_03EE6	dialogue	Good Luck	中吉	SYSD.GRP/BT_ITEM.DAT	3EE6	4	abs:193
 SYSD_BT_ITEM_03EEE	dialogue	Great Luck	大吉	SYSD.GRP/BT_ITEM.DAT	3EEE	4	abs:1A3
 SYSD_BT_ITEM_03EF6	dialogue	The enemy left a treasure chest.[n]So, what should I do?[n]...Oh, I've got [str].	敵は宝箱を置いて{wrap:01}いっ{wrap:01}た。{nl}さ{wrap:01}て、どうする{wrap:01}か？{nl}…ちなみに今のオレの運勢は{str}{wrap:01}だ。	SYSD.GRP/BT_ITEM.DAT	3EF6	93	abs:1FE
-SYSD_BT_ITEM_03F57	dialogue	Open it	開ける	SYSD.GRP/BT_ITEM.DAT	3F57	6	abs:234
-SYSD_BT_ITEM_03F61	dialogue	Don't open it	開けない	SYSD.GRP/BT_ITEM.DAT	3F61	8	abs:244
+SYSD_BT_ITEM_03F57	dialogue	Open	開ける	SYSD.GRP/BT_ITEM.DAT	3F57	6	abs:234
+SYSD_BT_ITEM_03F61	dialogue	Leave	開けない	SYSD.GRP/BT_ITEM.DAT	3F61	8	abs:244
 SYSD_BT_ITEM_03F6D	dialogue	I tossed the treasure chest	{clear}オレは宝箱を投げ	SYSD.GRP/BT_ITEM.DAT	3F6D	18	abs:45C
 SYSD_BT_ITEM_03F83	dialogue	 away.	捨て{wrap:01}た。{waitpage}	SYSD.GRP/BT_ITEM.DAT	3F83	13	abs:4BF
 SYSD_BT_ITEM_03F94	dialogue	Whoooooa![n]Yes! It's Great Luck!	{clear}うおおおおお{wrap:02}おっ！{nl}{wrap:01}やっ{wrap:01}た！　大吉{wrap:01}だ！{waitpage}	SYSD.GRP/BT_ITEM.DAT	3F94	54	abs:5CA
@@ -6108,7 +6108,7 @@ SYSD_RU01_03_0F11D	dialogue	I was just in there the other day! I barely made it 
 SYSD_RU01_03_0F18A	dialogue	Nooo! No way, I'm not going!!	{name:00}{nl}{pair}「{indent}いや{wrap:02}だー！{speed:05}{beat}{speed:7F}　オ{wrap:02}レぁ、行か{wrap:01}ねー{wrap:03}ぞっ!!」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F18A	71	abs:189F
 SYSD_RU01_03_0F1D5	dialogue	Stop your sniveling! If you think you can get a beautiful physique the easy way, you've got another think coming!	{wrap:01}ターレス{nl}{pair}「{indent}情けないことをい{wrap:01}うん{wrap:01}じゃな{wrap:01}い！{speed:05}{beat}{speed:7F}{nl}簡単に肉体美を手に入れよう{wrap:01}なんて{nl}ムシが良すぎというものだ{wrap:02}ぞ！」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F1D5	142	abs:18DA
 SYSD_RU01_03_0F267	dialogue	I keep telling youuu, I don't WANT a beautiful physique!	{name:00}{nl}{pair}「{indent}だからオレは肉体美{wrap:01}なんて{nl}欲しくな{wrap:01}いっての{wrap:03}にー！」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F267	74	abs:18F3
-SYSD_RU01_03_0F2B5	dialogue	Hah-hah-hah, you just won't listen to reason, will you? ......Then I have no choice.	{wrap:01}ターレス{nl}{pair}「{indent}{wrap:01}ハッ{wrap:01}ハッ{wrap:01}ハ、{speed:03}{beat}{speed:7F}{nl}聞き分けの無いヤツだな{wrap:01}～。{speed:05}{beat}{speed:7F}{nl}{speed:03}………{speed:7F}仕方な{wrap:01}い」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F2B5	118	abs:192E
+SYSD_RU01_03_0F2B5	dialogue	Hah-hah-hah, you just won't listen to reason, will you?[n]......Then I have no choice.	{wrap:01}ターレス{nl}{pair}「{indent}{wrap:01}ハッ{wrap:01}ハッ{wrap:01}ハ、{speed:03}{beat}{speed:7F}{nl}聞き分けの無いヤツだな{wrap:01}～。{speed:05}{beat}{speed:7F}{nl}{speed:03}………{speed:7F}仕方な{wrap:01}い」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F2B5	118	abs:192E
 SYSD_RU01_03_0F32F	dialogue	Gwagh!!	{name:00}{nl}{pair}「{indent}グ{wrap:03}ハッ!!」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F32F	28	abs:19D9
 SYSD_RU01_03_0F34F	dialogue		{name:00}{nl}{pair}「{indent}{speed:03}………{speed:7F}{wrap:01}＿」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F34F	34	abs:1B1C
 SYSD_RU01_03_0F375	dialogue	...What is it, [Alfred]?	{wrap:01}ターレス{nl}{pair}「{indent}…{wrap:01}なん{wrap:01}だ？{wrap:02}　{name:00}？」{outdent}{waitpage}	SYSD.GRP/RU01_03.DAT	F375	51	abs:1BB4
@@ -6874,7 +6874,7 @@ SYSD_RU02_00_0D51C	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐�
 SYSD_RU03_00_054E3	title	Chibi Goes to Setima	竜の子とセティマに	SYSD.GRP/RU03_00.DAT	54E3	18	abs:D52
 SYSD_RU03_00_05DF4	dialogue	We chased the missing Irisha all the way to Mt. Blama, and there we got word that she'd headed for Setima. And so, here we are, on our way to Setima, but...	行方不明に{wrap:01}なったイ{wrap:01}リー{wrap:01}シャを{wrap:01}追って{nl}ブ{wrap:01}レーマ山まで辿り着いたオレ達は{nl}そこ{wrap:01}で、{speed:03}{beat}{speed:7F}イ{wrap:01}リー{wrap:01}シャがセ{wrap:01}ティマに{nl}向{wrap:01}かったという情報を手に入れ{wrap:01}た。{speed:05}{beat}{speed:7F}{nl}そうし{wrap:01}て、{speed:03}{beat}{speed:7F}{wrap:01}今、{speed:03}{beat}{speed:7F}セ{wrap:01}ティマに向{wrap:01}かって{nl}いるのだが{wrap:01}…。{waitpage}	SYSD.GRP/RU03_00.DAT	5DF4	266	abs:D96
 SYSD_RU03_00_05F02	dialogue	Why do I have to walk around in this getup, carrying this thing!!!!	{name:00}{nl}{pair}「{indent}{wrap:01}なんでオレが{wrap:01}こんな{wrap:01}カッコで{nl}{wrap:01}こんなモノを抱えて行かなく{wrap:01}ちゃ{nl}ならな{wrap:01}いん{wrap:05}だ！！！！」{outdent}{waitpage}	SYSD.GRP/RU03_00.DAT	5F02	118	abs:E96
-SYSD_RU03_00_05F7C	dialogue	We have no choice. Had we left the baby where it was, it would only have grown weaker,[page]and the best camouflage is to make it look as though a woman were carrying her child.[page]...Besides, the creature appears to have taken a liking to you.	{wrap:01}フォル{wrap:01}キュアス{nl}{pair}「{indent}仕方なかろ{wrap:01}う。{speed:05}{beat}{speed:7F}{nl}このままあそこに置いておいても{nl}{wrap:01}赤ん坊は衰弱する一方だ{wrap:01}し、{waitline}カモフ{wrap:01}ラー{wrap:01}ジュするには女が子供を{nl}抱いている様に見せるの{wrap:01}が、{speed:03}{beat}{speed:7F}{nl}１番なの{wrap:01}だ。{waitline}…それにそいつ{wrap:01}は、{speed:03}{beat}{speed:7F}どうもお前が{nl}気に{wrap:01}入ったらし{wrap:01}い」{outdent}{waitpage}	SYSD.GRP/RU03_00.DAT	5F7C	288	abs:EA1
+SYSD_RU03_00_05F7C	dialogue	We have no choice. Leaving the baby there would only make it grow weaker,[page]and the best camouflage is to make it look as though a woman were carrying her child.[page]...Besides, the creature appears to have taken a liking to you.	{wrap:01}フォル{wrap:01}キュアス{nl}{pair}「{indent}仕方なかろ{wrap:01}う。{speed:05}{beat}{speed:7F}{nl}このままあそこに置いておいても{nl}{wrap:01}赤ん坊は衰弱する一方だ{wrap:01}し、{waitline}カモフ{wrap:01}ラー{wrap:01}ジュするには女が子供を{nl}抱いている様に見せるの{wrap:01}が、{speed:03}{beat}{speed:7F}{nl}１番なの{wrap:01}だ。{waitline}…それにそいつ{wrap:01}は、{speed:03}{beat}{speed:7F}どうもお前が{nl}気に{wrap:01}入ったらし{wrap:01}い」{outdent}{waitpage}	SYSD.GRP/RU03_00.DAT	5F7C	288	abs:EA1
 SYSD_RU03_00_060A0	dialogue	Chibi	ちび{nl}	SYSD.GRP/RU03_00.DAT	60A0	6	abs:F68
 SYSD_RU03_00_060AA	dialogue	Pigyaa!	{pair}「{indent}ぴ{wrap:01}ぎゃ{wrap:01}あ」{outdent}{waitpage}	SYSD.GRP/RU03_00.DAT	60AA	26	abs:F7D
 SYSD_RU03_00_060C8	dialogue	...What good is it being liked by a dragon? It hasn't gotten any sicker on the road, and it's got more pep than I expected.[page]But this little thing... The more I look at it, the weirder this dragon looks.	…ドラ{wrap:01}ゴンに気に入られても{wrap:02}なー。{speed:05}{beat}{speed:7F}{nl}旅の途中で具合が悪くなる事もな{wrap:01}く、{speed:03}{beat}{speed:7F}{nl}意外と元気{wrap:01}だ。{waitline}で{wrap:01}も、{speed:03}{beat}{speed:7F}コイツ{speed:03}……{wrap:01}…{speed:7F}、{speed:03}{beat}{speed:7F}{nl}見れば見るほど変なドラ{wrap:01}ゴンだ{wrap:01}な。{waitpage}	SYSD.GRP/RU03_00.DAT	60C8	204	abs:F96
@@ -7046,20 +7046,20 @@ SYSD_SISYA_Y_072CC	dialogue	Image selection error	画像選択エ{wrap:01}ラー
 SYSD_SISYA_Y_072E3	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	SYSD.GRP/SISYA_Y.DAT	72E3	19	abs:4D2F
 SYSD_SISYA_Y_072FA	dialogue	Next internal process goes here. [c6][str]	{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	SYSD.GRP/SISYA_Y.DAT	72FA	50	abs:5F23
 SYSD_SISYA_Y_07347	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐：{color:06}	SYSD.GRP/SISYA_Y.DAT	7347	23	abs:5FA0
-SYSD_STAFF_081B0	dialogue	Lead Programming[n]  Takashi Ouchi[n] [n] [n] [n] [n] Programming[n]  Dai Kobayakawa[n]  Tetsuya Kawahara[n]  Tsuyoshi Sakai	{spacing:01}{leading:02}　メ{wrap:01}インプログラム{nl}　　大内　　崇{nl}　{nl}　{nl}　{nl}　{nl}　プログラム{nl}　　小早川　大{nl}　　河原　哲也{nl}　　坂井　　剛{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	81B0	139	abs:2F1
-SYSD_STAFF_0823F	dialogue	[n] [n] [n] [n] Game Design[n]  Kenji Aida[n]  Makoto Takagi[n]  Akira Nishizawa[n]  Hirotaka Ishiyama	{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　{wrap:01}ゲームデザ{wrap:01}イン{nl}　　會田　健二{nl}　　高木　　真{nl}　　西沢　　暁{nl}　　石山　博貴{nl}　{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	823F	130	abs:2FC
-SYSD_STAFF_082C5	dialogue	[n] Scenario[n]  Keiko Wada[n] [n] [n] [n] [n] [n] [n] Character Design[n]  Yasuyuki Syuri	{spacing:01}{leading:02}　{nl}　シナリオ{nl}　　和田　慶子{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}キャラク{wrap:01}ターデザ{wrap:01}イン{nl}　　珠梨やすゆき{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	82C5	125	abs:307
-SYSD_STAFF_08346	dialogue	Production & Copyright[n]   Pandora Box Co., Ltd.	{spacing:01}{leading:02}　　　製作著作{nl}　　　株式会社{wrap:01}パンドラ{wrap:01}ボックス{nl}	SYSD.GRP/STAFF.DAT	8346	60	abs:312
-SYSD_STAFF_08386	dialogue	[n] Art Direction[n]  Kaori Ueno[n]  Takamitsu Okutomo[n] [n] [n] [n] [n] Character Graphics[n]  Yasuyuki Syuri[n]  Sachiko Ito	{clear}{spacing:01}{leading:02}　{nl}　{wrap:01}アート{wrap:01}ディレク{wrap:01}ター{nl}　　上野かおり{nl}　　奥友　孝充{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}キャラク{wrap:01}ターグラ{wrap:02}フィック{nl}　　珠梨やすゆき{nl}　　伊藤　幸子{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8386	174	abs:3B9
-SYSD_STAFF_08438	dialogue	[n] Backgrounds & Dungeon Fields[n]  Mayumi Ogawa[n]  Akira Narukami[n]  Yuki Yamaki[n]  Yoko Honma[n] [n] [n] [n] [n] Field Characters & Icons[n]  Shizuka Iida[n]  Shingo Yamashita	{clear}{spacing:01}{leading:02}　{nl}　背景・{wrap:01}ダン{wrap:02}ジョン{wrap:02}フィールド{nl}　　小川まゆみ{nl}　　鳴上　　晶{nl}　　八巻　祐樹{nl}　　本間　陽子{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:02}フィールド{wrap:01}キャラク{wrap:01}ター・アイ{wrap:01}コン{nl}　　飯田　静可{nl}　　山下　真吾{nl}　{nl}	SYSD.GRP/STAFF.DAT	8438	215	abs:3F9
-SYSD_STAFF_08513	dialogue	[n] [n] [n] Battle Characters[n]  Mizuho Tanaka[n] [n] [n] [n] [n] Battle Effects[n]  Yuki Yamaki[n]  Shizuka Iida	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　バトル{wrap:01}キャラク{wrap:01}ター{nl}　　田中　瑞穂{nl}　{nl}　{nl}　{nl}　{nl}　バトルエ{wrap:01}フェクト{nl}　　八巻　祐樹{nl}　　飯田　静可{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8513	143	abs:439
-SYSD_STAFF_085A6	dialogue	[n] [n] Opening Digital Animation[n]  Yasuko Okada[n] [n] [n] [n] [n] [n] [n] Artwork[n]  Mayumi Nakajima	{clear}{spacing:01}{leading:02}　{nl}　{nl}　ＯＰデジタルアニ{wrap:01}メー{wrap:02}ション{nl}　　岡田　靖子{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}アート{wrap:01}ワーク{nl}　　中島まゆみ{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	85A6	138	abs:479
-SYSD_STAFF_08634	dialogue	[n] [n] [n] [n] Sound[n]  Atsushi Mikaki[n]  Yasuhiro Hashimoto[n]  Ichiro Nemoto	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　サ{wrap:01}ウンド{nl}　　三垣　敦史{nl}　　橋本　泰弘{nl}　　根本　一朗{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8634	111	abs:4B9
-SYSD_STAFF_086A7	dialogue	Opening Theme[n]  "Love Love My Hero"[n]   Lyrics: Keiko Wada[n]   Music & Arranging: Atsushi Mikaki[n]   Vocal: Honey Punch＠ (Itsuki Kimijima)[n] [n] [n] [n] [n]  Ending Theme[n]  "Ordinary Words"[n]   Lyrics: Keiko Wada[n]   Music & Arranging: Yasuhiro Hashimoto[n]   Vocal: Honey Punch＠ (MIYA)	{clear}{spacing:01}{leading:02}　　{wrap:01}オープ{wrap:01}ニング{wrap:01}テーマ{nl}　　{pair}『{indent}好き好き勇者{wrap:01}様』{outdent}{nl}　　　作詞／和田　慶子{nl}　　　作曲・編曲／三垣　敦史{nl}　　　歌／ハ{wrap:01}ニー{wrap:01}パンチ＠{pair}（君島　{wrap:01}樹）{nl}　{nl}　{nl}　{nl}　{nl}　　{wrap:01}エン{wrap:02}ディング{wrap:01}テーマ{nl}　　{pair}『{indent}アリフレタコト{wrap:01}バ』{outdent}{nl}　　　作詞／和田　慶子{nl}　　　作曲・編曲／橋本　泰弘{nl}　　　歌／ハ{wrap:01}ニー{wrap:01}パンチ＠{pair}（ＭＩＹ{wrap:01}Ａ）{nl}	SYSD.GRP/STAFF.DAT	86A7	364	abs:4F9
-SYSD_STAFF_08817	dialogue	[n] [n] [n] [n] Debugging[n]  Keita Iizuka[n]  Masanori Yamanaga[n]  Shuichi Matsuzawa[n]  Tomomi Nozue	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　デ{wrap:01}バッグ{nl}　　飯塚　敬太{nl}　　山長　正典{nl}　　松澤　修一{nl}　　野末　智美{nl}　{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8817	123	abs:539
-SYSD_STAFF_08896	dialogue	Special Thanks[n]  Sadako Iijima[n]  Hitoshi Koike[n]  Shu Fukusada[n]  Kinuko Nagasato[n]  Keiko Dairaku[n]  Fumiko Takeuchi[n]  Emi Kondo[n]  Yusuke Uchino[n]  Masayuki Muto[n]  Kimito Tokunaga[n]  Kentaro Kitayoshi[n]  Saburo Koga[n]  Kaori Fujino	{clear}{spacing:01}{leading:02}　スペ{wrap:01}シャル{wrap:01}サンクス{nl}　　飯島　貞子{nl}　　小池　　等{nl}　　福定　　秀{nl}　　長郷　衣子{nl}　　大楽　桂子{nl}　　竹内　文子{nl}　　近藤　恵美{nl}　　内野　裕介{nl}　　武藤　雅幸{nl}　　徳永　公人{nl}　　北吉健太郎{nl}　　古賀　三朗{nl}　　藤野　香織{nl}	SYSD.GRP/STAFF.DAT	8896	244	abs:579
-SYSD_STAFF_0898E	dialogue	Junko Fukuda[n] [n] [n] [n] [n] [n] [n] [n] Direction[n]  Keiko Wada[n]  Nobuko Oike[n]  Naoko Shishikura[n]  Masakazu Yamada	{clear}{spacing:01}{leading:02}　　福田　順子{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}ディレク{wrap:02}ション{nl}　　和田　慶子{nl}　　大池　叙子{nl}　　宍倉　尚子{nl}　　山田　雅一{nl}　{nl}	SYSD.GRP/STAFF.DAT	898E	144	abs:5B9
-SYSD_STAFF_08A22	dialogue	[n] [n] [n] [n] [n] Producer[n]  Takeo Iijima	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　{nl}　プロ{wrap:02}デュース{nl}　　飯島　健男{nl}	SYSD.GRP/STAFF.DAT	8A22	63	abs:5F9
+SYSD_STAFF_081B0	dialogue	   Lead Programming[n]     Takashi Ouchi[n] [n] [n] [n] [n]   Programming[n]     Dai Kobayakawa[n]     Tetsuya Kawahara[n]     Tsuyoshi Sakai	{spacing:01}{leading:02}　メ{wrap:01}インプログラム{nl}　　大内　　崇{nl}　{nl}　{nl}　{nl}　{nl}　プログラム{nl}　　小早川　大{nl}　　河原　哲也{nl}　　坂井　　剛{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	81B0	139	abs:2F1
+SYSD_STAFF_0823F	dialogue	[n] [n] [n] [n]   Game Design[n]     Kenji Aida[n]     Makoto Takagi[n]     Akira Nishizawa[n]     Hirotaka Ishiyama	{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　{wrap:01}ゲームデザ{wrap:01}イン{nl}　　會田　健二{nl}　　高木　　真{nl}　　西沢　　暁{nl}　　石山　博貴{nl}　{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	823F	130	abs:2FC
+SYSD_STAFF_082C5	dialogue	[n]   Scenario[n]     Keiko Wada[n] [n] [n] [n] [n] [n] [n]   Character Design[n]     Yasuyuki Syuri	{spacing:01}{leading:02}　{nl}　シナリオ{nl}　　和田　慶子{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}キャラク{wrap:01}ターデザ{wrap:01}イン{nl}　　珠梨やすゆき{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	82C5	125	abs:307
+SYSD_STAFF_08346	dialogue	   Production & Copyright[n]     Pandora Box Co., Ltd.	{spacing:01}{leading:02}　　　製作著作{nl}　　　株式会社{wrap:01}パンドラ{wrap:01}ボックス{nl}	SYSD.GRP/STAFF.DAT	8346	60	abs:312
+SYSD_STAFF_08386	dialogue	[n]   Art Direction[n]     Kaori Ueno[n]     Takamitsu Okutomo[n] [n] [n] [n] [n]   Character Graphics[n]     Yasuyuki Syuri[n]     Sachiko Ito	{clear}{spacing:01}{leading:02}　{nl}　{wrap:01}アート{wrap:01}ディレク{wrap:01}ター{nl}　　上野かおり{nl}　　奥友　孝充{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}キャラク{wrap:01}ターグラ{wrap:02}フィック{nl}　　珠梨やすゆき{nl}　　伊藤　幸子{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8386	174	abs:3B9
+SYSD_STAFF_08438	dialogue	[n]   Backgrounds & Dungeon Fields[n]     Mayumi Ogawa[n]     Akira Narukami[n]     Yuki Yamaki[n]     Yoko Honma[n] [n] [n] [n] [n]   Field Characters & Icons[n]     Shizuka Iida[n]     Shingo Yamashita	{clear}{spacing:01}{leading:02}　{nl}　背景・{wrap:01}ダン{wrap:02}ジョン{wrap:02}フィールド{nl}　　小川まゆみ{nl}　　鳴上　　晶{nl}　　八巻　祐樹{nl}　　本間　陽子{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:02}フィールド{wrap:01}キャラク{wrap:01}ター・アイ{wrap:01}コン{nl}　　飯田　静可{nl}　　山下　真吾{nl}　{nl}	SYSD.GRP/STAFF.DAT	8438	215	abs:3F9
+SYSD_STAFF_08513	dialogue	[n] [n] [n]   Battle Characters[n]     Mizuho Tanaka[n] [n] [n] [n] [n]   Battle Effects[n]     Yuki Yamaki[n]     Shizuka Iida	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　バトル{wrap:01}キャラク{wrap:01}ター{nl}　　田中　瑞穂{nl}　{nl}　{nl}　{nl}　{nl}　バトルエ{wrap:01}フェクト{nl}　　八巻　祐樹{nl}　　飯田　静可{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8513	143	abs:439
+SYSD_STAFF_085A6	dialogue	[n] [n]   Opening Digital Animation[n]     Yasuko Okada[n] [n] [n] [n] [n] [n] [n]   Artwork[n]     Mayumi Nakajima	{clear}{spacing:01}{leading:02}　{nl}　{nl}　ＯＰデジタルアニ{wrap:01}メー{wrap:02}ション{nl}　　岡田　靖子{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}アート{wrap:01}ワーク{nl}　　中島まゆみ{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	85A6	138	abs:479
+SYSD_STAFF_08634	dialogue	[n] [n] [n] [n]   Sound[n]     Atsushi Mikaki[n]     Yasuhiro Hashimoto[n]     Ichiro Nemoto	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　サ{wrap:01}ウンド{nl}　　三垣　敦史{nl}　　橋本　泰弘{nl}　　根本　一朗{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8634	111	abs:4B9
+SYSD_STAFF_086A7	dialogue	   Opening Theme[n]   "Love Love My Hero"[n]   Lyrics: Keiko Wada[n]   Music & Arranging: Atsushi Mikaki[n]   Vocal: Honey Punch＠ (Itsuki Kimijima)[n] [n] [n] [n] [n]   Ending Theme[n]   "Ordinary Words"[n]   Lyrics: Keiko Wada[n]   Music & Arranging: Yasuhiro Hashimoto[n]   Vocal: Honey Punch＠ (MIYA)	{clear}{spacing:01}{leading:02}　　{wrap:01}オープ{wrap:01}ニング{wrap:01}テーマ{nl}　　{pair}『{indent}好き好き勇者{wrap:01}様』{outdent}{nl}　　　作詞／和田　慶子{nl}　　　作曲・編曲／三垣　敦史{nl}　　　歌／ハ{wrap:01}ニー{wrap:01}パンチ＠{pair}（君島　{wrap:01}樹）{nl}　{nl}　{nl}　{nl}　{nl}　　{wrap:01}エン{wrap:02}ディング{wrap:01}テーマ{nl}　　{pair}『{indent}アリフレタコト{wrap:01}バ』{outdent}{nl}　　　作詞／和田　慶子{nl}　　　作曲・編曲／橋本　泰弘{nl}　　　歌／ハ{wrap:01}ニー{wrap:01}パンチ＠{pair}（ＭＩＹ{wrap:01}Ａ）{nl}	SYSD.GRP/STAFF.DAT	86A7	364	abs:4F9
+SYSD_STAFF_08817	dialogue	[n] [n] [n] [n]   Debugging[n]     Keita Iizuka[n]     Masanori Yamanaga[n]     Shuichi Matsuzawa[n]     Tomomi Nozue	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　デ{wrap:01}バッグ{nl}　　飯塚　敬太{nl}　　山長　正典{nl}　　松澤　修一{nl}　　野末　智美{nl}　{nl}　{nl}　{nl}　{nl}　{nl}	SYSD.GRP/STAFF.DAT	8817	123	abs:539
+SYSD_STAFF_08896	dialogue	   Special Thanks[n]     Sadako Iijima[n]     Hitoshi Koike[n]     Shu Fukusada[n]     Kinuko Nagasato[n]     Keiko Dairaku[n]     Fumiko Takeuchi[n]     Emi Kondo[n]     Yusuke Uchino[n]     Masayuki Muto[n]     Kimito Tokunaga[n]     Kentaro Kitayoshi[n]     Saburo Koga[n]     Kaori Fujino	{clear}{spacing:01}{leading:02}　スペ{wrap:01}シャル{wrap:01}サンクス{nl}　　飯島　貞子{nl}　　小池　　等{nl}　　福定　　秀{nl}　　長郷　衣子{nl}　　大楽　桂子{nl}　　竹内　文子{nl}　　近藤　恵美{nl}　　内野　裕介{nl}　　武藤　雅幸{nl}　　徳永　公人{nl}　　北吉健太郎{nl}　　古賀　三朗{nl}　　藤野　香織{nl}	SYSD.GRP/STAFF.DAT	8896	244	abs:579
+SYSD_STAFF_0898E	dialogue	     Junko Fukuda[n] [n] [n] [n] [n] [n] [n] [n]   Direction[n]     Keiko Wada[n]     Nobuko Oike[n]     Naoko Shishikura[n]     Masakazu Yamada	{clear}{spacing:01}{leading:02}　　福田　順子{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{nl}　{wrap:01}ディレク{wrap:02}ション{nl}　　和田　慶子{nl}　　大池　叙子{nl}　　宍倉　尚子{nl}　　山田　雅一{nl}　{nl}	SYSD.GRP/STAFF.DAT	898E	144	abs:5B9
+SYSD_STAFF_08A22	dialogue	[n] [n] [n] [n] [n]   Producer[n]     Takeo Iijima	{clear}{spacing:01}{leading:02}　{nl}　{nl}　{nl}　{nl}　{nl}　プロ{wrap:02}デュース{nl}　　飯島　健男{nl}	SYSD.GRP/STAFF.DAT	8A22	63	abs:5F9
 SYSD_STAFF_08B15	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	SYSD.GRP/STAFF.DAT	8B15	19	abs:63E7
 SYSD_STAFF_08B2C	dialogue	Image selection error	画像選択エ{wrap:01}ラー{wait}	SYSD.GRP/STAFF.DAT	8B2C	19	abs:64E7
 SYSD_STAFF_08B43	dialogue	Next internal process goes here. [c6][str]	{clear}{color:03}{speed:00}次の内部処理が入りま{wrap:01}す。{nl}{color:06}{str}{waitpage}{speed:7F}{color:07}	SYSD.GRP/STAFF.DAT	8B43	50	abs:76DB
@@ -8402,7 +8402,7 @@ SYSD_TI05_00_192EF	dialogue	Next internal process goes here. [c6][str]	{clear}{c
 SYSD_TI05_00_1933C	dialogue	Debug branch:	{color:03}デ{wrap:01}バッグ分岐：{color:06}	SYSD.GRP/TI05_00.DAT	1933C	23	abs:D8C6
 SYSD_TOWN_0A04C	dialogue	Well, guess I'll turn in for the day.	{name:00}{nl}{pair}「{indent}さ{wrap:01}て、{speed:03}{beat}{speed:7F}今日はもう寝る{wrap:01}か」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A04C	53	abs:15C
 SYSD_TOWN_0A085	dialogue	Sleep	寝る	SYSD.GRP/TOWN.DAT	A085	4	abs:19A
-SYSD_TOWN_0A08D	dialogue	Don't sleep	寝ない	SYSD.GRP/TOWN.DAT	A08D	6	abs:1AA
+SYSD_TOWN_0A08D	dialogue	Cancel	寝ない	SYSD.GRP/TOWN.DAT	A08D	6	abs:1AA
 SYSD_TOWN_0A097	dialogue	HP and EP fully restored.	ＨＰ・ＥＰが全回復した	SYSD.GRP/TOWN.DAT	A097	22	abs:2FF
 SYSD_TOWN_0A0B1	dialogue	Mmm, now that was a good sleep~.	{name:00}{nl}{pair}「{indent}う{wrap:02}～ん、{speed:03}{beat}{speed:7F}よくねたぞ{wrap:01}～。{waitline}	SYSD.GRP/TOWN.DAT	A0B1	49	abs:38C
 SYSD_TOWN_0A0E6	dialogue	Nah, never mind.	{name:00}{nl}{pair}「{indent}{wrap:01}やっ{wrap:01}ぱ、{speed:03}{beat}{speed:7F}止め{wrap:01}よ。{waitline}	SYSD.GRP/TOWN.DAT	A0E6	46	abs:3CD
@@ -8414,23 +8414,23 @@ SYSD_TOWN_0A21F	dialogue	No, sir, not at aaall! Well then, [Alfred] is off on hi
 SYSD_TOWN_0A286	dialogue	Well now, welcome. What'll you be having?	店主{nl}{pair}「{indent}お{wrap:01}や、{speed:01}い{wrap:01}らっ{wrap:01}しゃ{wrap:01}い。{speed:01}{nl}何にするか{wrap:02}ね？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A286	75	abs:827
 SYSD_TOWN_0A2D5	dialogue	Buy	買う	SYSD.GRP/TOWN.DAT	A2D5	4	abs:865
 SYSD_TOWN_0A2DD	dialogue	Sell	売る	SYSD.GRP/TOWN.DAT	A2DD	4	abs:875
-SYSD_TOWN_0A2E5	dialogue	Leave the shop	店を出る	SYSD.GRP/TOWN.DAT	A2E5	8	abs:885
+SYSD_TOWN_0A2E5	dialogue	Leave	店を出る	SYSD.GRP/TOWN.DAT	A2E5	8	abs:885
 SYSD_TOWN_0A2F1	dialogue	What'll you be selling?	店主{nl}{pair}「{indent}何を売るか{wrap:02}ね？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A2F1	35	abs:8CF
 SYSD_TOWN_0A318	dialogue	Thank you kindly. Come again, now.	店主{nl}{pair}「{indent}ありがと{wrap:02}さん。{speed:01}また来な{wrap:01}ね」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A318	51	abs:A07
 SYSD_TOWN_0A34F	dialogue	Welcome to the 'Tenamonya', where the futons are fluffy and everything's spick-and-span! It's 40 dawa a night, all right?	主人{nl}{pair}「{indent}布団フカフ{wrap:01}カ、{speed:01}清潔そのものの{nl}{pair}『{indent}テナ{wrap:01}モン{wrap:01}ヤ』{outdent}にようこ{wrap:01}そ！{speed:01}{nl}１泊４０ダワだ{wrap:02}よ？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A34F	121	abs:B81
 SYSD_TOWN_0A3CC	dialogue	[aut22] dawa	{speed:00}{auto:22}ダワ	SYSD.GRP/TOWN.DAT	A3CC	10	abs:BA1
-SYSD_TOWN_0A3DA	dialogue	Stay the night	泊まる	SYSD.GRP/TOWN.DAT	A3DA	6	abs:BD1
+SYSD_TOWN_0A3DA	dialogue	Stay	泊まる	SYSD.GRP/TOWN.DAT	A3DA	6	abs:BD1
 SYSD_TOWN_0A3E4	dialogue	Leave	出る	SYSD.GRP/TOWN.DAT	A3E4	4	abs:BE1
 SYSD_TOWN_0A3EC	dialogue	Why, you haven't got enough money. I can't very well put you up like that, can I?	主人{nl}{pair}「{indent}お金が足りない{wrap:01}じゃない{wrap:01}か。{nl}それ{wrap:01}じゃあうちには泊められない{wrap:02}ねぇ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A3EC	92	abs:C30
 SYSD_TOWN_0A44C	dialogue	Do come and see us again, won't you?	主人{nl}{pair}「{indent}また来て{wrap:01}やっておくれ{wrap:01}よ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A44C	46	abs:EE6
 SYSD_TOWN_0A47E	dialogue	Hey, welcome! What'll it be, pal!?	店主{nl}{pair}「{indent}へ{wrap:01}い、{speed:03}{beat}{speed:7F}い{wrap:01}らっ{wrap:01}しゃ{wrap:01}い。{speed:05}{beat}{speed:7F}{nl}何が入用{wrap:01}なん{wrap:03}でぃ！」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A47E	92	abs:1060
 SYSD_TOWN_0A4DE	dialogue	Buy	買う	SYSD.GRP/TOWN.DAT	A4DE	4	abs:10B1
 SYSD_TOWN_0A4E6	dialogue	Sell	売る	SYSD.GRP/TOWN.DAT	A4E6	4	abs:10C1
-SYSD_TOWN_0A4EE	dialogue	Leave the shop	店を出る	SYSD.GRP/TOWN.DAT	A4EE	8	abs:10D1
+SYSD_TOWN_0A4EE	dialogue	Leave	店を出る	SYSD.GRP/TOWN.DAT	A4EE	8	abs:10D1
 SYSD_TOWN_0A4FA	dialogue	Buy	{leading:05}買う	SYSD.GRP/TOWN.DAT	A4FA	7	abs:1117
 SYSD_TOWN_0A505	dialogue	Sell	{leading:05}売る	SYSD.GRP/TOWN.DAT	A505	7	abs:1127
-SYSD_TOWN_0A510	dialogue	Synthesize weapons	{leading:05}武器を合成する	SYSD.GRP/TOWN.DAT	A510	17	abs:1137
-SYSD_TOWN_0A525	dialogue	Leave the shop	{leading:05}店を出る	SYSD.GRP/TOWN.DAT	A525	11	abs:1147
+SYSD_TOWN_0A510	dialogue	Forge	{leading:05}武器を合成する	SYSD.GRP/TOWN.DAT	A510	17	abs:1137
+SYSD_TOWN_0A525	dialogue	Leave	{leading:05}店を出る	SYSD.GRP/TOWN.DAT	A525	11	abs:1147
 SYSD_TOWN_0A534	dialogue	What're ya sellin'!?	店主{nl}{pair}「{indent}何を売{wrap:01}るん{wrap:03}でぃ！」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A534	40	abs:1191
 SYSD_TOWN_0A560	dialogue	Come on back now!	店主{nl}{pair}「{indent}また来て{wrap:01}くん{wrap:02}な！」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A560	40	abs:12C9
 SYSD_TOWN_0A58C	dialogue	Ohh, [Alfred]! How good of you to come. I am glad of it.	{wrap:01}シュミ{wrap:01}ナール{nl}{pair}「{indent}お{wrap:01}お、{speed:03}{beat}{speed:7F}{name:00}！{speed:05}{beat}{speed:7F}{nl}よく来てくれ{wrap:01}た。{speed:05}{beat}{speed:7F}余はうれしい{wrap:01}ぞ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A58C	108	abs:1423
@@ -8441,7 +8441,7 @@ SYSD_TOWN_0A733	dialogue	Let me see one of your weapons.	{wrap:01}シュミ{wrap
 SYSD_TOWN_0A770	dialogue	Tarta has long been renowned for its skilled weaponsmiths. [page]Here, we can combine 2 weapons[n]to create an entirely new one.	ルカ{nl}{pair}「{indent}{wrap:01}タータはかつてよ{wrap:01}り、{speed:01}{nl}武器の加工に長けた土{wrap:01}地。{waitline}ここでは２つの武器を{nl}組み合わせること{wrap:01}で、{speed:01}新しい武器を{nl}作り出すことができるので{wrap:01}す」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A770	169	abs:182E
 SYSD_TOWN_0A81D	dialogue	Well? Does it not sound amusing?	{wrap:01}シュミ{wrap:01}ナール{nl}{pair}「{indent}どう{wrap:02}じゃ？{speed:01}　面白そう{wrap:01}じゃろ{wrap:02}う？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A81D	74	abs:1847
 SYSD_TOWN_0A86B	dialogue	Try it	やる	SYSD.GRP/TOWN.DAT	A86B	4	abs:1885
-SYSD_TOWN_0A873	dialogue	No thanks	やらない	SYSD.GRP/TOWN.DAT	A873	8	abs:1895
+SYSD_TOWN_0A873	dialogue	Pass	やらない	SYSD.GRP/TOWN.DAT	A873	8	abs:1895
 SYSD_TOWN_0A87F	dialogue	That is the spirit! Weapon dealer, I leave the rest to you.	{wrap:01}シュミ{wrap:01}ナール{nl}{pair}「{indent}そうこなくては{wrap:01}の！{speed:05}{beat}{speed:7F}{nl}武器{wrap:01}屋、{speed:03}{beat}{speed:7F}あとは{wrap:01}頼んだ{wrap:01}ぞ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A87F	102	abs:18CA
 SYSD_TOWN_0A8E9	dialogue	Yessir!! [page]All right, then, pick 2 weapons for me.	武器屋{nl}{pair}「{indent}{wrap:03}へぃ！！{waitline}よ{wrap:01}し、{speed:01}それ{wrap:02}じゃ、{speed:01}武器を{nl}２つ{wrap:01}選んでく{wrap:01}れ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	A8E9	89	abs:1997
 SYSD_TOWN_0A946	dialogue	Created[n]"[str]"!	{str}が{nl}生成され{wrap:01}た！	SYSD.GRP/TOWN.DAT	A946	21	abs:1B2D
@@ -8458,7 +8458,7 @@ SYSD_TOWN_0AC13	dialogue	Thank you for coming. King Shuminar is away from the th
 SYSD_TOWN_0ACB2	dialogue	Welcome, traveler. What do you want?	店主{nl}{pair}「{indent}い{wrap:01}らっ{wrap:01}しゃ{wrap:01}い、{speed:01}旅の{wrap:01}人。{speed:01}{nl}何が欲し{wrap:01}いん{wrap:02}だ？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	ACB2	82	abs:22B5
 SYSD_TOWN_0AD08	dialogue	Buy	買う	SYSD.GRP/TOWN.DAT	AD08	4	abs:22F3
 SYSD_TOWN_0AD10	dialogue	Sell	売る	SYSD.GRP/TOWN.DAT	AD10	4	abs:2303
-SYSD_TOWN_0AD18	dialogue	Leave the shop	店を出る	SYSD.GRP/TOWN.DAT	AD18	8	abs:2313
+SYSD_TOWN_0AD18	dialogue	Leave	店を出る	SYSD.GRP/TOWN.DAT	AD18	8	abs:2313
 SYSD_TOWN_0AD24	dialogue	What are you selling?	店主{nl}{pair}「{indent}何を売{wrap:02}る？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	AD24	31	abs:235D
 SYSD_TOWN_0AD47	dialogue	Come again.	店主{nl}{pair}「{indent}また来てくれ{wrap:01}よ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	AD47	35	abs:2495
 SYSD_TOWN_0AD6E	dialogue	Huh?	{name:00}{nl}{pair}「{indent}あ{wrap:02}れ？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	AD6E	26	abs:2710
@@ -8496,7 +8496,7 @@ SYSD_TOWN_0B70B	dialogue	Haaah......... Porche-chan[c3]▽[/c]	{name:00}{nl}{pai
 SYSD_TOWN_0B764	dialogue	Good evening. Welcome to the inn 'Nightmare'. One night will be 40 dawa.	主人{nl}{pair}「{indent}い{wrap:01}らっ{wrap:01}しゃいま{wrap:01}せ。{speed:01}宿屋{pair}『{indent}ナイトメ{wrap:01}ア』{outdent}{nl}にようこそおいでくださいまし{wrap:01}た。{speed:05}{beat}{speed:7F}{nl}１泊４０ダワでございま{wrap:01}す」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	B764	149	abs:3351
 SYSD_TOWN_0B7FD	dialogue	It is truly regrettable, but in that case I cannot allow you to stay here. Kindly take your leave...	主人{nl}{pair}「{indent}まことに残念です{wrap:01}が、{speed:01}{nl}それではここにお泊めするわけには{nl}行きま{wrap:02}せん。{speed:01}どうかお引き取りを{wrap:01}…」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	B7FD	121	abs:337D
 SYSD_TOWN_0B87A	dialogue	[aut22] dawa	{speed:00}{auto:22}ダワ	SYSD.GRP/TOWN.DAT	B87A	10	abs:33A4
-SYSD_TOWN_0B888	dialogue	Stay the night	泊まる	SYSD.GRP/TOWN.DAT	B888	6	abs:33D4
+SYSD_TOWN_0B888	dialogue	Stay	泊まる	SYSD.GRP/TOWN.DAT	B888	6	abs:33D4
 SYSD_TOWN_0B892	dialogue	Leave	出る	SYSD.GRP/TOWN.DAT	B892	4	abs:33E4
 SYSD_TOWN_0B89A	dialogue	There is a legend in the Forest of Carase, you see: 'There stands a mansion that only those called by the dead can reach'... or so they say.	主人{nl}{pair}「{indent}ケイ{wrap:01}レーズの森には伝説がありまして{wrap:01}な、{speed:01}{nl}{pair}『{indent}死者に呼ばれた者だけがたどり着ける{nl}館があ{wrap:01}る』{outdent}{speed:01}…{wrap:01}だ、そうです{wrap:01}ぞ。{waitline}	SYSD.GRP/TOWN.DAT	B89A	147	abs:344A
 SYSD_TOWN_0B931	dialogue	Hee hee hee...	{wrap:01}ヒッ{wrap:01}ヒッヒ{wrap:01}…」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	B931	27	abs:346F
@@ -8508,31 +8508,31 @@ SYSD_TOWN_0BA99	dialogue	We await your next visit.	主人{nl}{pair}「{indent}�
 SYSD_TOWN_0BAD2	dialogue	Welcome. How may I help you?	店主{nl}{pair}「{indent}い{wrap:01}らっ{wrap:01}しゃいま{wrap:01}せ。{speed:01}{nl}ご用件は何で{wrap:01}しょ{wrap:02}う？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BAD2	76	abs:3930
 SYSD_TOWN_0BB22	dialogue	Buy	買う	SYSD.GRP/TOWN.DAT	BB22	4	abs:396E
 SYSD_TOWN_0BB2A	dialogue	Sell	売る	SYSD.GRP/TOWN.DAT	BB2A	4	abs:397E
-SYSD_TOWN_0BB32	dialogue	Leave the shop	店を出る	SYSD.GRP/TOWN.DAT	BB32	8	abs:398E
+SYSD_TOWN_0BB32	dialogue	Leave	店を出る	SYSD.GRP/TOWN.DAT	BB32	8	abs:398E
 SYSD_TOWN_0BB3E	dialogue	What sort of item[n]would you like to sell?	店主{nl}{pair}「{indent}どのような物を{nl}お売りになります{wrap:02}か？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BB3E	57	abs:39D8
 SYSD_TOWN_0BB7B	dialogue	Thank you very much. Please come again.	店主{nl}{pair}「{indent}ありがとうございまし{wrap:01}た。{speed:01}{nl}ま{wrap:01}た、{speed:01}お越しくださいま{wrap:01}せ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BB7B	83	abs:3B10
 SYSD_TOWN_0BBD2	dialogue	Welcome. What do you need?	店主{nl}{pair}「{indent}い{wrap:01}らっ{wrap:01}しゃ{wrap:01}い。{speed:01}{nl}用件は{wrap:01}なん{wrap:02}だ？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BBD2	66	abs:3CFB
 SYSD_TOWN_0BC18	dialogue	Buy	買う	SYSD.GRP/TOWN.DAT	BC18	4	abs:3D39
 SYSD_TOWN_0BC20	dialogue	Sell	売る	SYSD.GRP/TOWN.DAT	BC20	4	abs:3D49
-SYSD_TOWN_0BC28	dialogue	Leave the shop	店を出る	SYSD.GRP/TOWN.DAT	BC28	8	abs:3D59
+SYSD_TOWN_0BC28	dialogue	Leave	店を出る	SYSD.GRP/TOWN.DAT	BC28	8	abs:3D59
 SYSD_TOWN_0BC34	dialogue	What are you selling?	店主{nl}{pair}「{indent}何を売{wrap:01}るん{wrap:02}だ？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BC34	38	abs:3DAA
 SYSD_TOWN_0BC5E	dialogue	Thanks. Come again, all right?	店主{nl}{pair}「{indent}ありがと{wrap:01}よ。{speed:01}{nl}ま{wrap:01}た、{speed:01}来てくれ{wrap:01}よ」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BC5E	63	abs:3EE2
 SYSD_TOWN_0BCA1	dialogue	[Alfred]-san,[n]here at our abbey we are able to create items. [page]Would you care to try it for yourself?	院長{nl}{pair}「{indent}{name:00}{wrap:01}さん{speed:01}{nl}当修道院ではアイテムを生成する{nl}ことができるのです{wrap:01}が、{waitline}いかがで{wrap:01}しょ{wrap:01}う？{speed:01}{nl}一度お試しになられて{wrap:02}は？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BCA1	146	abs:4061
-SYSD_TOWN_0BD37	dialogue	Create an item	生成する	SYSD.GRP/TOWN.DAT	BD37	8	abs:409F
-SYSD_TOWN_0BD43	dialogue	Hear how it works	説明を聞く	SYSD.GRP/TOWN.DAT	BD43	10	abs:40AF
-SYSD_TOWN_0BD51	dialogue	Never mind	やめる	SYSD.GRP/TOWN.DAT	BD51	6	abs:40BF
+SYSD_TOWN_0BD37	dialogue	Create	生成する	SYSD.GRP/TOWN.DAT	BD37	8	abs:409F
+SYSD_TOWN_0BD43	dialogue	Details	説明を聞く	SYSD.GRP/TOWN.DAT	BD43	10	abs:40AF
+SYSD_TOWN_0BD51	dialogue	Cancel	やめる	SYSD.GRP/TOWN.DAT	BD51	6	abs:40BF
 SYSD_TOWN_0BD5B	dialogue	Welcome. What brings you to our abbey?	院長{nl}{pair}「{indent}ようこ{wrap:01}そ。{speed:05}{beat}{speed:7F}{nl}当修道院にどう{wrap:01}いったご用件です{wrap:02}か？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BD5B	81	abs:40E6
-SYSD_TOWN_0BDB0	dialogue	Create an item	生成する	SYSD.GRP/TOWN.DAT	BDB0	8	abs:411D
-SYSD_TOWN_0BDBC	dialogue	Hear how it works	説明を聞く	SYSD.GRP/TOWN.DAT	BDBC	10	abs:412D
-SYSD_TOWN_0BDCA	dialogue	Never mind	やめる	SYSD.GRP/TOWN.DAT	BDCA	6	abs:413D
+SYSD_TOWN_0BDB0	dialogue	Create	生成する	SYSD.GRP/TOWN.DAT	BDB0	8	abs:411D
+SYSD_TOWN_0BDBC	dialogue	Details	説明を聞く	SYSD.GRP/TOWN.DAT	BDBC	10	abs:412D
+SYSD_TOWN_0BDCA	dialogue	Cancel	やめる	SYSD.GRP/TOWN.DAT	BDCA	6	abs:413D
 SYSD_TOWN_0BDD4	dialogue	By the grace of God, it is possible to summon items from silver discs known as "CDs". [page]There are, however,[n]two points to note about this ritual. [page]As it is a solemn rite that calls for all manner of preparations, we ask for a small donation. [page]And one thing more. Should the item you summon prove to be a powerful one, [page]any summoning from then on will require a more complex ritual that takes greater pains to prepare. [page]It is therefore the custom of our abbey that those who have been granted a powerful item give a rather larger donation than usual from the next time on. [page]That is all I have to explain. Is there anything else?	院長{nl}{pair}「{indent}神のご加護によ{wrap:01}り、{speed:03}{beat}{speed:7F}ＣＤと呼ばれる{nl}銀の円盤からアイテムを召喚することが{nl}可能で{wrap:01}す。{waitline}た{wrap:01}だ、{speed:03}{beat}{speed:7F}この儀式には{nl}２つ注意点がございま{wrap:01}す。{waitline}儀式は厳粛なもの{wrap:01}で、{speed:03}{beat}{speed:7F}{nl}さまざまな準備が必要なた{wrap:01}め、{speed:03}{beat}{speed:7F}{nl}わずかながらお布施を頂いておりま{wrap:01}す。{waitline}それともう１{wrap:01}つ。{speed:05}{beat}{speed:7F}召喚したアイテムが{nl}強力なもの{wrap:01}だった場{wrap:01}合、{waitline}次回以降の召喚に{wrap:01}は、{speed:03}{beat}{speed:7F}より複雑{wrap:01}で、{speed:03}{beat}{speed:7F}{nl}準備に手のかかる儀式が{nl}必要に{wrap:01}なってしまいますの{wrap:01}で、{waitline}当修道院では強力なアイテムを{nl}授{wrap:01}かった方から{wrap:01}は、{speed:03}{beat}{speed:7F}次回以降のお布施を{nl}普通より多めに頂くしきたりに{nl}{wrap:01}なっておりま{wrap:01}す。{waitline}説明は以上で{wrap:01}す。{speed:05}{beat}{speed:7F}他になに{wrap:02}か？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	BDD4	662	abs:41AA
-SYSD_TOWN_0C06E	dialogue	Create an item	生成する	SYSD.GRP/TOWN.DAT	C06E	8	abs:41E8
-SYSD_TOWN_0C07A	dialogue	Hear how it works	説明を聞く	SYSD.GRP/TOWN.DAT	C07A	10	abs:41F8
-SYSD_TOWN_0C088	dialogue	Never mind	やめる	SYSD.GRP/TOWN.DAT	C088	6	abs:4208
+SYSD_TOWN_0C06E	dialogue	Create	生成する	SYSD.GRP/TOWN.DAT	C06E	8	abs:41E8
+SYSD_TOWN_0C07A	dialogue	Details	説明を聞く	SYSD.GRP/TOWN.DAT	C07A	10	abs:41F8
+SYSD_TOWN_0C088	dialogue	Cancel	やめる	SYSD.GRP/TOWN.DAT	C088	6	abs:4208
 SYSD_TOWN_0C092	dialogue	Before the ritual, I must ask you for your donation. The fee for this ritual is [aut22] dawa. Will you pay it?	院長{nl}{pair}「{indent}儀式の前{wrap:01}に、{speed:03}{beat}{speed:7F}お布施の方を頂きま{wrap:01}す。{speed:05}{beat}{speed:7F}{nl}今回の儀式料は{auto:22}ダワで{wrap:01}す。{speed:05}{beat}{speed:7F}{nl}お支払い頂けます{wrap:02}か？」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	C092	139	abs:4243
 SYSD_TOWN_0C121	dialogue	[aut22] dawa	{speed:00}{auto:22}ダワ	SYSD.GRP/TOWN.DAT	C121	10	abs:4277
 SYSD_TOWN_0C12F	dialogue	Pay	支払う	SYSD.GRP/TOWN.DAT	C12F	6	abs:42A7
-SYSD_TOWN_0C139	dialogue	Never mind	やめる	SYSD.GRP/TOWN.DAT	C139	6	abs:42B7
+SYSD_TOWN_0C139	dialogue	Cancel	やめる	SYSD.GRP/TOWN.DAT	C139	6	abs:42B7
 SYSD_TOWN_0C143	dialogue	You do not have enough money, I see... How very unfortunate. Do please call on us again when the opportunity arises.	院長{nl}{pair}「{indent}お金が足りないのですね…残念です{wrap:01}わ。{speed:05}{beat}{speed:7F}{nl}またの機会にで{wrap:01}も、{speed:03}{beat}{speed:7F}{nl}改めてお伺いください{wrap:01}な」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	C143	123	abs:430B
 SYSD_TOWN_0C1C2	dialogue	Thank you very much. Then let us begin the ritual.	院長{nl}{pair}「{indent}ありがとうございま{wrap:01}す。{speed:05}{beat}{speed:7F}{nl}で{wrap:01}は、儀式を開始いたしま{wrap:01}す」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	C1C2	85	abs:4332
 SYSD_TOWN_0C21B	dialogue	You have decided[n]not to create an item, then.	院長{nl}{pair}「{indent}アイテムの生成を{nl}おやめになるのです{wrap:01}ね。{waitline}	SYSD.GRP/TOWN.DAT	C21B	57	abs:45B6
@@ -8544,7 +8544,7 @@ SYSD_TOWN_0C38C	dialogue	I see... How very unfortunate. Do please call on us aga
 SYSD_TOWN_0C3FF	dialogue	The synthesis fee's 100 dawa. What'll it be?	武器屋{nl}{pair}「{indent}合成料金は１００ダワだ{wrap:01}が、{speed:03}{beat}{speed:7F}どうす{wrap:02}る？」{outdent}	SYSD.GRP/TOWN.DAT	C3FF	68	abs:4EB5
 SYSD_TOWN_0C447	dialogue	Whoops, you're short on cash. Let's do the synthesis some other time.	{waitpage}武器屋{nl}{pair}「{indent}{wrap:01}おっ{wrap:01}と、{speed:03}{beat}{speed:7F}金が足りねえ{wrap:01}な。{speed:05}{beat}{speed:7F}合成{wrap:01}は、{speed:03}{beat}{speed:7F}またにしてくれ{wrap:01}や」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	C447	109	abs:4ED3
 SYSD_TOWN_0C4B8	dialogue	Synthesize	合成する	SYSD.GRP/TOWN.DAT	C4B8	8	abs:4F47
-SYSD_TOWN_0C4C4	dialogue	Never mind	やめる	SYSD.GRP/TOWN.DAT	C4C4	6	abs:4F57
+SYSD_TOWN_0C4C4	dialogue	Cancel	やめる	SYSD.GRP/TOWN.DAT	C4C4	6	abs:4F57
 SYSD_TOWN_0C4DA	dialogue	All right, then, pick[n]2 weapons.	武器屋{nl}{pair}「{indent}よ{wrap:01}し、{speed:01}それ{wrap:02}じゃ、{speed:01}武器{nl}を２つ選び{wrap:01}な」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	C4DA	69	abs:4FE5
 SYSD_TOWN_0C523	dialogue	Huh? Ain't got enough weapons I can put together? Ah, well. Come back some other time.	武器屋{nl}{pair}「{indent}お{wrap:01}や、{speed:01}合成できる武器が足りないの{wrap:01}か。{speed:01}{nl}仕方な{wrap:01}い、{speed:01}合成{wrap:01}は、{speed:01}またにしてくれ{wrap:01}や」{outdent}{waitpage}	SYSD.GRP/TOWN.DAT	C523	119	abs:50F8
 SYSD_TOWN_0C59E	dialogue	Created[n]"[str]"!	{str}が{nl}生成され{wrap:01}た！	SYSD.GRP/TOWN.DAT	C59E	21	abs:51A2

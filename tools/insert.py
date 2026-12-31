@@ -33,10 +33,14 @@ NAME_GRID = (
     "UVWXY    uvwxy     +*~:;",
     "Z        z              ",
 )
-# VM 12 00 time-card window in RU01_03.DAT and RD_7_20.DAT: widen 64x16 at (128,112) -> 128x16 at (96,112) (same 13 bytes)
+# VM 12 00 time-card window in RU01_03.DAT and RD_7_20.DAT: widen & center on 320px screen (same 13 bytes)
 TIME_CARD_OLD = bytes.fromhex("08018000090800700908004009")
-TIME_CARD_NEW = bytes.fromhex("08006009080070090801800009")
-TIME_CARDS = {"SYSD.GRP/RU01_03.DAT": (0x10a8, 0x31ab), "SYSD.GRP/RD_7_20.DAT": (0x10e3,)}
+TIME_CARD_RU01 = bytes.fromhex("08007a09080070090801800009")  # 128x16 at (122,112) for "1 Hour In" / "1 Week In"
+TIME_CARD_RD7  = bytes.fromhex("08006809080070090801800009")  # 128x16 at (104,112) for "10 minutes later"
+TIME_CARDS = {
+    "SYSD.GRP/RU01_03.DAT": ((0x10a8, TIME_CARD_RU01), (0x31ab, TIME_CARD_RU01)),
+    "SYSD.GRP/RD_7_20.DAT": ((0x10e3, TIME_CARD_RD7),),
+}
 # PS1 BIOS memory card manager title at EXE+0x5CEF4 (46 bytes = 23 fullwidth SJIS chars before the 000:00:00 clock).
 CARD_TITLE_OFF = 0x5CEF4
 CARD_TITLE = "Ｒｕｂｂｉｓｈ　Ｂｌａｚｏｎ".ljust(23, "　").encode("cp932")
@@ -55,8 +59,13 @@ class Row:
         """The bytes to store, without a terminator; None keeps the original."""
         if self.box == "format" or self.kind in ("grid", "card") or self.en is None:
             return None
+        # Concept-art page counters (/30, /18, /68) sit beside native fullwidth {num} digits: keep fullwidth baseline.
+        if self.id in ("OVERLAY_LBSG_O_03810", "OVERLAY_LBSG_O_03818", "OVERLAY_LBSG_O_03820"):
+            return JP.encode(self.jp)
         markup, bad = tlform.compose({"jp": self.jp}, self.en, self.box, self.limit)
         require(not bad, (self.id, bad))
+        if self.id == "OVERLAY_LBSM_O_002A4":
+            markup = markup.replace("{xy:CD00}", "{xy:D400}")
         return JP.encode(markup)
 
 
@@ -93,7 +102,7 @@ def steps(rows):
     return record
 
 
-def place(data, rows, end, point, movable=lambda r: True, writable=lambda r: False):
+def place(data, rows, end, point, movable=lambda r: True, writable=lambda r: False, positions=None):
     """Pool the slots of the movable rows and store every value once, longest first; the others stay where they are.
     Writable runtime buffers stay in place and never release their slack to the pool.
     Returns [(rows, value)] that found no room.
@@ -103,6 +112,8 @@ def place(data, rows, end, point, movable=lambda r: True, writable=lambda r: Fal
     for r in rows:
         v = r.value()
         if v is None:
+            if positions is not None:
+                positions[r.id] = r.off
             continue
         stop = r.off+r.size
         zeros = stop
@@ -117,6 +128,8 @@ def place(data, rows, end, point, movable=lambda r: True, writable=lambda r: Fal
             texts[v+bytes(end(r))].append(r)
         elif len(v) <= max(r.size, spare-r.off-1):
             data[r.off:max(stop, r.off+len(v))] = v.ljust(r.size, b"\0")
+            if positions is not None:
+                positions[r.id] = r.off
             unused = max(stop, r.off+len(v))+4
             if not writable(r) and r.id in record and spare == r.off+record[r.id] and unused < spare:
                 extents.append((unused, spare))
@@ -139,6 +152,8 @@ def place(data, rows, end, point, movable=lambda r: True, writable=lambda r: Fal
         data[at:at+len(v)] = v
         for r in texts[v]:
             point(r, at)
+            if positions is not None:
+                positions[r.id] = at
     return left
 
 
@@ -151,52 +166,58 @@ def pointer(data):
     return point
 
 
-def append(left, point, at):
+def append(left, point, at, positions=None):
     """The strings without room as one block for file offset `at`, word-aligned."""
     grown = bytearray()
     for rows, v in left:
         for r in rows:
             point(r, at+len(grown))
+            if positions is not None:
+                positions[r.id] = at+len(grown)
         grown += v
     return grown+bytes(-len(grown) % 4)
 
 
-def vm(original, rows):
+def vm(original, rows, positions=None):
     """A script: overflow goes between the string pool and the label table, whose offset is the first word."""
     data = bytearray(original)
     key = getattr(rows[0], "key", "") if rows else ""
-    for at in TIME_CARDS.get(key, ()):
+    for at, new_tc in TIME_CARDS.get(key, ()):
         require(bytes(data[at:at+len(TIME_CARD_OLD)]) == TIME_CARD_OLD, f"unexpected time card at {key}+{at:#x}")
-        data[at:at+len(TIME_CARD_OLD)] = TIME_CARD_NEW
+        data[at:at+len(TIME_CARD_OLD)] = new_tc
     point = pointer(data)
-    left = place(data, rows, lambda r: 4 if r.kind == "dialogue" else 1, point)
+    left = place(data, rows, lambda r: 4 if r.kind == "dialogue" else 1, point, positions=positions)
     tail = u32(data)
-    grown = append(left, point, tail)
+    grown = append(left, point, tail, positions=positions)
     struct.pack_into("<I", data, 0, tail+len(grown))
     return bytes(data[:tail]+grown+data[tail:])
 
 
-def song(original, rows):
+def song(original, rows, positions=None):
     """An ending file: overflow goes to its end. No timing entry shows the lines without a pointer, so they move too."""
     data = bytearray(original)
     point = pointer(data)
-    left = place(data, rows, lambda r: 1, point)
+    left = place(data, rows, lambda r: 1, point, positions=positions)
     data += bytes(-len(data) % 4)
-    return bytes(data+append(left, point, len(data))), []
+    return bytes(data+append(left, point, len(data), positions=positions)), []
 
 
-def bonus(original, rows):
+def bonus(original, rows, positions=None):
     r, = rows
     require(r.off == 20 and u32(original) == len(original)-4, r.id)
+    if positions is not None:
+        positions[r.id] = 20
     v = r.value()+bytes(4)
     body = original[4:20]+v+bytes(-len(v) % 4)
     return struct.pack("<I", len(body)+4)+body+bytes(4)
 
 
-def records(original, rows, width):
+def records(original, rows, width, positions=None):
     """The unused fixed-size copies of the bonus texts, cut to their record at a word."""
     data = bytearray(original)
     for r in rows:
+        if positions is not None:
+            positions[r.id] = r.off
         v = r.value()
         if len(v) >= width:
             v = v[:v.rindex(b" ", 0, width-1)]
@@ -204,19 +225,22 @@ def records(original, rows, width):
     return bytes(data)
 
 
-def lists(original, rows):
+def lists(original, rows, positions=None):
     """Comma and line separated names: the fields change length."""
     out, at = bytearray(), 0
     for r in sorted(rows, key=lambda r: r.off):
         v = r.value()
-        out += original[at:r.off]+(original[r.off:r.off+r.size] if v is None else v)
+        out += original[at:r.off]
+        if positions is not None:
+            positions[r.id] = len(out)
+        out += original[r.off:r.off+r.size] if v is None else v
         at = r.off+r.size
     return bytes(out+original[at:])
 
 
-def table(original, rows):
+def table(original, rows, positions=None):
     data = bytearray(original)
-    left = place(data, rows, lambda r: 4, pointer(data))
+    left = place(data, rows, lambda r: 4, pointer(data), positions=positions)
     return bytes(data), left
 
 
@@ -263,7 +287,7 @@ def scan_refs(b, base, targets):
     return found
 
 
-def code(original, rows, base):
+def code(original, rows, base, positions=None):
     data = bytearray(original)
     bases = {}
     if base == EXE_BASE:
@@ -297,6 +321,9 @@ def code(original, rows, base):
         # Status screen Arts tab bottom-right "Details" label: shift 10 px left (-0x4F -> -0x59) to clear right arrow.
         require(u32(original, 0x5E80) == 0x2502FFB1, "unexpected LBSM_O status Details X")
         struct.pack_into("<H", data, 0x5E80, 0xFFA7)
+        # Equipment screen stat labels (Attack/Defense/Wisdom/Speed): shift 8 px left (0x18 -> 0x10) so Defense clears 3-digit values.
+        require(u32(original, 0xAECC) == 0x24020018, "unexpected LBSM_O equip stats X")
+        struct.pack_into("<H", data, 0xAECC, 0x0010)
     if key == "OVERLAY.GRP/BATTLE.BIN":
         for r in rows:
             if r.id == "OVERLAY_BATTLE_09187":
@@ -354,7 +381,7 @@ def code(original, rows, base):
                 return False
         return True
 
-    left = place(data, rows, lambda r: 4 if refs_of[r.id][0][0] == "rel" else 1, point, movable, writable)
+    left = place(data, rows, lambda r: 4 if refs_of[r.id][0][0] == "rel" else 1, point, movable, writable, positions=positions)
     if base == EXE_BASE:
         for r in rows:
             if r.off in SLOT_DIGIT:
@@ -379,23 +406,23 @@ def script_rows():
     return found
 
 
-def convert(key, original, rows):
+def convert(key, original, rows, positions=None):
     """(new bytes, [(rows, value)] without room) of one unpacked source file."""
     stem = Path(key).stem
     if key == EXE:
-        return code(original, rows, EXE_BASE)
+        return code(original, rows, EXE_BASE, positions=positions)
     if key.startswith("OVERLAY."):
-        return code(original, rows, OVERLAY_BASE)
+        return code(original, rows, OVERLAY_BASE, positions=positions)
     if key.startswith(("LBSS.", "LBSO.")):
         width = {"QDAT": 50, "ADAT": 230, "DDAT": 350, "SDAT": 350, "RDAT": 350}.get(stem)
-        return (records(original, rows, width) if width else bonus(original, rows)), []
+        return (records(original, rows, width, positions=positions) if width else bonus(original, rows, positions=positions)), []
     if key.endswith(".TXT"):
-        return lists(original, rows), []
+        return lists(original, rows, positions=positions), []
     if key.endswith("SL_NAME2.BIN"):
-        return table(original, rows)
+        return table(original, rows, positions=positions)
     if key.endswith(".BIN"):
-        return song(original, rows)
-    return vm(original, rows), []
+        return song(original, rows, positions=positions)
+    return vm(original, rows, positions=positions), []
 
 
 def main():

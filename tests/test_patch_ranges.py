@@ -315,6 +315,7 @@ def verify_text_leaf(key, orig, new, rows):
                 writes.append((hi_off, b"\x81\x00", b"\x20\x00", f"joiner_hi@{hi_off:#x}"))
                 writes.append((lo_off, b"\x45\x00", b"\x00\x00", f"joiner_lo@{lo_off:#x}"))
             writes.append((0x5E80, b"\xB1\xFF", b"\xA7\xFF", "status_details_x"))
+            writes.append((0xAECC, b"\x18\x00", b"\x10\x00", "equip_stats_x"))
         elif key == "OVERLAY.GRP/NAME.BIN":
             hook_spans = [(0x690, 0x6E4), (0x984, 0x9BC), (0xC40, 0xC98), (0xC98, 0xCD0)]
             asm_spans = assemble_diff_spans(ROOT / "tools/name.asm", len(orig))
@@ -445,8 +446,8 @@ def verify_text_leaf(key, orig, new, rows):
             allowed.append((a, a + 4))
             ptr = u32(new, a)
             assert ptr < new_tail, f"{key}: VM string pointer {ptr:#x} lands in label table ({new_tail:#x})"
-    writes = [(at, insert.TIME_CARD_OLD, insert.TIME_CARD_NEW, f"time_card@{at:#x}")
-              for at in insert.TIME_CARDS.get(key, ())]
+    writes = [(at, insert.TIME_CARD_OLD, new_tc, f"time_card@{at:#x}")
+              for at, new_tc in insert.TIME_CARDS.get(key, ())]
     assert_romdiff(orig[:orig_tail], new[:orig_tail], allowed, writes, key)
     checked = 0
     for r in rows:
@@ -554,7 +555,7 @@ def test_built_disc_exe_allowed_ranges(built_disc):
         allowed.append((sb, sb + 2))
     # Exact latin.asm touched byte spans derived from assembling onto 0x00 and 0xFF
     latin_spans = assemble_diff_spans(ROOT / "tools/latin.asm", len(orig))
-    latin_hooks = [(0x7B80, 0x7B84), (0x7CF8, 0x7CFC), (0x7D50, 0x7D54), (0x7F70, 0x7FC8)]
+    latin_hooks = [(0x7B80, 0x7B88), (0x7CAC, 0x7D44), (0x7D50, 0x7D54), (0x7F70, 0x7FC8)]
     assert all(any(ha <= a and z <= hz for ha, hz in latin_hooks) for a, z in latin_spans), latin_spans
     allowed.extend(latin_spans)
 
@@ -574,7 +575,7 @@ def test_built_disc_exe_allowed_ranges(built_disc):
         writes.append((off, old_jal, new_jal, f"subs_hook_{label}@{site:#x}"))
 
     assert_romdiff(orig, new, allowed, writes, EXE)
-    check_no_interior_branches(orig, insert.EXE_BASE, [(0x7F70, 0x7FC8)], EXE)
+    check_no_interior_branches(orig, insert.EXE_BASE, [(0x7CAC, 0x7D44), (0x7F70, 0x7FC8)], EXE)
     verify_code_rows_resolved(EXE, orig, new, rows, insert.EXE_BASE)
 
 

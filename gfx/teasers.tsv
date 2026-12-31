@@ -50,11 +50,11 @@ RUTALK.GRP/TG034.TIM	the dialogue box of the screenshot	Viktor|"Well done, all o
 RUTALK.GRP/TG034_1.TIM	the dialogue box of the screenshot	Viktor|"Ha ha ha, and what proof have you to make such a claim?"	all						script English of the same line, box redrawn
 RUTALK.GRP/TG034_2.TIM	the dialogue box of the screenshot	What is more, you've come all this way in without my permission, so you're criminals. You couldn't complain if I cut you down here and now."	all						script English of the same line, box redrawn
 RUTALK.GRP/ZAHELP.TIM	STARTボタンで終了|□ボタンでメッセージ消去	START button: Exit|□ button: Hide message	all						-
-TGRAPH.GRP/M021_0.DIV	チル	Chill	all						episode title, five pieces: Chill-chan Gets Lost!
-TGRAPH.GRP/M022_0.DIV	ちゃん、	-chan	all						episode title, five pieces: Chill-chan Gets Lost!
-TGRAPH.GRP/M023_0.DIV	遭難	Gets	all						episode title, five pieces: Chill-chan Gets Lost!
-TGRAPH.GRP/M024_0.DIV	する	Lost	all						episode title, five pieces: Chill-chan Gets Lost!
-TGRAPH.GRP/M025_0.DIV	の巻	!	all						episode title, five pieces: Chill-chan Gets Lost!
+TGRAPH.GRP/M021_0.DIV	チル	Chill-chan Gets Very Lost!	all						episode title, five pieces: Chill-chan Gets Very Lost!
+TGRAPH.GRP/M022_0.DIV	ちゃん、	Chill-chan Gets Very Lost!	all						episode title, five pieces: Chill-chan Gets Very Lost!
+TGRAPH.GRP/M023_0.DIV	遭難	Chill-chan Gets Very Lost!	all						episode title, five pieces: Chill-chan Gets Very Lost!
+TGRAPH.GRP/M024_0.DIV	する	Chill-chan Gets Very Lost!	all						episode title, five pieces: Chill-chan Gets Very Lost!
+TGRAPH.GRP/M025_0.DIV	の巻	Chill-chan Gets Very Lost!	all						episode title, five pieces: Chill-chan Gets Very Lost!
 TGRAPH.GRP/KK072_0.DIV	びょーん	SPROING!	all						motion strokes kept
 TGRAPH.GRP/KK075_0.DIV	ひょこ	Pop!	all						motion arc kept
 TGRAPH.GRP/KK085_0.DIV	しゅたっ	Fwip!	all						-

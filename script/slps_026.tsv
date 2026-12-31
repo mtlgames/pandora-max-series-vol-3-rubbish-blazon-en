@@ -1,6 +1,6 @@
 id	box	en	jp	source	offset	size	refs
 EXE_13310	catalog	Knife	ナイフ	SLPS_026.37	13310	6	rel:12FEC
-EXE_1331A	catalog	Dagger Rank 1: A small, single-edged dagger.[n]Arts: Attack	短剣{wrap:01}ランク１：片刃の小振りな短{wrap:01}剣。{nl}技：ア{wrap:01}タック{nl}	SLPS_026.37	1331A	59	rel:12FF0
+EXE_1331A	catalog	Dagger Rank 1: Small, single-edged blade.[n]Arts: Attack	短剣{wrap:01}ランク１：片刃の小振りな短{wrap:01}剣。{nl}技：ア{wrap:01}タック{nl}	SLPS_026.37	1331A	59	rel:12FF0
 EXE_13359	catalog	Dagger	ダ{wrap:01}ガー	SLPS_026.37	13359	9	rel:12FF4
 EXE_13366	catalog	Dagger Rank 2: A double-edged dagger made for combat.[n]Arts: Attack, Edge Stab	短剣{wrap:01}ランク２：戦闘用の両刃の短{wrap:01}剣。{nl}技：ア{wrap:01}タック・{wrap:01}エッジス{wrap:01}タッブ{nl}	SLPS_026.37	13366	81	rel:12FF8
 EXE_133BB	catalog	Kitchen Knife	包丁	SLPS_026.37	133BB	4	rel:12FFC
@@ -608,7 +608,7 @@ EXE_1AD69	catalog	A timeworn key made of cherry wood. What could it be for?	桜�
 EXE_1AD9D	catalog	Mysterious Note	謎の紙切れ	SLPS_026.37	1AD9D	10	rel:19D60
 EXE_1ADAB	catalog	"Note the horse's position. Find the room with a knight facing away in that spot and pull the lever. Fail and guards come."	{pair}「{indent}馬の位置を覚え{wrap:01}て、同じ位置に背向きの騎士がいる部屋を探しレ{wrap:01}バー操{wrap:01}作。失敗すると警備{wrap:01}兵」{outdent}とあ{wrap:01}る。	SLPS_026.37	1ADAB	117	rel:19D64
 EXE_1AF4C	catalog	Edge Stab	{wrap:01}エッジス{wrap:01}タッブ	SLPS_026.37	1AF4C	20	rel:1AE60
-EXE_1AF64	catalog	Dashes forward and stabs the enemy. High accuracy.	{wrap:01}ダッ{wrap:01}シュから敵を突き刺す{wrap:01}技。命中率が高{wrap:01}い。	SLPS_026.37	1AF64	54	rel:1AE64
+EXE_1AF64	catalog	Dashes in and stabs the enemy with high accuracy.	{wrap:01}ダッ{wrap:01}シュから敵を突き刺す{wrap:01}技。命中率が高{wrap:01}い。	SLPS_026.37	1AF64	54	rel:1AE64
 EXE_1AF9E	catalog	Air Strike	エアストライク	SLPS_026.37	1AF9E	14	rel:1AE68
 EXE_1AFB0	catalog	Attacks the enemy with a vacuum blade. Wind element.	真空の刃で敵を攻撃する{wrap:01}技。風属{wrap:01}性。	SLPS_026.37	1AFB0	40	rel:1AE6C
 EXE_1AFDC	catalog	Death Flicker	デスフ{wrap:01}リッ{wrap:01}カー	SLPS_026.37	1AFDC	20	rel:1AE70
@@ -646,7 +646,7 @@ EXE_1B40A	catalog	Strikes back at the very moment the opponent attacks.	相手�
 EXE_1B440	catalog	Guard Break	{wrap:01}ガードブレイク	SLPS_026.37	1B440	17	rel:1AEF0
 EXE_1B455	catalog	Breaks through the opponent's guard and lowers Defense.	相手の防御を崩し{wrap:01}て、防御力を低下させ{wrap:01}る。	SLPS_026.37	1B455	46	rel:1AEF4
 EXE_1B487	catalog	Attack	ア{wrap:01}タック	SLPS_026.37	1B487	11	rel:1AEF8
-EXE_1B496	catalog	Attacks the enemy.	敵を攻撃す{wrap:01}る。	SLPS_026.37	1B496	17	rel:1AEFC
+EXE_1B496	catalog	Strikes an enemy.	敵を攻撃す{wrap:01}る。	SLPS_026.37	1B496	17	rel:1AEFC
 EXE_1B4AB	catalog	Buster Down	バス{wrap:01}ターダ{wrap:01}ウン	SLPS_026.37	1B4AB	20	rel:1AF00
 EXE_1B4C3	catalog	Mows down one row of enemies.	敵横１列を薙ぎ払{wrap:01}う。	SLPS_026.37	1B4C3	23	rel:1AF04
 EXE_1B4DE	catalog	Hard Shot	{wrap:01}ハード{wrap:02}ショット	SLPS_026.37	1B4DE	20	rel:1AF08

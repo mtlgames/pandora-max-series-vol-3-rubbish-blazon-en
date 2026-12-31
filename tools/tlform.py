@@ -233,6 +233,8 @@ def compose(row, en, group, box):
     body = tokens(en)
     tail = tail.replace("　", "")
     out = head + ("　" if group == "status-tab" and jp_body.startswith("　") else "")
+    if group == "girl" and "{font:" not in head:
+        out = "{font:00}" + out
     if speaker:
         out += name_mark(speaker)+name_tail.replace("：", ":")
     quote = opened.replace("「", '"')
@@ -266,7 +268,12 @@ def compose(row, en, group, box):
                     problems.append(f"{w}px over the {limit}px box: {TOKENS.sub('', line)!r}")
             if len(lines) > most:
                 problems.append(f"{len(lines)} lines in a box of {most} ({limit}px each)")
-            out += "{nl}".join(lines)
+            if group in ("skill-info", "item-info"):
+                # Keep only explicit translator line breaks and let latin.asm's space word-wrap adapt to every
+                # box width (256px status/equip, 250px Triangle details, 128px battle).
+                out += s
+            else:
+                out += "{nl}".join(lines)
         return out+closed.replace("」", '"')+tail, problems
 
     limit = px-(measure('"', spacing) if opened or closed else 0)

@@ -78,6 +78,9 @@ def main():
     unpack()
     out = ROOT / "build" / ("identity.bin" if a.identity else f"{NAME}.bin")
     pack(identity.rebuild_files(DISC / "tree", a.all_lz) if a.identity else patched_files(), out)
+    if not a.identity:
+        import qa_export
+        qa_export.export()
     got = sha1(out)
     print(f"{out.relative_to(ROOT).as_posix()}  sha1 {got}")
     if a.identity and not filecmp.cmp(out, ROOT / f"rom/{ROM}.bin", shallow=False):

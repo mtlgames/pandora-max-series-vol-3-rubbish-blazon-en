@@ -512,7 +512,7 @@ Generic words: binding in the item, skill, enemy and party tables; elsewhere tra
 Not checked by the tools; follow them when the same words come up again.
 - よそ者 = outsider; 謁見の間 = audience chamber; 王宮 = Royal Palace; タータの歌姫 = the diva of Tarta; 宮廷魔道士の長 = head of the court mages
 - 勇者への旅 = the hero's journey; 勇者見習い = apprentice hero; 弟子 = pupil; 暗示 = hypnosis; 術者 = caster; 秘薬 = secret potion; お守り = Lucky Charm
-- イフレー商店会 = Ifuree Merchants' Association; よろずや = general store; 迷いの森 = forest of no return; カーベクス山 = Mount Carbex
+- イフレー商店会 = Ifuree Merchants' Association; よろずや = general store; 迷いの森 = forest of no return (in Vol. 3 dialogue; the Vol. 2 teaser card `YMOJI00.DIV` keeps `"Lost Woods"` as reused from Vol. 1); カーベクス山 = Mount Carbex
 - 悪の帝王 = Emperor of Evil; 美女軍団 = Troupe of Beauties; 謎の動物 = Mystery Animal; フォルテッシモ / フラット = Fortissimo / Flat (drag aliases)
 - あの子 (the mother dragon, said by [Prill]) = that girl, everywhere: [Alfred] remarks on the echo; ホンモノ (the Vol. 1 hero) = the real thing
 - After the cure Luca says Sir [Alfred] / Sir Phorkyas; Terrius's アニキ = my brother (narration), Bro (to his face)

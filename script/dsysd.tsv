@@ -10,8 +10,8 @@ DSYSD_BT_ITEM_03F72	dialogue	Fair Luck	小吉	DSYSD.GRP/BT_ITEM.DAT	3F72	4	abs:1
 DSYSD_BT_ITEM_03F7A	dialogue	Good Luck	中吉	DSYSD.GRP/BT_ITEM.DAT	3F7A	4	abs:1B1
 DSYSD_BT_ITEM_03F82	dialogue	Great Luck	大吉	DSYSD.GRP/BT_ITEM.DAT	3F82	4	abs:1C1
 DSYSD_BT_ITEM_03F8A	dialogue	The enemy left a treasure chest.[n]So, what should I do?[n]...Oh, I've got [str].	敵は宝箱を置いて{wrap:01}いっ{wrap:01}た。{nl}さ{wrap:01}て、どうする{wrap:01}か？{nl}…ちなみに今のオレの運勢は{str}{wrap:01}だ。	DSYSD.GRP/BT_ITEM.DAT	3F8A	93	abs:21C
-DSYSD_BT_ITEM_03FEB	dialogue	Open it	開ける	DSYSD.GRP/BT_ITEM.DAT	3FEB	6	abs:252
-DSYSD_BT_ITEM_03FF5	dialogue	Don't open it	開けない	DSYSD.GRP/BT_ITEM.DAT	3FF5	8	abs:262
+DSYSD_BT_ITEM_03FEB	dialogue	Open	開ける	DSYSD.GRP/BT_ITEM.DAT	3FEB	6	abs:252
+DSYSD_BT_ITEM_03FF5	dialogue	Leave	開けない	DSYSD.GRP/BT_ITEM.DAT	3FF5	8	abs:262
 DSYSD_BT_ITEM_04001	dialogue	I tossed the treasure chest	{clear}オレは宝箱を投げ	DSYSD.GRP/BT_ITEM.DAT	4001	18	abs:45A
 DSYSD_BT_ITEM_04017	dialogue	 away.	捨て{wrap:01}た。{waitpage}	DSYSD.GRP/BT_ITEM.DAT	4017	13	abs:4BD
 DSYSD_BT_ITEM_04028	dialogue	Whoooooa![n]Yes! It's Great Luck!	{clear}うおおおおお{wrap:02}おっ！{nl}{wrap:01}やっ{wrap:01}た！　大吉{wrap:01}だ！{waitpage}	DSYSD.GRP/BT_ITEM.DAT	4028	54	abs:5CE
