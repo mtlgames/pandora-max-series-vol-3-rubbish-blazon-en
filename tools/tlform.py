@@ -186,12 +186,61 @@ def measure(text, spacing):
     return px
 
 
-def wrap(text, limit, spacing):
-    """Greedy word wrap of one paragraph into markup lines."""
-    lines, cur = [], ""
+def vram_width(text, spacing, style=0):
+    """(vx, end_style, used_style): VRAM strip X (s0+0x4e) after drawing one line, matching 0x80017B54..0x80017E2C.
+    Inside {style2}/{style3} (0x4c bits 2/3), each glyph rounds VRAM X up to a multiple of 16."""
+    vx = 0
+    used_style = bool(style & 0x0E)
+    for t in re.findall(r"\{[^}]*\}|.", text):
+        if t == "{style2}":
+            style |= 4
+            used_style = True
+            continue
+        if t == "{endstyle2}":
+            style &= ~4
+            continue
+        if t == "{style3}":
+            style |= 8
+            used_style = True
+            continue
+        if t == "{endstyle3}":
+            style &= ~8
+            continue
+        if t in NAMES:
+            if style & 0x0E:
+                n = 5 if t == "{name:05}" else 8
+                for _ in range(n):
+                    vx = ((vx + 15) & ~15) + 9 + spacing
+            else:
+                vx += sum(WIDTHS[c]+spacing for c in "Prill") if t == "{name:05}" else NAME_PX
+        elif t == "{str}":
+            vx += 128
+        elif m := re.match(r"\{(?:num|zeros|auto|hex):.(.)\}", t):
+            vx += (10+spacing)*(int(m[1], 16) or 3)
+        elif t.startswith("{"):
+            continue
+        elif t in WIDTHS:
+            if style & 0x0E:
+                vx = (vx + 15) & ~15
+            vx += WIDTHS[t]+spacing
+        elif t in SYMBOLS:
+            if style & 0x0E:
+                vx = (vx + 15) & ~15
+            vx += 16+spacing
+        else:
+            raise ValueError(f"no glyph for {t!r}")
+    return vx, style, used_style
+
+
+def wrap(text, limit, spacing, style=0):
+    """Greedy word wrap of one paragraph into markup lines, respecting both screen width and
+    PS1 VRAM strip width (296px, 16px-aligned per glyph inside {style2}/{style3})."""
+    lines, cur, cur_style = [], "", style
     for word in text.split(" "):
         trial = f"{cur} {word}" if cur else word
-        if cur.strip() and measure(trial, spacing) > limit:
+        vx, _, used_style = vram_width(trial, spacing, cur_style)
+        if cur.strip() and (measure(trial, spacing) > limit or (used_style and vx > 280)):
+            _, cur_style, _ = vram_width(cur, spacing, cur_style)
             lines.append(cur)
             cur = word
         else:
@@ -278,6 +327,7 @@ def compose(row, en, group, box):
 
     limit = px-(measure('"', spacing) if opened or closed else 0)
     used = 1 if speaker else 0
+    style = 0
     out += quote
     for piece in re.split(r"(\{(?:waitline|waitpage|clear|wait|nl)\}|\[@[^\]]*\])", body):
         if piece in ("{waitline}", "{waitpage}", "{clear}"):
@@ -291,7 +341,8 @@ def compose(row, en, group, box):
             used += 1
         elif piece.strip():
             joined = piece if out.endswith("{wait}") else piece.lstrip()
-            lines = wrap(joined, limit, spacing)
+            lines = wrap(joined, limit, spacing, style)
+            _, style, _ = vram_width(joined, spacing, style)
             for i, line in enumerate(lines):
                 if (w := measure(line, spacing)) > limit:
                     problems.append(f"word wider than the box ({w}px)")

@@ -446,8 +446,7 @@ def verify_text_leaf(key, orig, new, rows):
             allowed.append((a, a + 4))
             ptr = u32(new, a)
             assert ptr < new_tail, f"{key}: VM string pointer {ptr:#x} lands in label table ({new_tail:#x})"
-    writes = [(at, insert.TIME_CARD_OLD, new_tc, f"time_card@{at:#x}")
-              for at, new_tc in insert.TIME_CARDS.get(key, ())]
+    writes = insert.vm_layout_patches(key, orig, rows)
     assert_romdiff(orig[:orig_tail], new[:orig_tail], allowed, writes, key)
     checked = 0
     for r in rows:

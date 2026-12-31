@@ -1,0 +1,9 @@
+# Known non-text Shift-JIS runs in decompressed SLPS_026.37 (verified in Phase 9 jp_left audit).
+# Format: hex_offset  # reason (every entry audited individually; never whitelist by region).
+0x000054  # Internal VM jump label name in MAIN.DAT ("宝箱ミニゲーム帰り"), never displayed
+0x0000AC  # Internal VM jump label name in MAIN.DAT ("宝箱処理お助け"), never displayed
+0x061FCB  # MIPS code/table bytes decoding coincidentally to rare kanji ("等劔凰ヤ")
+0x0751A3  # Embedded small-font sorted SJIS glyph lookup table (step +15: 8218, 8227, ...)
+0x0751B7  # Embedded small-font sorted SJIS glyph lookup table (continued)
+0x0752C3  # Embedded small-font sorted SJIS glyph lookup table (second copy)
+0x0752D7  # Embedded small-font sorted SJIS glyph lookup table (second copy, continued)

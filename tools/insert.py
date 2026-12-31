@@ -178,13 +178,80 @@ def append(left, point, at, positions=None):
     return grown+bytes(-len(grown) % 4)
 
 
+# VM choice-box width assignment (var[1] = W before centered choice helper call) and town location-ribbon cursor pad
+CHOICE_VAR1_RE = re.compile(rb"\x08\x07\xff\xe1\x01\x00\x09\x09\x08(?:\x00(.)|\x01(..))\x09", re.S)
+CHOICE_OPS = (b"\x13\x03", b"\x13\x05", b"\x13\x09", b"\x13\x0a")
+RIBBON_RE = re.compile(rb"\x12\x09\x08\x00\x01\x09\x08\x00\x20\x0a\x00(.)\x09\x08\x00\x16\x09\x12[\x02\x0b]\x08\x00\x01\x09\x03(....)", re.S)
+
+
+def _line_px(en, spacing=1):
+    """Widest line pixel width of an English choice/ribbon string (excluding control tags)."""
+    from latin import WIDTHS
+    clean = re.sub(r"\{[^}]*\}", "", re.sub(r"\[(?!n\])[^\]]*\]", "", en or ""))
+    return max((sum(WIDTHS.get(c, 12) + spacing for c in ln) for ln in clean.split("[n]")), default=0)
+
+
+def vm_layout_patches(key, original, rows):
+    """Exact in-place VM bytecode layout patches [(offset, old_bytes, new_bytes, label)] for one .DAT script:
+    1) widened/centered time-card windows (TIME_CARDS);
+    2) centered town location-ribbon X padding (x = 32 + pad centered on ribbon mid x=80);
+    3) widened choice-box var[1] widths so no English choice wraps and overwrites option 1."""
+    patches = [(at, TIME_CARD_OLD, new_tc, f"time_card@{at:#x}") for at, new_tc in TIME_CARDS.get(key, ())]
+    by_off = {r.off: r for r in rows}
+
+    # Town location ribbon centering (IFUREE, SETIMA, TARTA: inner ribbon center is x=80, base x=32)
+    for m in RIBBON_RE.finditer(original):
+        pad_off = m.start(1)
+        old_pad = m.group(1)
+        r = by_off.get(int.from_bytes(m.group(2), "little"))
+        if not r or not getattr(r, "en", None):
+            continue
+        en_w = _line_px(r.en, 1)
+        new_pad = bytes([max(0, min(60, 80 - en_w // 2 - 32))])
+        if new_pad != old_pad:
+            patches.append((pad_off, old_pad, new_pad, f"ribbon@{pad_off:#x}({r.id})"))
+
+    # Centered VM choice windows (var[1] width): ensure every choice fits on 1 line with ~40px bullet+border room
+    need_by_val = {}
+    for r in rows:
+        if not getattr(r, "en", None):
+            continue
+        for _, rh in r.refs:
+            ro = int(rh, 16)
+            if not any(op in original[max(0, ro - 24):ro] for op in CHOICE_OPS):
+                continue
+            lo = max(0, ro - 400)
+            ms = list(CHOICE_VAR1_RE.finditer(original[lo:ro]))
+            if not ms:
+                continue
+            m = ms[-1]
+            is_u16 = m.group(2) is not None
+            val_off = lo + m.start(2 if is_u16 else 1)
+            old_b = m.group(2) if is_u16 else m.group(1)
+            w_val = int.from_bytes(old_b, "little")
+            need = (_line_px(r.en, 1) + 40 + 1) & ~1
+            if need > w_val:
+                prev = need_by_val.get(val_off)
+                if not prev or need > prev[2]:
+                    need_by_val[val_off] = (is_u16, old_b, need, r.id)
+
+    for val_off, (is_u16, old_b, need, sid) in sorted(need_by_val.items()):
+        cap = 304 if is_u16 else 254
+        w_new = min(cap, need)
+        new_b = struct.pack("<H" if is_u16 else "<B", w_new)
+        if new_b != old_b:
+            patches.append((val_off, old_b, new_b, f"choice_w@{val_off:#x}({sid})"))
+
+    return patches
+
+
 def vm(original, rows, positions=None):
     """A script: overflow goes between the string pool and the label table, whose offset is the first word."""
     data = bytearray(original)
     key = getattr(rows[0], "key", "") if rows else ""
-    for at, new_tc in TIME_CARDS.get(key, ()):
-        require(bytes(data[at:at+len(TIME_CARD_OLD)]) == TIME_CARD_OLD, f"unexpected time card at {key}+{at:#x}")
-        data[at:at+len(TIME_CARD_OLD)] = new_tc
+    for at, old_b, new_b, label in vm_layout_patches(key, original, rows):
+        require(bytes(data[at:at+len(old_b)]) == old_b, f"unexpected bytes for {label} in {key}+{at:#x}")
+        data[at:at+len(old_b)] = new_b
     point = pointer(data)
     left = place(data, rows, lambda r: 4 if r.kind == "dialogue" else 1, point, positions=positions)
     tail = u32(data)

@@ -9,6 +9,7 @@
 """
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+import os
 import re
 import subprocess
 import sys
@@ -16,7 +17,7 @@ import sys
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "codex"
+AGENT = os.environ.get("REVIEW_AGENT", "claude:claude-sonnet-5-6")
 AT_ONCE = 8
 PY = [sys.executable, "-X", "utf8"]
 REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
