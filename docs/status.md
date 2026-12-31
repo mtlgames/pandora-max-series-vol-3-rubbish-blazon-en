@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insertion works and the English disc boots; the open parts are under Next.
+- **Phase:** 8. QA in the emulator (phase 7 complete).
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -35,17 +35,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Three lines where the original has a slip follow a corrected source (`AMENDED` in `tools/tlform.py`): two printed the hero's default name after a rename, one printed the hero's thought in Phorkyas's box. Checked in the game with a renamed hero (`tools/debug/warp.lua`, `HERO`/`NICK`/`FILE`/`LABEL`). The game never shows the ending's `SYSD_SUKI2_004E6`: no entry of the song's timing table points to it.
     - 589 redrawn pictures in `gfx/*.tsv` pass `tools/gfx.py check`, the 58 gallery sketches with handwriting included (`gfx/gallery.tsv`); 24 more rows are kept, already English or too small to read. Added to that are 15 copies in other formats (`tbl/gfx_copies.tsv`). The first survey had missed the `.ANI` and battle `.BIN` containers; see section E of [graphics](re/graphics.md).
     - The movie text is translated and timed in `tbl/*_subs.tsv` but not drawn yet (D9).
-  - **Phase 7, already working:** `tools/build.py` inserts everything (`tools/insert.py` text, `tools/patches.py` files and pictures, `tools/latin.py` fonts, `tools/pandora_lz.py` optimal packing; the EXE has 4,320 bytes to spare). The build of 2026-12-31 has BIN SHA-1 `34073ec43d54d627bbae2e2685ea1053cee63006`; the title smoke and `tools/check.py` pass on it. 18 scenes were cold-booted and looked at on earlier builds, the other states in `work/states_en/` come from an earlier build.
-- **Next (phase 7):**
-  1. Fix the open bugs below.
-  2. Name entry: `NAME.BIN` still has the kana grid, and its cells now show as hatched boxes. Give it a full Latin keyboard, upper and lower case.
-  3. Draw the English over the three movies from `tbl/*_subs.tsv` (D9). `../pandora-max-series-vol-1-dragon-knights-glorious-en/docs/re/fmv.md` has the design for the same engine. The opening's burnt-in logo is Japanese too.
-  4. Widen the time card to 128 px at x 96 (`docs/boxes.tsv`, `time-card`): the English is already wrapped for 124 px, the game still draws 64. Confirm the quiz question window (`quiz`, 240 px) in the game.
-  5. Recheck the 18 layouts that were only measured in the viewer, with their real English.
-  6. Add `tools/batches.py lint`, `tools/gfx.py check` and a check for bytes changed outside the known text and picture ranges to `tools/check.py`, then set the phase's `check` in `docs/status.json`.
-- **Open bugs:**
-  - Items menu: the first line reads "e Morlots" instead of "Use Items" (`OVERLAY_LBSM_O_005B4`, loaded at 91A8+91AC; state `work/states_en/menu_item.sstate`). It is the tail of another string, so something still reads an address that `tools/insert.py` gave away. Cause not confirmed: look for a second loader the extractor missed, then sweep all overlays for the same form.
-  - Status screen: the left arrow covers the start of "Arts" at the bottom, and "To Next" touches the number's column (`menu_status.sstate`). Compare with the Japanese before moving anything.
+  - **Phase 7 (Insert, fit, check):**
+    - `tools/build.py` inserts everything (`tools/insert.py` text/VM/overlay patches, `tools/patches.py` files/pictures/subtitles, `tools/latin.py` fonts, `tools/subs.py` + `tools/subs.asm` FMV subtitle overlays, `tools/name.asm` Latin name entry, `tools/pandora_lz.py` optimal packing; EXE uses 208,676 of 212,452 packed bytes, 3,776 bytes spare). Final Phase 7 build BIN SHA-1 `f3370efa176129595b473aec4b67f1ed72de99d3`; title smoke (`work/qa/smoke`) and `python -X utf8 tools/check.py` pass (54 pytest tests, `batches.py lint` 0 problems across 38,457 entries, `gfx.py check` all 9 groups OK, `docs/polish.md` 549/549 ticked).
+    - **Items menu bug fixed (`e Morlots` -> `Use Items`):** traced with a PCSX-Redux write watchpoint to `LBSM_O.LZ` `0x0FD8` (`memcpy` copying full names into the `0x1142C..0x11A19` writable runtime name buffers). Marked those pools as writable/immovable in `tools/insert.py`, swept the EXE and all overlays for long-distance `lui`+`addiu` refs (caught and repointed two missed refs in `LBSG_O.BIN` at `AE20+AEA4` and `B09C+B0D0`), and added a post-placement stale-ref assertion.
+    - **Status screen fixed:** preserved leading fullwidth cursor spaces for `status-tab` (`◄ Arts`, `◄ Details`) and leading spaces for `save` menu lines (`EXE_5C832`, `EXE_5C85F`) in `tools/tlform.py`; aligned `Arts:` (`OVERLAY_LBSM_O_0025C`) at `x=0` so it clears `Attack`; shifted Arts-tab bottom-right `Details` left 10 px (`LBSM_O+0x5E80` `-0x4F -> -0x59`) to clear `►`; changed the 4 full-name `・` joiners in `LBSM_O.LZ` to ASCII space (`Alfred Catalusi`).
+    - **Name entry (`OVERLAY.GRP/NAME.BIN`):** replaced the 6×24 kana grid with a full Latin keyboard (A–Z, a–z, 0–9, punctuation) in `tools/insert.py` and patched `trim`/`non_empty`/`load`/`untrim` in-place via `tools/name.asm` (`armips -erroronwarning`) so 1-byte ASCII defaults and saved names expand cleanly to 2-byte cells during editing and pack back to 1-byte ASCII on confirmation. Verified typing mixed case, `No` (untrim), and confirmation in PCSX-Redux (`work/qa/verify_name`, `work/qa/verify_name_full2`).
+    - **FMV subtitles (D9):** implemented `tools/subs.py` + `tools/subs.asm` (740 bytes in vacated EXE item-text space `0x80025AA0`, hooking `play_str` at `0x80013428`/`0x80013CD8` and MDEC `DecDCTvlc`/`DecDCTin`/`LoadImage`, LZ-compressed 2bpp cue bitmaps stored in the unused 4-byte placeholder overlays `OVERLAY.GRP/{MSTATUS,MAGIC,OPTION}.BIN`, allocated via game `malloc`/`free`). Added `Rubbish Blazon` cue for the opening logo (`tbl/rbop_subs.tsv` frames 155..245). Verified all 3 movies (`RBOP.STR`, `DKG.STR` with `--debugger` interpreter, `RISUTORA.STR`) live in PCSX-Redux (`work/qa/verify_rbop_sub`, `work/qa/verify_dkg`, `work/qa/verify_risutora_sub`).
+    - **Time cards, quiz window & 18 viewer layouts:** widened all 3 VM `12 00` time-card windows (`RU01_03.DAT`, `RD_7_20.DAT`) to 128×16 at `(96,112)` in place (`work/qa/verify_timecard`); verified `QUIZ.DAT` 3-line question banner (`work/qa/verify_quiz`); updated PS1 BIOS memory card browser title (`EXE_5CEF4`) to fullwidth `Ｒｕｂｂｉｓｈ　Ｂｌａｚｏｎ`; rechecked all 18 viewer-measured groups with their widest real English strings in the in-game VWF viewer (`work/qa/recheck_18`) and native screens (`work/qa/recheck_equip_tri`, `work/qa/verify_status2_tabs`).
+    - **Phase 7 checks:** wired `tools/batches.py lint` and `tools/gfx.py check` into `tools/check.py`, and added `tests/test_patch_ranges.py` (exact allowed-range byte diffs on decompressed EXE and all overlays, MIPS branch-into-hook-interior check, subtitle cue/asm check, `docs/polish.md` ticked check).
+- **Next (phase 8):**
+  1. Regenerate cold-boot states (`work/states_en/`) on the final English build (`f3370efa176129595b473aec4b67f1ed72de99d3`) and run the full QA tour with dialogue crops at `--zoom 2`.
+  2. Run independent visual QA (`vqa.py` / `review_agent.py` with `claude:claude-sonnet-5-6`) and pass `qa_gate.py check`.
+  3. Verify every graphics-text row in cold-boot shots, `inkbox.py` on choice/centred boxes, stress saves menu sheets, and `textcover.py`.
+- **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.
   - When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check the keyboard moves the menus.

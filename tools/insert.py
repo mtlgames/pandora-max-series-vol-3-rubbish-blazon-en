@@ -8,11 +8,13 @@ not."""
 import re
 import struct
 import sys
+import tempfile
 from bisect import insort
 from collections import defaultdict
 from pathlib import Path
 
 import batches
+import build
 import text_ranges
 import tlform
 from text_sources import EXE, JP, ROOT, require, u32
@@ -21,6 +23,23 @@ from text_sources import EXE, JP, ROOT, require, u32
 SLOT_DIGIT = {s: 0x12344+8*i for i, s in enumerate((0x12a13, 0x12b2f, 0x12b56, 0x12b9d, 0x12bf6, 0x12c4f, 0x12ca0))}
 OVERLAY_BASE = 0x801DE4B0
 EXE_BASE = 0x80010000
+# 6x24 Latin keyboard for OVERLAY.GRP/NAME.BIN (0xD9C..0xEC8): spaces become 81 40 (skipped by cursor),
+# printable ASCII becomes 80 xx (9px fixed cell + 3px tracking = 12px pitch).
+NAME_GRID = (
+    "ABCDE    abcde     01234",
+    "FGHIJ    fghij     56789",
+    "KLMNO    klmno     !?'-.",
+    "PQRST    pqrst     ,&/()",
+    "UVWXY    uvwxy     +*~:;",
+    "Z        z              ",
+)
+# VM 12 00 time-card window in RU01_03.DAT and RD_7_20.DAT: widen 64x16 at (128,112) -> 128x16 at (96,112) (same 13 bytes)
+TIME_CARD_OLD = bytes.fromhex("08018000090800700908004009")
+TIME_CARD_NEW = bytes.fromhex("08006009080070090801800009")
+TIME_CARDS = {"SYSD.GRP/RU01_03.DAT": (0x10a8, 0x31ab), "SYSD.GRP/RD_7_20.DAT": (0x10e3,)}
+# PS1 BIOS memory card manager title at EXE+0x5CEF4 (46 bytes = 23 fullwidth SJIS chars before the 000:00:00 clock).
+CARD_TITLE_OFF = 0x5CEF4
+CARD_TITLE = "Ｒｕｂｂｉｓｈ　Ｂｌａｚｏｎ".ljust(23, "　").encode("cp932")
 
 
 class Row:
@@ -74,8 +93,9 @@ def steps(rows):
     return record
 
 
-def place(data, rows, end, point, movable=lambda r: True):
+def place(data, rows, end, point, movable=lambda r: True, writable=lambda r: False):
     """Pool the slots of the movable rows and store every value once, longest first; the others stay where they are.
+    Writable runtime buffers stay in place and never release their slack to the pool.
     Returns [(rows, value)] that found no room.
 
     end(row): terminator bytes; point(row, offset) writes the pointers."""
@@ -90,15 +110,15 @@ def place(data, rows, end, point, movable=lambda r: True):
             zeros += 1
         # The padding behind a string is free up to the next word, or to the next record of an array. More zeros can be
         # a variable: the pause menu keeps the switch of a debug meter right behind a string.
-        spare = min(zeros, r.off+record[r.id] if r.id in record else stop+1+-(stop+1) % 4)
-        if movable(r):
+        spare = zeros if writable(r) else min(zeros, r.off+record[r.id] if r.id in record else stop+1+-(stop+1) % 4)
+        if not writable(r) and movable(r):
             stop = max(stop+end(r), spare)
             extents.append((r.off, stop))
             texts[v+bytes(end(r))].append(r)
         elif len(v) <= max(r.size, spare-r.off-1):
             data[r.off:max(stop, r.off+len(v))] = v.ljust(r.size, b"\0")
             unused = max(stop, r.off+len(v))+4
-            if r.id in record and spare == r.off+record[r.id] and unused < spare:  # the end of a long fixed record
+            if not writable(r) and r.id in record and spare == r.off+record[r.id] and unused < spare:
                 extents.append((unused, spare))
         else:
             left.append(([r], v))
@@ -144,6 +164,10 @@ def append(left, point, at):
 def vm(original, rows):
     """A script: overflow goes between the string pool and the label table, whose offset is the first word."""
     data = bytearray(original)
+    key = getattr(rows[0], "key", "") if rows else ""
+    for at in TIME_CARDS.get(key, ()):
+        require(bytes(data[at:at+len(TIME_CARD_OLD)]) == TIME_CARD_OLD, f"unexpected time card at {key}+{at:#x}")
+        data[at:at+len(TIME_CARD_OLD)] = TIME_CARD_NEW
     point = pointer(data)
     left = place(data, rows, lambda r: 4 if r.kind == "dialogue" else 1, point)
     tail = u32(data)
@@ -207,6 +231,37 @@ def set_pair(data, a, b, address):
     struct.pack_into("<H", data, b, address & 0xffff)
 
 
+def scan_refs(b, base, targets):
+    """All direct pointers and LUI + ADDIU/ORI pairs (up to 40 instructions apart) targeting any offset in `targets`."""
+    found = defaultdict(list)
+    words = [x for x, in struct.iter_unpack("<I", b)]
+    for i, w in enumerate(words):
+        if base <= w < base+len(b) and (w-base) in targets:
+            found[w-base].append(["ptr", f"{4*i:X}"])
+        if w >> 26 != 15:
+            continue
+        reg, hi = (w >> 16) & 31, (w & 0xffff) << 16
+        for j in range(i+1, min(i+40, len(words))):
+            lo = words[j]
+            op = lo >> 26
+            if op in (9, 13) and ((lo >> 21) & 31) == reg:
+                imm = lo & 0xffff
+                if op == 9 and imm >= 32768:
+                    imm -= 65536
+                target = hi+imm-base
+                if target in targets:
+                    found[target].append(["hi", f"{4*i:X}+{4*j:X}"])
+                if ((lo >> 16) & 31) == reg:
+                    break
+            if op == 15 and ((lo >> 16) & 31) == reg:
+                break
+            if op in (2, 3) and reg in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 24, 25):
+                break
+            if op == 0 and (lo & 0x3f) == 8:
+                break
+    return found
+
+
 def code(original, rows, base):
     data = bytearray(original)
     bases = {}
@@ -214,9 +269,62 @@ def code(original, rows, base):
         for targets, _ in text_ranges.tables(original):
             bases.update({where: target-u32(original, where) for target, where in targets.items()})
         struct.pack_into("<H", data, 0x1233c, ord("1"))  # addiu a0,a0,0x50: the low byte of a fullwidth digit
+        require(len(CARD_TITLE) == 46 and original[CARD_TITLE_OFF+46:CARD_TITLE_OFF+48] == b"\x82\x4f",
+                "unexpected memory card title")
+        data[CARD_TITLE_OFF:CARD_TITLE_OFF+46] = CARD_TITLE
+
+    # Discover longer-distance lui+addiu pairs that text_ranges.references (8-insn window) missed, e.g. LBSG_O minigame help.
+    extra = scan_refs(original, base, {r.off for r in rows})
+    refs_of = {}
+    for r in rows:
+        merged = list(r.refs)
+        seen = {(k, w) for k, w in merged}
+        for k, w in extra.get(r.off, ()):
+            if (k, w) not in seen:
+                merged.append([k, w])
+                seen.add((k, w))
+        refs_of[r.id] = merged
+
+    key = getattr(rows[0], "key", "") if rows else ""
+    if key == "OVERLAY.GRP/LBSM_O.LZ":
+        # Full-name joiner between first name and surname: 0x81 0x45 ('・') -> ASCII space ' ' + NUL.
+        for hi_off, lo_off in ((0x0E74, 0x0E90), (0x0F04, 0x0F20), (0x0F94, 0x0FB0), (0x1024, 0x1040)):
+            require(u32(original, hi_off) == 0x24030081 and u32(original, lo_off) == 0x24030045,
+                    f"unexpected LBSM_O joiner at {hi_off:#x}")
+            struct.pack_into("<H", data, hi_off, 0x20)
+            struct.pack_into("<H", data, lo_off, 0x00)
+        # Status screen Arts tab bottom-right "Details" label: shift 10 px left (-0x4F -> -0x59) to clear right arrow.
+        require(u32(original, 0x5E80) == 0x2502FFB1, "unexpected LBSM_O status Details X")
+        struct.pack_into("<H", data, 0x5E80, 0xFFA7)
+    if key == "OVERLAY.GRP/BATTLE.BIN":
+        for r in rows:
+            if r.id == "OVERLAY_BATTLE_09187":
+                # BATTLE.BIN+15A0 overwrites byte +2 with the leveling character's index (sb $s3, 2($a1)).
+                require(r.value().startswith(b"\x02\x1b\x00"), "OVERLAY_BATTLE_09187 must start with {name:00}")
+
+    if key == "OVERLAY.GRP/NAME.BIN":
+        grid = bytearray()
+        for line in NAME_GRID:
+            require(len(line) == 24, f"NAME_GRID row len {len(line)}")
+            for ch in line:
+                grid += b"\x81\x40" if ch == " " else bytes([0x80, ord(ch)])
+            grid += b"\x01\x07"
+        require(len(grid) == 300 and original[0xEC8] == 0, "unexpected NAME.BIN grid span")
+        data[0xD9C:0xEC8] = grid
+        require(u32(original, 0x690) == 0x00044025 and u32(original, 0xC40) == 0x00A04025,
+                "unexpected NAME.BIN routines")
+        with tempfile.TemporaryDirectory(dir=ROOT/"work") as tmp:
+            path = Path(tmp)/"name.bin"
+            path.write_bytes(data)
+            build.run(ROOT/"tools/armips/armips.exe", ROOT/"tools/name.asm", "-erroronwarning", cwd=tmp)
+            data = bytearray(path.read_bytes())
+        require(len(data) == len(original), "NAME.BIN size changed")
+
+    moved = {}
 
     def point(r, at):
-        for kind, where in r.refs:
+        moved[r.off] = at
+        for kind, where in refs_of[r.id]:
             if kind == "rel":
                 struct.pack_into("<I", data, int(where, 16), at-bases[int(where, 16)] & 0xffffffff)
             elif kind == "ptr":
@@ -236,17 +344,26 @@ def code(original, rows, base):
     first = {a.id for a, b in zip(order, order[1:]) if not b.refs and any(k == "hi" for k, _ in a.refs)
              and record.get(b.id, b.off-a.off) == b.off-a.off}
 
+    # LBSM_O's names pools (0x1142C..0x11565 and 0x118E0..0x11A19) are writable runtime name buffers overwritten via memcpy.
+    def writable(r):
+        return r.key == "OVERLAY.GRP/LBSM_O.LZ" and r.kind == "names"
+
     def movable(r):
-        if not r.refs or r.id in first:
+        if not refs_of[r.id] or r.id in first or writable(r):
             return False
-        for kind, where in r.refs:
+        for kind, where in refs_of[r.id]:
             if kind == "hi" and pair(original, where, base)[2] != r.off:
                 return False
             if kind == "ptr" and u32(original, int(where, 16)) != base+r.off:
                 return False
         return True
 
-    left = place(data, rows, lambda r: 4 if r.refs[0][0] == "rel" else 1, point, movable)
+    left = place(data, rows, lambda r: 4 if refs_of[r.id][0][0] == "rel" else 1, point, movable, writable)
+    vacated = {off for off, at in moved.items() if at != off and off not in moved.values()}
+    if vacated:
+        stale = {off: refs for off, refs in scan_refs(bytes(data), base, vacated).items()
+                 if any((k, w) in {(rk, rw) for r in rows if r.off == off for rk, rw in refs_of[r.id]} for k, w in refs)}
+        require(not stale, f"stale refs left in {key}: {stale}")
     return bytes(data), left
 
 

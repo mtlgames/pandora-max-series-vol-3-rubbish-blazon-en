@@ -179,7 +179,7 @@ OVERLAY_LBSG_O_03CA4	gallery	Guess which treasure chest is the right one. Watch 
 OVERLAY_LBSG_O_03CEC	gallery	Please reach the door without being spotted by the 3 people. You will be spotted if you step into their direct line of sight or get too close.	{nl}３人に見つからずに、{nl}ドアにたどりついてください。{nl}彼らの視線の直線上に出るか、{nl}近づきすぎると見つかってしまいます。	OVERLAY.GRP/LBSG_O.BIN	3CEC	120	hi:B858+B85C
 OVERLAY_LBSM_O_001F8	menu	Level{xy:0014}HP{xy:002A}EP{xy:0048}Attack{xy:005A}Defense{xy:006C}Wisdom{xy:007E}Speed{xy:786C}EXP{xy:787E}To Next	ＬＶ{xy:0014}ＨＰ{xy:002A}ＥＰ{xy:0048}攻撃力{xy:005A}守備力{xy:006C}知力{xy:007E}素早さ{xy:786C}経験値{xy:787E}次のレベルまで	OVERLAY.GRP/LBSM_O.LZ	1F8	86	hi:56DC+56E0
 OVERLAY_LBSM_O_00250	menu		／{xy:0016}／	OVERLAY.GRP/LBSM_O.LZ	250	8	hi:5714+5718
-OVERLAY_LBSM_O_0025C	menu	Right:{xy:0014}Left:{xy:0F2E}Arts:	右手：{xy:0014}左手：{xy:0F2E}技：	OVERLAY.GRP/LBSM_O.LZ	25C	24	hi:5754+5758
+OVERLAY_LBSM_O_0025C	menu	Right:{xy:0014}Left:{xy:002E}Arts:	右手：{xy:0014}左手：{xy:0F2E}技：	OVERLAY.GRP/LBSM_O.LZ	25C	24	hi:5754+5758
 OVERLAY_LBSM_O_00278	menu		－－－－－－－－	OVERLAY.GRP/LBSM_O.LZ	278	16	hi:582C+5830,hi:5CA8+5CAC,hi:BD3C+BD40,hi:D94C+D950,hi:DA64+DA68
 OVERLAY_LBSM_O_0028C	menu	Details	{color:06}　詳細	OVERLAY.GRP/LBSM_O.LZ	28C	9	hi:58D8+58DC
 OVERLAY_LBSM_O_00298	menu	Details	{color:06}詳細　	OVERLAY.GRP/LBSM_O.LZ	298	9	hi:5914+5918

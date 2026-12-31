@@ -1053,8 +1053,8 @@ EXE_5C774	save	There is no data on the memory card.[n]Please press the [c4]○[c
 EXE_5C7B7	save	Please do not remove the memory card.	メモリーカードを抜かないで下さい	SLPS_026.37	5C7B7	32	hi:1042C+10430
 EXE_5C7D8	save	[str][n][str]{xy:B010}Level [num02]{xy:A020}TIME [num03]:[num02]:[num02]	{str}{nl}{str}{xy:B010}レベル{num:02}{xy:A020}ＴＩＭＥ{num:03}：{num:02}：{num:02}	SLPS_026.37	5C7D8	44	hi:FF74+FF78
 EXE_5C805	save	[str][n][str][str]{xy:B010}TIME [num03]:[num02]:[num02]{xy:E800}Game [num03]	{str}{nl}{str}{str}{xy:B010}ＴＩＭＥ{num:03}：{num:02}：{num:02}{xy:E800}{num:03}回目	SLPS_026.37	5C805	44	hi:10100+10104
-EXE_5C832	save	Continue from this data[n]  Return to the title screen	　このデータの続きを始める{nl}　タイトルに戻る	SLPS_026.37	5C832	44	hi:F804+F808
-EXE_5C85F	save	Fix the bug[n]  Set to 100%	　不具合の修正{nl}　１００％にする	SLPS_026.37	5C85F	32	hi:F294+F298
+EXE_5C832	save	  Continue from this data[n]  Return to the title screen	　このデータの続きを始める{nl}　タイトルに戻る	SLPS_026.37	5C832	44	hi:F804+F808
+EXE_5C85F	save	  Fix the bug[n]  Set to 100%	　不具合の修正{nl}　１００％にする	SLPS_026.37	5C85F	32	hi:F294+F298
 EXE_5C880	save	Support	サポート	SLPS_026.37	5C880	8	hi:EEE4+EEE8
 EXE_5C889	save	Please select the memory card with[n]the "Shisha no Yobu Yakata" data.	『死者の呼ぶ館』のデータが入った{nl}メモリーカードを選択して下さい	SLPS_026.37	5C889	64	hi:EEFC+EF00
 EXE_5C8CA	save	Please select the memory card[n]to save the fixed data on.	修正したデータを保存する{nl}メモリーカードを選択して下さい	SLPS_026.37	5C8CA	56	hi:F02C+F030

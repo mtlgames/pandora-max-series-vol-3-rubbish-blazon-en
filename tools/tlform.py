@@ -27,7 +27,8 @@ NAMES = {"{name:00}": "[Alfred]", "{surname:00}": "[Surname]", "{name:05}": "[Pr
 AMENDED = {"SYSD_RD_0_11_12558": "{dynamic:0022}のＨ{wrap:01}Ｐ－２０{waitpage}{speed:7F}{color:07}",
            "SYSD_SUKI2_004E6": "{clear}{name:00}{nl}「{indent}村長、オレ……{nl}勇者になるよ{nl}勇者になって」{outdent}",
            "SYSD_RD_1_10_06A2F": "{outdent}{clear}ふ{wrap:02}～ん、{speed:01}{wrap:01}やっぱりこの入り口からは{nl}"
-                                 "誰も出ることができないらしい{wrap:01}な。{waitpage}"}
+                                 "誰も出ることができないらしい{wrap:01}な。{waitpage}",
+           "OVERLAY_LBSM_O_0025C": "右手：{xy:0014}左手：{xy:002E}技："}
 SPOKEN = {"[Alfred]": "Alfred", "[Prill]": "Prill"}
 SHOWN = {"{waitline}": "[page]", "{waitpage}": "[wait]", "{wait}": "[pause]", "{clear}": "[clear]",
          "{style2}": "[em]", "{endstyle2}": "[/em]", "{str}": "[str]", "{color:7F}": "[/c]", **NAMES}
@@ -231,7 +232,7 @@ def compose(row, en, group, box):
     problems = []
     body = tokens(en)
     tail = tail.replace("　", "")
-    out = head
+    out = head + ("　" if group == "status-tab" and jp_body.startswith("　") else "")
     if speaker:
         out += name_mark(speaker)+name_tail.replace("：", ":")
     quote = opened.replace("「", '"')
@@ -254,7 +255,12 @@ def compose(row, en, group, box):
             if re.fullmatch(r"\{(?:clear|wait|xy)[^}]*\}", s):
                 out += s
                 continue
-            lines = [w for line in s.split("{nl}") for w in wrap(line, limit, spacing)]
+            lines = []
+            for line in s.split("{nl}"):
+                pad = line[:len(line)-len(line.lstrip(" "))]
+                wrapped = wrap(line[len(pad):], limit-measure(pad, spacing), spacing)
+                wrapped[0] = pad+wrapped[0]
+                lines.extend(wrapped)
             for line in lines:
                 if (w := measure(line, spacing)) > limit:
                     problems.append(f"{w}px over the {limit}px box: {TOKENS.sub('', line)!r}")

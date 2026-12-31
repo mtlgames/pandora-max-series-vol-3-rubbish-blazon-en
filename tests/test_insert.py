@@ -57,6 +57,25 @@ class Place(unittest.TestCase):
         self.assertEqual(out[text:text+16], b"twelve bytes"+bytes(4))
 
 
+    def test_writable_buffers_never_move_or_leak_slack(self):
+        # Two 16-byte writable runtime buffers followed by a movable string; the buffers stay in place and their
+        # trailing zero slack is never handed to the movable string.
+        data = bytearray(b"AAAA" + bytes(12) + b"BBBB" + bytes(12) + b"CCCCCCCC\0\0\0\0")
+        at = {}
+        rows = [
+            Row("w1", 0, 4, b"12345678", [("hi", "0+4")]),
+            Row("w2", 16, 4, b"abcdefgh", [("hi", "8+C")]),
+            Row("m1", 32, 8, b"MOVED_123456", [("hi", "10+14")]),
+        ]
+        left = insert.place(data, rows, lambda r: 1, lambda r, a: at.__setitem__(r.id, a),
+                            writable=lambda r: r.id.startswith("w"))
+        self.assertEqual([rs[0].id for rs, _ in left], ["m1"])
+        self.assertNotIn("w1", at)
+        self.assertNotIn("w2", at)
+        self.assertEqual(data[0:16], b"12345678" + bytes(8))
+        self.assertEqual(data[16:32], b"abcdefgh" + bytes(8))
+
+
 class Cheapest(unittest.TestCase):
     def test_roundtrip_and_never_larger(self):
         data = b"The hero, the hero's friend and the hero's friend's dragon. "*40+bytes(range(256))+bytes(3000)

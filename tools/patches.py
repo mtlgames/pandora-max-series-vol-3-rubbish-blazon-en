@@ -10,6 +10,7 @@ import gfx
 import insert
 import latin
 import pandora_lz
+import subs
 from text_sources import EXE, ROOT, require, u32
 
 TREE = ROOT/"work/disc/tree"
@@ -86,7 +87,7 @@ def executable(rows):
     raw, used = pandora_lz.decompress(exe[2048:])
     body, left = insert.convert(EXE, raw[8:], rows)
     require(not left, left)
-    raw = raw[:8]+latin.patch(body)
+    raw = raw[:8]+subs.patch_exe(latin.patch(body))
     packed = cached("b", lambda d: pandora_lz.compress(d, pandora_lz.cheapest(d)), raw)
     require(pandora_lz.decompress(packed)[0] == raw, "EXE does not unpack to itself")
     print(f"EXE: {len(packed)} of {used} packed bytes")
@@ -103,11 +104,15 @@ def files():
             locations[path.split("/")[0], tuple(map(int, indices.split("/")))] = key
     changes = {EXE: executable(rows[EXE])}
     new, used, texts, fonts = pictures(), set(), {}, 0
+    sub_files = subs.overlay_files(pack)
     # only the .ANI files that have a redrawn frame are unpacked
     animations = {gfx.source(name.partition("#")[0]) for _, name in new.values() if ".ANI#" in name.upper()}
 
     def member(name, m, data, pos):
         nonlocal fonts
+        if name == "OVERLAY.GRP" and m.name.upper() in sub_files:
+            locations.pop((name, pos), None)
+            return sub_files.pop(m.name.upper())
         if key := locations.pop((name, pos), None):
             if key not in texts:
                 raw = unpack(data) if key.endswith(".LZ") else data
@@ -143,7 +148,7 @@ def files():
             old = path.read_bytes()
             if (value := rebuild(path.name, old)) != old:
                 changes["RUBBISH/"+path.name] = value
-    require(not locations and fonts == 21, (locations, fonts))
+    require(not locations and not sub_files and fonts == 21, (locations, sub_files, fonts))
     require(used == new.keys(), [new[k][1] for k in new.keys()-used])
     print(f"{len(texts)+1} text files, {len(new)} pictures, {fonts} fonts in {len(changes)} disc files")
     return changes
