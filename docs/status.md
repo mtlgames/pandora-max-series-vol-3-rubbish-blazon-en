@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (complete; v1.0 release archive built and verified, awaiting owner approval to publish).
+- **Phase:** 9. Release. Published on 2027-01-01 at the owner's request: repo public,
+  [release v1.0](https://github.com/mtlgames/pandora-max-series-vol-3-rubbish-blazon-en/releases/tag/v1.0)
+  (`RubbishBlazon_EN_v1.0.zip` SHA-1 `f344b53734cfc1f0f541172ef7484665e0c5e1d0`).
 - **Done:**
   - **Phase 0:** repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build (`tools/build.py --identity`, `tests/test_build.py`) passes byte-for-byte.
   - **Phase 1 (Research and recon):** all subsystems reverse-engineered and verified in `docs/re/`:
@@ -62,10 +64,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - Final BIN SHA-1 `904b48b50a435a72908bb3a59a7a68299f4a8a31` (EXE `208,248` / `212,452` packed bytes), 56/56 tests + lint + gfx + smoke + jp_left + qa_gate + textcover + boxes + polish + menu_title + readme + debug_off all pass.
       - Built `release/RubbishBlazon_EN_v1.0.zip` (`RubbishBlazon_EN_v1.0.xdelta` 6.0 MB, 8.4 MB carried + `README.txt`), verified byte-for-byte re-apply against a clean copy of the original BIN, and passed `patchaudit.py` (`ok: no original data found in the patch`).
 - **Next:**
-  1. Owner review and publishing (`gh release create` and repo visibility changes are intentionally held for the owner per D6).
+  1. Player bug reports (GitHub issues). The disk was freed after the release (the skill's `clean.py`): `build/`, the
+     emulator, armips, xdelta3, `work/disc/` and old QA frames are gone. Run Tools, then Build, from AGENTS.md first.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
 - **Waiting on the user:** nothing blocking.
-  - When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check the keyboard moves the menus.
-  - Handwriting: seven small fan drawings, the tagline of one 60x88 picture and the lettering in five backgrounds keep their Japanese because it is too small to read, even enlarged.
-  - Movies (D9, an agent default you can change): the opening song and the two trailers keep their burnt-in Japanese, with English drawn over the picture. Replacing the video itself would put more than 16 MB of game footage in the patch.
+  - When convenient, after Tools and Build: open `tools/pcsx/pcsx-redux.exe`, load the disc and check the keyboard moves the menus.
+- **Accepted by the user (D11), known issues in the READMEs:** tiny handwriting (seven fan drawings, one poster tagline, five backgrounds) and the movies' burnt-in Japanese under the English subtitles.
